@@ -275,7 +275,7 @@
   "name": "Audric Estime",
   "pos": "RB",
   "pos_rank": "RB78",
-  "rank": 303,
+  "rank": 304,
   "team": "NO",
   "value": 208
  },
@@ -709,7 +709,7 @@
   "name": "Woody Marks",
   "pos": "RB",
   "pos_rank": "RB45",
-  "rank": 148,
+  "rank": 149,
   "team": "HOU",
   "value": 1261
  },
@@ -821,7 +821,7 @@
   "name": "Corey Kiner",
   "pos": "RB",
   "pos_rank": "RB64",
-  "rank": 239,
+  "rank": 238,
   "team": "NE",
   "value": 543
  },
@@ -890,8 +890,8 @@
   "injury_part": "",
   "name": "Elic Ayomanor",
   "pos": "WR",
-  "pos_rank": "WR81",
-  "rank": 193,
+  "pos_rank": "WR80",
+  "rank": 192,
   "team": "TEN",
   "value": 883
  },
@@ -1110,8 +1110,8 @@
   "birth_date": "2003-04-05",
   "dp_value": 4865,
   "fc_value": 4378,
-  "injury": "Questionable",
-  "injury_part": "Foot",
+  "injury": "",
+  "injury_part": "",
   "name": "Tetairoa McMillan",
   "pos": "WR",
   "pos_rank": "WR10",
@@ -1213,7 +1213,7 @@
   "name": "Jaylin Noel",
   "pos": "WR",
   "pos_rank": "WR75",
-  "rank": 176,
+  "rank": 175,
   "team": "HOU",
   "value": 1070
  },
@@ -1226,8 +1226,8 @@
   "injury_part": "",
   "name": "Chimere Dike",
   "pos": "WR",
-  "pos_rank": "WR80",
-  "rank": 192,
+  "pos_rank": "WR81",
+  "rank": 193,
   "team": "TEN",
   "value": 883
  },
@@ -1254,8 +1254,8 @@
   "injury_part": "",
   "name": "KeAndre Lambert-Smith",
   "pos": "WR",
-  "pos_rank": "WR165",
-  "rank": 471,
+  "pos_rank": "WR161",
+  "rank": 457,
   "team": "LAC",
   "value": 5
  },
@@ -1395,7 +1395,7 @@
   "name": "Josh Cuevas",
   "pos": "TE",
   "pos_rank": "TE59",
-  "rank": 359,
+  "rank": 358,
   "team": "BAL",
   "value": 98
  },
@@ -1423,7 +1423,7 @@
   "name": "Ty Simpson",
   "pos": "QB",
   "pos_rank": "QB27",
-  "rank": 175,
+  "rank": 176,
   "team": "LAR",
   "value": 1070
  },
@@ -1493,7 +1493,7 @@
   "name": "Jack Endries",
   "pos": "TE",
   "pos_rank": "TE57",
-  "rank": 352,
+  "rank": 353,
   "team": "CIN",
   "value": 105
  },
@@ -1661,7 +1661,7 @@
   "name": "Cade Klubnik",
   "pos": "QB",
   "pos_rank": "QB54",
-  "rank": 299,
+  "rank": 298,
   "team": "NYJ",
   "value": 219
  },
@@ -1688,8 +1688,8 @@
   "injury_part": "",
   "name": "Chris Bell",
   "pos": "WR",
-  "pos_rank": "WR65",
-  "rank": 154,
+  "pos_rank": "WR64",
+  "rank": 153,
   "team": "MIA",
   "value": 1205
  },
@@ -1716,8 +1716,8 @@
   "injury_part": "",
   "name": "Oscar Delp",
   "pos": "TE",
-  "pos_rank": "TE34",
-  "rank": 223,
+  "pos_rank": "TE35",
+  "rank": 224,
   "team": "NO",
   "value": 670
  },
@@ -1759,7 +1759,7 @@
   "name": "Kenyon Sadiq",
   "pos": "TE",
   "pos_rank": "TE12",
-  "rank": 88,
+  "rank": 87,
   "team": "NYJ",
   "value": 2037
  },
@@ -1871,7 +1871,7 @@
   "name": "Chris Brazzell II",
   "pos": "WR",
   "pos_rank": "WR101",
-  "rank": 238,
+  "rank": 239,
   "team": "CAR",
   "value": 543
  },
@@ -1927,7 +1927,7 @@
   "name": "Jam Miller",
   "pos": "RB",
   "pos_rank": "RB124",
-  "rank": 434,
+  "rank": 433,
   "team": "ATL",
   "value": 6
  },
@@ -1941,7 +1941,7 @@
   "name": "Garrett Nussmeier",
   "pos": "QB",
   "pos_rank": "QB62",
-  "rank": 358,
+  "rank": 360,
   "team": "KC",
   "value": 98
  },
@@ -2038,8 +2038,8 @@
   "injury_part": "",
   "name": "Bryce Lance",
   "pos": "WR",
-  "pos_rank": "WR108",
-  "rank": 261,
+  "pos_rank": "WR109",
+  "rank": 262,
   "team": "NO",
   "value": 365
  },
@@ -2052,8 +2052,8 @@
   "injury_part": "",
   "name": "Eli Raridon",
   "pos": "TE",
-  "pos_rank": "TE20",
-  "rank": 149,
+  "pos_rank": "TE21",
+  "rank": 150,
   "team": "NE",
   "value": 1261
  },
@@ -2067,7 +2067,7 @@
   "name": "Eli Heidenreich",
   "pos": "RB",
   "pos_rank": "RB91",
-  "rank": 338,
+  "rank": 337,
   "team": "PIT",
   "value": 131
  },
@@ -2202,8 +2202,8 @@
   "birth_date": "1992-09-13",
   "dp_value": 197,
   "fc_value": 872,
-  "injury": "Questionable",
-  "injury_part": "Knee",
+  "injury": "",
+  "injury_part": "",
   "name": "Darren Waller",
   "pos": "TE",
   "pos_rank": "TE36",
@@ -2333,7 +2333,7 @@
   "name": "Tyreek Hill",
   "pos": "WR",
   "pos_rank": "WR91",
-  "rank": 216,
+  "rank": 215,
   "team": "",
   "value": 717
  },
@@ -2459,7 +2459,7 @@
   "name": "James Conner",
   "pos": "RB",
   "pos_rank": "RB82",
-  "rank": 313,
+  "rank": 312,
   "team": "ARI",
   "value": 173
  },
@@ -2515,7 +2515,7 @@
   "name": "Matthew Stafford",
   "pos": "QB",
   "pos_rank": "QB24",
-  "rank": 159,
+  "rank": 158,
   "team": "LAR",
   "value": 1191
  },
@@ -2641,7 +2641,7 @@
   "name": "Mike Gesicki",
   "pos": "TE",
   "pos_rank": "TE30",
-  "rank": 194,
+  "rank": 195,
   "team": "CIN",
   "value": 880
  },
@@ -2753,7 +2753,7 @@
   "name": "Kyler Murray",
   "pos": "QB",
   "pos_rank": "QB30",
-  "rank": 195,
+  "rank": 194,
   "team": "MIN",
   "value": 880
  },
@@ -2767,7 +2767,7 @@
   "name": "Josh Jacobs",
   "pos": "RB",
   "pos_rank": "RB30",
-  "rank": 87,
+  "rank": 88,
   "team": "GB",
   "value": 2037
  },
@@ -2794,8 +2794,8 @@
   "injury_part": "",
   "name": "Deebo Samuel Sr.",
   "pos": "WR",
-  "pos_rank": "WR64",
-  "rank": 153,
+  "pos_rank": "WR65",
+  "rank": 154,
   "team": "SF",
   "value": 1205
  },
@@ -2948,8 +2948,8 @@
   "injury_part": "",
   "name": "CeeDee Lamb",
   "pos": "WR",
-  "pos_rank": "WR3",
-  "rank": 5,
+  "pos_rank": "WR4",
+  "rank": 6,
   "team": "DAL",
   "value": 7025
  },
@@ -3130,8 +3130,8 @@
   "injury_part": "",
   "name": "Trevor Lawrence",
   "pos": "QB",
-  "pos_rank": "QB7",
-  "rank": 49,
+  "pos_rank": "QB8",
+  "rank": 50,
   "team": "JAX",
   "value": 3107
  },
@@ -3186,8 +3186,8 @@
   "injury_part": "",
   "name": "Amon-Ra St. Brown",
   "pos": "WR",
-  "pos_rank": "WR4",
-  "rank": 6,
+  "pos_rank": "WR3",
+  "rank": 5,
   "team": "DET",
   "value": 7025
  },
@@ -3397,7 +3397,7 @@
   "name": "Romeo Doubs",
   "pos": "WR",
   "pos_rank": "WR67",
-  "rank": 158,
+  "rank": 159,
   "team": "NE",
   "value": 1191
  },
@@ -3621,7 +3621,7 @@
   "name": "Brian Robinson Jr.",
   "pos": "RB",
   "pos_rank": "RB58",
-  "rank": 215,
+  "rank": 216,
   "team": "ATL",
   "value": 717
  },
@@ -3662,8 +3662,8 @@
   "injury_part": "Ankle",
   "name": "Brock Purdy",
   "pos": "QB",
-  "pos_rank": "QB8",
-  "rank": 50,
+  "pos_rank": "QB7",
+  "rank": 49,
   "team": "SF",
   "value": 3107
  },
