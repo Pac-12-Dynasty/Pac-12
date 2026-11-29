@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T03:30+00:00",
+ "generated": "2026-11-29T05:29+00:00",
  "now_basis": "2026 so far",
  "owners": {
   "1": {
@@ -1510,16 +1510,16 @@
        {
         "kind": "player",
         "label": "Stefon Diggs (WR)",
-        "value": 1368
+        "value": 1351
        },
        {
         "kind": "player",
         "label": "Rhamondre Stevenson (RB)",
-        "value": 1640
+        "value": 1659
        }
       ],
-      "got_now": 3008,
-      "gave_now": 2667,
+      "got_now": 3010,
+      "gave_now": 2671,
       "grade": "C"
      },
      "8": {
@@ -1527,12 +1527,12 @@
        {
         "kind": "player",
         "label": "Tony Pollard (RB)",
-        "value": 1848
+        "value": 1842
        },
        {
         "kind": "player",
         "label": "Kayshon Boutte (WR)",
-        "value": 819
+        "value": 829
        },
        {
         "kind": "pick",
@@ -1542,8 +1542,8 @@
         "value": 0
        }
       ],
-      "got_now": 2667,
-      "gave_now": 3008,
+      "got_now": 2671,
+      "gave_now": 3010,
       "grade": "C"
      }
     }
@@ -1689,19 +1689,19 @@
        {
         "kind": "player",
         "label": "Jaydon Blue (RB)",
-        "value": 115
+        "value": 124
        },
        {
         "kind": "player",
         "label": "Terry McLaurin (WR)",
-        "value": 1457
+        "value": 1447
        },
        {
         "kind": "pick",
         "label": "2027 Round 1",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 2349
+        "value": 2337
        },
        {
         "kind": "pick",
@@ -1711,8 +1711,8 @@
         "value": 0
        }
       ],
-      "got_now": 3921,
-      "gave_now": 3454,
+      "got_now": 3908,
+      "gave_now": 3486,
       "grade": "C"
      },
      "10": {
@@ -1720,18 +1720,18 @@
        {
         "kind": "player",
         "label": "Josh Jacobs (RB)",
-        "value": 2005
+        "value": 2026
        },
        {
         "kind": "pick",
         "label": "2028 Round 2",
         "from": "Olave\u2019s Medical Team",
         "player": null,
-        "value": 1449
+        "value": 1460
        }
       ],
-      "got_now": 3454,
-      "gave_now": 3921,
+      "got_now": 3486,
+      "gave_now": 3908,
       "grade": "C"
      }
     }
@@ -1860,16 +1860,16 @@
        {
         "kind": "player",
         "label": "Jonnu Smith (TE)",
-        "value": 3
+        "value": 8
        },
        {
         "kind": "player",
         "label": "Nico Collins (WR)",
-        "value": 4204
+        "value": 4267
        }
       ],
-      "got_now": 4207,
-      "gave_now": 4088,
+      "got_now": 4275,
+      "gave_now": 4096,
       "grade": "C"
      },
      "12": {
@@ -1877,7 +1877,7 @@
        {
         "kind": "player",
         "label": "Luther Burden III (WR)",
-        "value": 4088
+        "value": 4096
        },
        {
         "kind": "pick",
@@ -1887,8 +1887,8 @@
         "value": 0
        }
       ],
-      "got_now": 4088,
-      "gave_now": 4207,
+      "got_now": 4096,
+      "gave_now": 4275,
       "grade": "C"
      }
     }
@@ -2017,18 +2017,18 @@
        {
         "kind": "player",
         "label": "Deebo Samuel Sr. (WR)",
-        "value": 1182
+        "value": 1176
        },
        {
         "kind": "pick",
         "label": "2027 Round 1",
         "from": "Joe Buck Yourself",
         "player": null,
-        "value": 2097
+        "value": 2102
        }
       ],
-      "got_now": 3279,
-      "gave_now": 8843,
+      "got_now": 3278,
+      "gave_now": 8853,
       "grade": "F"
      },
      "4": {
@@ -2036,16 +2036,16 @@
        {
         "kind": "player",
         "label": "Jameson Williams (WR)",
-        "value": 2732
+        "value": 2710
        },
        {
         "kind": "player",
         "label": "Kenneth Walker III (RB)",
-        "value": 6111
+        "value": 6143
        }
       ],
-      "got_now": 8843,
-      "gave_now": 3279,
+      "got_now": 8853,
+      "gave_now": 3278,
       "grade": "A"
      }
     }
@@ -2156,7 +2156,7 @@
        {
         "kind": "player",
         "label": "Ladd McConkey (WR)",
-        "value": 2751
+        "value": 2764
        },
        {
         "kind": "pick",
@@ -2166,8 +2166,8 @@
         "value": 0
        }
       ],
-      "got_now": 2751,
-      "gave_now": 2874,
+      "got_now": 2764,
+      "gave_now": 2886,
       "grade": "C"
      },
      "12": {
@@ -2175,11 +2175,11 @@
        {
         "kind": "player",
         "label": "Rashee Rice (WR)",
-        "value": 2874
+        "value": 2886
        }
       ],
-      "got_now": 2874,
-      "gave_now": 2751,
+      "got_now": 2886,
+      "gave_now": 2764,
       "grade": "C"
      }
     }
@@ -2393,37 +2393,37 @@
        {
         "kind": "player",
         "label": "Emeka Egbuka (WR)",
-        "value": 3433
+        "value": 3418
        },
        {
         "kind": "player",
         "label": "James Cook III (RB)",
-        "value": 5746
+        "value": 5750
        },
        {
         "kind": "pick",
         "label": "2027 Round 1",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 2349
+        "value": 2337
        },
        {
         "kind": "pick",
         "label": "2027 Round 2",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 1211
+        "value": 1192
        },
        {
         "kind": "pick",
         "label": "2028 Round 2",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 1449
+        "value": 1460
        }
       ],
-      "got_now": 14188,
-      "gave_now": 11177,
+      "got_now": 14157,
+      "gave_now": 11176,
       "grade": "A"
      },
      "11": {
@@ -2441,7 +2441,7 @@
        {
         "kind": "player",
         "label": "Justin Jefferson (WR)",
-        "value": 6024
+        "value": 6025
        },
        {
         "kind": "pick",
@@ -2462,18 +2462,18 @@
         "label": "2027 Round 3",
         "from": "Lamar Jackson Fan Club",
         "player": null,
-        "value": 489
+        "value": 475
        },
        {
         "kind": "pick",
         "label": "2028 Round 2",
         "from": "Lamar Jackson Fan Club",
         "player": null,
-        "value": 1242
+        "value": 1254
        }
       ],
-      "got_now": 11177,
-      "gave_now": 14188,
+      "got_now": 11176,
+      "gave_now": 14157,
       "grade": "F"
      }
     }
@@ -2685,7 +2685,7 @@
        }
       ],
       "got_now": 0,
-      "gave_now": 1098,
+      "gave_now": 1116,
       "grade": "D"
      },
      "11": {
@@ -2693,10 +2693,10 @@
        {
         "kind": "player",
         "label": "J.J. McCarthy (QB)",
-        "value": 1098
+        "value": 1116
        }
       ],
-      "got_now": 1098,
+      "got_now": 1116,
       "gave_now": 0,
       "grade": "B"
      }
@@ -2809,7 +2809,7 @@
        }
       ],
       "got_now": 0,
-      "gave_now": 83,
+      "gave_now": 79,
       "grade": "C"
      },
      "4": {
@@ -2817,10 +2817,10 @@
        {
         "kind": "player",
         "label": "Najee Harris (RB)",
-        "value": 83
+        "value": 79
        }
       ],
-      "got_now": 83,
+      "got_now": 79,
       "gave_now": 0,
       "grade": "C"
      }
@@ -2920,10 +2920,10 @@
        {
         "kind": "player",
         "label": "DK Metcalf (WR)",
-        "value": 1847
+        "value": 1867
        }
       ],
-      "got_now": 1847,
+      "got_now": 1867,
       "gave_now": 0,
       "grade": "A"
      },
@@ -2945,7 +2945,7 @@
        }
       ],
       "got_now": 0,
-      "gave_now": 1847,
+      "gave_now": 1867,
       "grade": "F"
      }
     }
@@ -3178,7 +3178,7 @@
        {
         "kind": "player",
         "label": "Cooper Kupp (WR)",
-        "value": 421
+        "value": 429
        },
        {
         "kind": "pick",
@@ -3195,7 +3195,7 @@
         "value": 0
        }
       ],
-      "got_now": 421,
+      "got_now": 429,
       "gave_now": 0,
       "grade": "C"
      },
@@ -3210,7 +3210,7 @@
        }
       ],
       "got_now": 0,
-      "gave_now": 421,
+      "gave_now": 429,
       "grade": "C"
      }
     }
@@ -3334,7 +3334,7 @@
        {
         "kind": "player",
         "label": "Romeo Doubs (WR)",
-        "value": 1193
+        "value": 1189
        },
        {
         "kind": "pick",
@@ -3358,7 +3358,7 @@
         "value": 0
        }
       ],
-      "got_now": 1193,
+      "got_now": 1189,
       "gave_now": 0,
       "grade": "B"
      },
@@ -3380,7 +3380,7 @@
        }
       ],
       "got_now": 0,
-      "gave_now": 1193,
+      "gave_now": 1189,
       "grade": "D"
      }
     }
@@ -3527,11 +3527,11 @@
        {
         "kind": "player",
         "label": "David Montgomery (RB)",
-        "value": 1511
+        "value": 1515
        }
       ],
-      "got_now": 1511,
-      "gave_now": 893,
+      "got_now": 1515,
+      "gave_now": 895,
       "grade": "C"
      },
      "8": {
@@ -3549,7 +3549,7 @@
        {
         "kind": "player",
         "label": "Diontae Johnson (WR)",
-        "value": 1
+        "value": 3
        },
        {
         "kind": "pick",
@@ -3559,8 +3559,8 @@
         "value": 0
        }
       ],
-      "got_now": 893,
-      "gave_now": 1511,
+      "got_now": 895,
+      "gave_now": 1515,
       "grade": "C"
      }
     }
@@ -3688,7 +3688,7 @@
        {
         "kind": "player",
         "label": "Javonte Williams (RB)",
-        "value": 3214
+        "value": 3219
        },
        {
         "kind": "pick",
@@ -3698,7 +3698,7 @@
         "value": 0
        }
       ],
-      "got_now": 3214,
+      "got_now": 3219,
       "gave_now": 1971,
       "grade": "B"
      },
@@ -3725,7 +3725,7 @@
        }
       ],
       "got_now": 1971,
-      "gave_now": 3214,
+      "gave_now": 3219,
       "grade": "D"
      }
     }
@@ -3836,11 +3836,11 @@
        {
         "kind": "player",
         "label": "Marvin Harrison Jr. (WR)",
-        "value": 1903
+        "value": 1906
        }
       ],
-      "got_now": 1903,
-      "gave_now": 1533,
+      "got_now": 1906,
+      "gave_now": 1528,
       "grade": "C"
      },
      "12": {
@@ -3848,7 +3848,7 @@
        {
         "kind": "player",
         "label": "Jonathon Brooks (RB)",
-        "value": 1533
+        "value": 1528
        },
        {
         "kind": "pick",
@@ -3858,8 +3858,8 @@
         "value": 0
        }
       ],
-      "got_now": 1533,
-      "gave_now": 1903,
+      "got_now": 1528,
+      "gave_now": 1906,
       "grade": "C"
      }
     }
@@ -3956,7 +3956,7 @@
        }
       ],
       "got_now": 0,
-      "gave_now": 2,
+      "gave_now": 6,
       "grade": "C"
      },
      "12": {
@@ -3964,10 +3964,10 @@
        {
         "kind": "player",
         "label": "Zack Moss (RB)",
-        "value": 2
+        "value": 6
        }
       ],
-      "got_now": 2,
+      "got_now": 6,
       "gave_now": 0,
       "grade": "C"
      }
@@ -4069,11 +4069,11 @@
        {
         "kind": "player",
         "label": "Chris Olave (WR)",
-        "value": 4711
+        "value": 4725
        }
       ],
-      "got_now": 4711,
-      "gave_now": 750,
+      "got_now": 4725,
+      "gave_now": 761,
       "grade": "A"
      },
      "10": {
@@ -4081,11 +4081,11 @@
        {
         "kind": "player",
         "label": "Brian Robinson Jr. (RB)",
-        "value": 750
+        "value": 761
        }
       ],
-      "got_now": 750,
-      "gave_now": 4711,
+      "got_now": 761,
+      "gave_now": 4725,
       "grade": "F"
      }
     }
@@ -4230,7 +4230,7 @@
        }
       ],
       "got_now": 0,
-      "gave_now": 3860,
+      "gave_now": 3851,
       "grade": "F"
      },
      "10": {
@@ -4238,15 +4238,15 @@
        {
         "kind": "player",
         "label": "Derrick Henry (RB)",
-        "value": 2403
+        "value": 2404
        },
        {
         "kind": "player",
         "label": "Terry McLaurin (WR)",
-        "value": 1457
+        "value": 1447
        }
       ],
-      "got_now": 3860,
+      "got_now": 3851,
       "gave_now": 0,
       "grade": "A"
      }
@@ -4348,11 +4348,11 @@
        {
         "kind": "player",
         "label": "Joe Burrow (QB)",
-        "value": 3952
+        "value": 3972
        }
       ],
-      "got_now": 3952,
-      "gave_now": 3048,
+      "got_now": 3972,
+      "gave_now": 3057,
       "grade": "B"
      },
      "12": {
@@ -4360,11 +4360,11 @@
        {
         "kind": "player",
         "label": "Jayden Daniels (QB)",
-        "value": 3048
+        "value": 3057
        }
       ],
-      "got_now": 3048,
-      "gave_now": 3952,
+      "got_now": 3057,
+      "gave_now": 3972,
       "grade": "D"
      }
     }
@@ -4484,7 +4484,7 @@
        {
         "kind": "player",
         "label": "Christian McCaffrey (RB)",
-        "value": 4582
+        "value": 4571
        },
        {
         "kind": "pick",
@@ -4494,8 +4494,8 @@
         "value": 0
        }
       ],
-      "got_now": 4582,
-      "gave_now": 10029,
+      "got_now": 4571,
+      "gave_now": 10028,
       "grade": "F"
      },
      "12": {
@@ -4503,7 +4503,7 @@
        {
         "kind": "player",
         "label": "Ja'Marr Chase (WR)",
-        "value": 10029
+        "value": 10028
        },
        {
         "kind": "pick",
@@ -4513,8 +4513,8 @@
         "value": 0
        }
       ],
-      "got_now": 10029,
-      "gave_now": 4582,
+      "got_now": 10028,
+      "gave_now": 4571,
       "grade": "A"
      }
     }
@@ -4766,10 +4766,10 @@
        {
         "kind": "player",
         "label": "Raheem Mostert (RB)",
-        "value": 3
+        "value": 7
        }
       ],
-      "got_now": 3,
+      "got_now": 7,
       "gave_now": 0,
       "grade": "C"
      },
@@ -4798,7 +4798,7 @@
        }
       ],
       "got_now": 0,
-      "gave_now": 3,
+      "gave_now": 7,
       "grade": "C"
      }
     }
@@ -4909,7 +4909,7 @@
        {
         "kind": "player",
         "label": "Dameon Pierce (RB)",
-        "value": 21
+        "value": 18
        },
        {
         "kind": "pick",
@@ -4919,8 +4919,8 @@
         "value": 0
        }
       ],
-      "got_now": 21,
-      "gave_now": 3090,
+      "got_now": 18,
+      "gave_now": 3079,
       "grade": "F"
      },
      "7": {
@@ -4928,11 +4928,11 @@
        {
         "kind": "player",
         "label": "Brock Purdy (QB)",
-        "value": 3090
+        "value": 3079
        }
       ],
-      "got_now": 3090,
-      "gave_now": 21,
+      "got_now": 3079,
+      "gave_now": 18,
       "grade": "A"
      }
     }
@@ -5071,7 +5071,7 @@
        }
       ],
       "got_now": 0,
-      "gave_now": 2633,
+      "gave_now": 2634,
       "grade": "F"
      },
      "6": {
@@ -5079,7 +5079,7 @@
        {
         "kind": "player",
         "label": "Jordan Love (QB)",
-        "value": 2633
+        "value": 2634
        },
        {
         "kind": "pick",
@@ -5096,7 +5096,7 @@
         "value": 0
        }
       ],
-      "got_now": 2633,
+      "got_now": 2634,
       "gave_now": 0,
       "grade": "A"
      }
@@ -5208,11 +5208,11 @@
        {
         "kind": "player",
         "label": "Brandin Cooks (WR)",
-        "value": 1
+        "value": 3
        }
       ],
-      "got_now": 1,
-      "gave_now": 819,
+      "got_now": 3,
+      "gave_now": 829,
       "grade": "D"
      },
      "10": {
@@ -5220,7 +5220,7 @@
        {
         "kind": "player",
         "label": "Kayshon Boutte (WR)",
-        "value": 819
+        "value": 829
        },
        {
         "kind": "pick",
@@ -5230,8 +5230,8 @@
         "value": 0
        }
       ],
-      "got_now": 819,
-      "gave_now": 1,
+      "got_now": 829,
+      "gave_now": 3,
       "grade": "B"
      }
     }
@@ -5342,11 +5342,11 @@
        {
         "kind": "player",
         "label": "Joe Mixon (RB)",
-        "value": 36
+        "value": 34
        }
       ],
-      "got_now": 36,
-      "gave_now": 2,
+      "got_now": 34,
+      "gave_now": 4,
       "grade": "C"
      },
      "10": {
@@ -5354,7 +5354,7 @@
        {
         "kind": "player",
         "label": "Gus Edwards (RB)",
-        "value": 2
+        "value": 4
        },
        {
         "kind": "pick",
@@ -5364,8 +5364,8 @@
         "value": 0
        }
       ],
-      "got_now": 2,
-      "gave_now": 36,
+      "got_now": 4,
+      "gave_now": 34,
       "grade": "C"
      }
     }
@@ -5476,7 +5476,7 @@
        {
         "kind": "player",
         "label": "Gabe Davis (WR)",
-        "value": 1
+        "value": 4
        },
        {
         "kind": "pick",
@@ -5486,8 +5486,8 @@
         "value": 0
        }
       ],
-      "got_now": 1,
-      "gave_now": 2,
+      "got_now": 4,
+      "gave_now": 6,
       "grade": "C"
      },
      "7": {
@@ -5495,11 +5495,11 @@
        {
         "kind": "player",
         "label": "Zack Moss (RB)",
-        "value": 2
+        "value": 6
        }
       ],
-      "got_now": 2,
-      "gave_now": 1,
+      "got_now": 6,
+      "gave_now": 4,
       "grade": "C"
      }
     }
@@ -5618,16 +5618,16 @@
        {
         "kind": "player",
         "label": "Najee Harris (RB)",
-        "value": 83
+        "value": 79
        },
        {
         "kind": "player",
         "label": "C.J. Stroud (QB)",
-        "value": 2541
+        "value": 2545
        }
       ],
       "got_now": 2624,
-      "gave_now": 96,
+      "gave_now": 105,
       "grade": "A"
      },
      "11": {
@@ -5635,10 +5635,10 @@
        {
         "kind": "player",
         "label": "Jerome Ford (RB)",
-        "value": 96
+        "value": 105
        }
       ],
-      "got_now": 96,
+      "got_now": 105,
       "gave_now": 2624,
       "grade": "F"
      }
@@ -5768,16 +5768,16 @@
        {
         "kind": "player",
         "label": "Diontae Johnson (WR)",
-        "value": 1
+        "value": 3
        },
        {
         "kind": "player",
         "label": "Tyler Allgeier (RB)",
-        "value": 1149
+        "value": 1153
        }
       ],
-      "got_now": 1150,
-      "gave_now": 750,
+      "got_now": 1156,
+      "gave_now": 761,
       "grade": "C"
      },
      "7": {
@@ -5785,7 +5785,7 @@
        {
         "kind": "player",
         "label": "Brian Robinson Jr. (RB)",
-        "value": 750
+        "value": 761
        },
        {
         "kind": "pick",
@@ -5795,8 +5795,8 @@
         "value": 0
        }
       ],
-      "got_now": 750,
-      "gave_now": 1150,
+      "got_now": 761,
+      "gave_now": 1156,
       "grade": "C"
      }
     }
@@ -5925,11 +5925,11 @@
        {
         "kind": "player",
         "label": "A.J. Brown (WR)",
-        "value": 2521
+        "value": 2531
        }
       ],
-      "got_now": 2521,
-      "gave_now": 1630,
+      "got_now": 2531,
+      "gave_now": 1633,
       "grade": "B"
      },
      "8": {
@@ -5942,7 +5942,7 @@
        {
         "kind": "player",
         "label": "Elijah Moore (WR)",
-        "value": 2
+        "value": 5
        },
        {
         "kind": "pick",
@@ -5952,8 +5952,8 @@
         "value": 0
        }
       ],
-      "got_now": 1630,
-      "gave_now": 2521,
+      "got_now": 1633,
+      "gave_now": 2531,
       "grade": "D"
      }
     }
@@ -5967,57 +5967,57 @@
     "id": "13345",
     "name": "Jonah Coleman",
     "pos": "RB",
-    "value": 3164,
-    "change": 1480
+    "value": 3147,
+    "change": 1464
    },
    {
     "id": "9221",
     "name": "Jahmyr Gibbs",
     "pos": "RB",
-    "value": 10406,
-    "change": 1334
+    "value": 10405,
+    "change": 1326
    },
    {
     "id": "11584",
     "name": "Bucky Irving",
     "pos": "RB",
     "value": 4385,
-    "change": 1304
+    "change": 1312
    },
    {
     "id": "11604",
     "name": "Brock Bowers",
     "pos": "TE",
-    "value": 5800,
-    "change": 1280
+    "value": 5784,
+    "change": 1245
    },
    {
     "id": "12501",
     "name": "Matthew Golden",
     "pos": "WR",
-    "value": 3976,
-    "change": 918
+    "value": 3965,
+    "change": 917
    },
    {
     "id": "7594",
     "name": "Chuba Hubbard",
     "pos": "RB",
-    "value": 2889,
-    "change": 912
+    "value": 2887,
+    "change": 906
    },
    {
     "id": "13337",
     "name": "Emmett Johnson",
     "pos": "RB",
-    "value": 2139,
-    "change": 858
+    "value": 2132,
+    "change": 851
    },
    {
-    "id": "12490",
-    "name": "Bhayshul Tuten",
-    "pos": "RB",
-    "value": 3408,
-    "change": 841
+    "id": "8131",
+    "name": "Isaiah Likely",
+    "pos": "TE",
+    "value": 2964,
+    "change": 845
    }
   ],
   "fallers": [
@@ -6025,57 +6025,57 @@
     "id": "7564",
     "name": "Ja'Marr Chase",
     "pos": "WR",
-    "value": 10029,
-    "change": -1488
+    "value": 10028,
+    "change": -1481
    },
    {
     "id": "5859",
     "name": "A.J. Brown",
     "pos": "WR",
-    "value": 2521,
-    "change": -1302
-   },
-   {
-    "id": "11635",
-    "name": "Ladd McConkey",
-    "pos": "WR",
-    "value": 2751,
-    "change": -1069
+    "value": 2531,
+    "change": -1335
    },
    {
     "id": "4881",
     "name": "Lamar Jackson",
     "pos": "QB",
-    "value": 3241,
-    "change": -1054
+    "value": 3236,
+    "change": -1085
+   },
+   {
+    "id": "11635",
+    "name": "Ladd McConkey",
+    "pos": "WR",
+    "value": 2764,
+    "change": -1061
    },
    {
     "id": "12514",
     "name": "Emeka Egbuka",
     "pos": "WR",
-    "value": 3433,
-    "change": -1013
+    "value": 3418,
+    "change": -1035
    },
    {
     "id": "7526",
     "name": "Jaylen Waddle",
     "pos": "WR",
-    "value": 2415,
-    "change": -989
+    "value": 2421,
+    "change": -1006
    },
    {
-    "id": "8112",
-    "name": "Drake London",
+    "id": "7525",
+    "name": "DeVonta Smith",
     "pos": "WR",
-    "value": 4898,
-    "change": -757
+    "value": 3476,
+    "change": -747
    },
    {
     "id": "8146",
     "name": "Garrett Wilson",
     "pos": "WR",
-    "value": 4019,
-    "change": -743
+    "value": 4001,
+    "change": -722
    }
   ]
  }
