@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T05:29+00:00",
+ "generated": "2026-11-29T17:33+00:00",
  "seasons": [
   2023,
   2024,
@@ -3223,7 +3223,7 @@
      "owner": "6",
      "player": "Jadarian Price",
      "pos": "RB",
-     "rank": 73,
+     "rank": 74,
      "pos_rank": "RB23"
     },
     {
@@ -3256,14 +3256,14 @@
      "player": "Fernando Mendoza",
      "pos": "QB",
      "rank": 91,
-     "pos_rank": "QB14"
+     "pos_rank": "QB15"
     },
     {
      "pick": 7,
      "owner": "7",
      "player": "Kenyon Sadiq",
      "pos": "TE",
-     "rank": 87,
+     "rank": 88,
      "pos_rank": "TE12"
     },
     {
@@ -3279,7 +3279,7 @@
      "owner": "1",
      "player": "Omar Cooper",
      "pos": "WR",
-     "rank": 89,
+     "rank": 87,
      "pos_rank": "WR34"
     },
     {
@@ -3295,8 +3295,8 @@
      "owner": "2",
      "player": "Chris Bell",
      "pos": "WR",
-     "rank": 153,
-     "pos_rank": "WR64"
+     "rank": 151,
+     "pos_rank": "WR63"
     },
     {
      "pick": 12,
@@ -3304,7 +3304,7 @@
      "player": "Eli Stowers",
      "pos": "TE",
      "rank": 144,
-     "pos_rank": "TE19"
+     "pos_rank": "TE20"
     }
    ]
   },
@@ -3333,7 +3333,7 @@
      "owner": "6",
      "player": "Tetairoa McMillan",
      "pos": "WR",
-     "rank": 21,
+     "rank": 19,
      "pos_rank": "WR10"
     },
     {
@@ -3341,23 +3341,23 @@
      "owner": "7",
      "player": "TreVeyon Henderson",
      "pos": "RB",
-     "rank": 84,
-     "pos_rank": "RB28"
+     "rank": 86,
+     "pos_rank": "RB29"
     },
     {
      "pick": 5,
      "owner": "9",
      "player": "Quinshon Judkins",
      "pos": "RB",
-     "rank": 50,
-     "pos_rank": "RB17"
+     "rank": 48,
+     "pos_rank": "RB16"
     },
     {
      "pick": 6,
      "owner": "3",
      "player": "Travis Hunter",
      "pos": "WR",
-     "rank": 182,
+     "rank": 184,
      "pos_rank": "WR76"
     },
     {
@@ -3365,8 +3365,8 @@
      "owner": "2",
      "player": "Tyler Warren",
      "pos": "TE",
-     "rank": 55,
-     "pos_rank": "TE5"
+     "rank": 54,
+     "pos_rank": "TE4"
     },
     {
      "pick": 8,
@@ -3381,7 +3381,7 @@
      "owner": "11",
      "player": "Emeka Egbuka",
      "pos": "WR",
-     "rank": 41,
+     "rank": 42,
      "pos_rank": "WR22"
     },
     {
@@ -3405,8 +3405,8 @@
      "owner": "12",
      "player": "Kaleb Johnson",
      "pos": "RB",
-     "rank": 217,
-     "pos_rank": "RB59"
+     "rank": 214,
+     "pos_rank": "RB58"
     }
    ]
   },
@@ -3419,8 +3419,8 @@
      "owner": "12",
      "player": "Marvin Harrison",
      "pos": "WR",
-     "rank": 97,
-     "pos_rank": "WR37"
+     "rank": 98,
+     "pos_rank": "WR38"
     },
     {
      "pick": 2,
@@ -3443,15 +3443,15 @@
      "owner": "5",
      "player": "Caleb Williams",
      "pos": "QB",
-     "rank": 37,
-     "pos_rank": "QB4"
+     "rank": 36,
+     "pos_rank": "QB3"
     },
     {
      "pick": 5,
      "owner": "11",
      "player": "Jayden Daniels",
      "pos": "QB",
-     "rank": 52,
+     "rank": 53,
      "pos_rank": "QB9"
     },
     {
@@ -3459,7 +3459,7 @@
      "owner": "6",
      "player": "Rome Odunze",
      "pos": "WR",
-     "rank": 57,
+     "rank": 56,
      "pos_rank": "WR24"
     },
     {
@@ -3467,15 +3467,15 @@
      "owner": "1",
      "player": "Jonathon Brooks",
      "pos": "RB",
-     "rank": 118,
-     "pos_rank": "RB37"
+     "rank": 119,
+     "pos_rank": "RB38"
     },
     {
      "pick": 8,
      "owner": "3",
      "player": "Keon Coleman",
      "pos": "WR",
-     "rank": 186,
+     "rank": 185,
      "pos_rank": "WR77"
     },
     {
@@ -3483,24 +3483,24 @@
      "owner": "8",
      "player": "Xavier Worthy",
      "pos": "WR",
-     "rank": 130,
-     "pos_rank": "WR53"
+     "rank": 126,
+     "pos_rank": "WR52"
     },
     {
      "pick": 10,
      "owner": "2",
      "player": "Brian Thomas",
      "pos": "WR",
-     "rank": 106,
-     "pos_rank": "WR44"
+     "rank": 103,
+     "pos_rank": "WR43"
     },
     {
      "pick": 11,
      "owner": "7",
      "player": "Xavier Legette",
      "pos": "WR",
-     "rank": 289,
-     "pos_rank": "WR119"
+     "rank": 290,
+     "pos_rank": "WR120"
     },
     {
      "pick": 12,
@@ -3553,7 +3553,7 @@
      "owner": "12",
      "player": "Christian McCaffrey",
      "pos": "RB",
-     "rank": 20,
+     "rank": 21,
      "pos_rank": "RB8"
     },
     {
@@ -3585,7 +3585,7 @@
      "owner": "2",
      "player": "Josh Allen",
      "pos": "QB",
-     "rank": 16,
+     "rank": 15,
      "pos_rank": "QB1"
     },
     {
@@ -3593,7 +3593,7 @@
      "owner": "9",
      "player": "Jalen Hurts",
      "pos": "QB",
-     "rank": 83,
+     "rank": 84,
      "pos_rank": "QB13"
     },
     {
@@ -3601,15 +3601,15 @@
      "owner": "11",
      "player": "Tyreek Hill",
      "pos": "WR",
-     "rank": 211,
-     "pos_rank": "WR88"
+     "rank": 216,
+     "pos_rank": "WR91"
     },
     {
      "pick": 12,
      "owner": "6",
      "player": "Jonathan Taylor",
      "pos": "RB",
-     "rank": 19,
+     "rank": 20,
      "pos_rank": "RB7"
     }
    ]
