@@ -121,7 +121,7 @@
   "name": "Emari Demercado",
   "pos": "RB",
   "pos_rank": "RB108",
-  "rank": 412,
+  "rank": 411,
   "team": "HOU",
   "value": 21
  },
@@ -344,8 +344,8 @@
   "injury_part": "",
   "name": "Theo Johnson",
   "pos": "TE",
-  "pos_rank": "TE49",
-  "rank": 323,
+  "pos_rank": "TE50",
+  "rank": 325,
   "team": "NYG",
   "value": 146
  },
@@ -652,8 +652,8 @@
   "injury_part": "",
   "name": "Devaughn Vele",
   "pos": "WR",
-  "pos_rank": "WR90",
-  "rank": 212,
+  "pos_rank": "WR89",
+  "rank": 211,
   "team": "NO",
   "value": 774
  },
@@ -1311,7 +1311,7 @@
   "name": "Lan Larison",
   "pos": "RB",
   "pos_rank": "RB107",
-  "rank": 407,
+  "rank": 406,
   "team": "NE",
   "value": 26
  },
@@ -1338,8 +1338,8 @@
   "injury_part": "Coach's Decision",
   "name": "Elijah Sarratt",
   "pos": "WR",
-  "pos_rank": "WR106",
-  "rank": 251,
+  "pos_rank": "WR105",
+  "rank": 249,
   "team": "BAL",
   "value": 440
  },
@@ -1366,8 +1366,8 @@
   "injury_part": "",
   "name": "CJ Daniels",
   "pos": "WR",
-  "pos_rank": "WR124",
-  "rank": 305,
+  "pos_rank": "WR125",
+  "rank": 306,
   "team": "LAR",
   "value": 199
  },
@@ -1395,7 +1395,7 @@
   "name": "Josh Cuevas",
   "pos": "TE",
   "pos_rank": "TE52",
-  "rank": 333,
+  "rank": 331,
   "team": "BAL",
   "value": 132
  },
@@ -1661,7 +1661,7 @@
   "name": "Cade Klubnik",
   "pos": "QB",
   "pos_rank": "QB52",
-  "rank": 296,
+  "rank": 297,
   "team": "NYJ",
   "value": 221
  },
@@ -1857,7 +1857,7 @@
   "name": "J'Mari Taylor",
   "pos": "RB",
   "pos_rank": "RB104",
-  "rank": 390,
+  "rank": 388,
   "team": "JAX",
   "value": 39
  },
@@ -1941,7 +1941,7 @@
   "name": "Jam Miller",
   "pos": "RB",
   "pos_rank": "RB112",
-  "rank": 427,
+  "rank": 425,
   "team": "ATL",
   "value": 13
  },
@@ -1955,7 +1955,7 @@
   "name": "Garrett Nussmeier",
   "pos": "QB",
   "pos_rank": "QB67",
-  "rank": 394,
+  "rank": 393,
   "team": "KC",
   "value": 35
  },
@@ -2025,7 +2025,7 @@
   "name": "Roman Hemby",
   "pos": "RB",
   "pos_rank": "RB118",
-  "rank": 435,
+  "rank": 434,
   "team": "LV",
   "value": 8
  },
@@ -2052,8 +2052,8 @@
   "injury_part": "",
   "name": "Bryce Lance",
   "pos": "WR",
-  "pos_rank": "WR105",
-  "rank": 249,
+  "pos_rank": "WR106",
+  "rank": 251,
   "team": "NO",
   "value": 440
  },
@@ -2319,7 +2319,7 @@
   "name": "Demarcus Robinson",
   "pos": "WR",
   "pos_rank": "WR172",
-  "rank": 453,
+  "rank": 441,
   "team": "SF",
   "value": 7
  },
@@ -2962,8 +2962,8 @@
   "injury_part": "",
   "name": "Jerry Jeudy",
   "pos": "WR",
-  "pos_rank": "WR89",
-  "rank": 211,
+  "pos_rank": "WR90",
+  "rank": 212,
   "team": "CLE",
   "value": 774
  },
@@ -3691,7 +3691,7 @@
   "name": "Tyquan Thornton",
   "pos": "WR",
   "pos_rank": "WR116",
-  "rank": 280,
+  "rank": 279,
   "team": "KC",
   "value": 270
  },
