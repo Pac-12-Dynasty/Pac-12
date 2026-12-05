@@ -121,7 +121,7 @@
   "name": "Emari Demercado",
   "pos": "RB",
   "pos_rank": "RB108",
-  "rank": 410,
+  "rank": 409,
   "team": "HOU",
   "value": 24
  },
@@ -205,7 +205,7 @@
   "name": "Spencer Rattler",
   "pos": "QB",
   "pos_rank": "QB45",
-  "rank": 269,
+  "rank": 270,
   "team": "NO",
   "value": 317
  },
@@ -456,8 +456,8 @@
   "injury_part": "Knee",
   "name": "Xavier Legette",
   "pos": "WR",
-  "pos_rank": "WR140",
-  "rank": 342,
+  "pos_rank": "WR141",
+  "rank": 343,
   "team": "CAR",
   "value": 112
  },
@@ -541,7 +541,7 @@
   "name": "Keon Coleman",
   "pos": "WR",
   "pos_rank": "WR77",
-  "rank": 181,
+  "rank": 182,
   "team": "BUF",
   "value": 1005
  },
@@ -611,7 +611,7 @@
   "name": "Kirk Cousins",
   "pos": "QB",
   "pos_rank": "QB29",
-  "rank": 182,
+  "rank": 181,
   "team": "MIN",
   "value": 1005
  },
@@ -1157,7 +1157,7 @@
   "name": "TreVeyon Henderson",
   "pos": "RB",
   "pos_rank": "RB30",
-  "rank": 93,
+  "rank": 92,
   "team": "NE",
   "value": 2017
  },
@@ -1325,7 +1325,7 @@
   "name": "Darius Cooper",
   "pos": "WR",
   "pos_rank": "WR134",
-  "rank": 328,
+  "rank": 327,
   "team": "PHI",
   "value": 148
  },
@@ -1395,7 +1395,7 @@
   "name": "Josh Cuevas",
   "pos": "TE",
   "pos_rank": "TE52",
-  "rank": 330,
+  "rank": 329,
   "team": "BAL",
   "value": 143
  },
@@ -1549,7 +1549,7 @@
   "name": "Nicholas Singleton",
   "pos": "RB",
   "pos_rank": "RB52",
-  "rank": 183,
+  "rank": 184,
   "team": "TEN",
   "value": 1004
  },
@@ -1661,7 +1661,7 @@
   "name": "Cade Klubnik",
   "pos": "QB",
   "pos_rank": "QB52",
-  "rank": 298,
+  "rank": 297,
   "team": "NYJ",
   "value": 230
  },
@@ -1773,7 +1773,7 @@
   "name": "Kenyon Sadiq",
   "pos": "TE",
   "pos_rank": "TE12",
-  "rank": 92,
+  "rank": 93,
   "team": "NYJ",
   "value": 2017
  },
@@ -1843,7 +1843,7 @@
   "name": "Demond Claiborne",
   "pos": "RB",
   "pos_rank": "RB72",
-  "rank": 270,
+  "rank": 269,
   "team": "MIN",
   "value": 317
  },
@@ -1899,7 +1899,7 @@
   "name": "Brenen Thompson",
   "pos": "WR",
   "pos_rank": "WR146",
-  "rank": 363,
+  "rank": 362,
   "team": "LAC",
   "value": 80
  },
@@ -1969,7 +1969,7 @@
   "name": "Kaytron Allen",
   "pos": "RB",
   "pos_rank": "RB75",
-  "rank": 281,
+  "rank": 280,
   "team": "MIA",
   "value": 284
  },
@@ -2024,8 +2024,8 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB124",
-  "rank": 458,
+  "pos_rank": "RB126",
+  "rank": 466,
   "team": "LV",
   "value": 2
  },
@@ -2305,7 +2305,7 @@
   "name": "Tyler Higbee",
   "pos": "TE",
   "pos_rank": "TE43",
-  "rank": 280,
+  "rank": 281,
   "team": "LAR",
   "value": 284
  },
@@ -2318,8 +2318,8 @@
   "injury_part": "",
   "name": "Demarcus Robinson",
   "pos": "WR",
-  "pos_rank": "WR173",
-  "rank": 455,
+  "pos_rank": "WR174",
+  "rank": 458,
   "team": "SF",
   "value": 2
  },
@@ -3047,7 +3047,7 @@
   "name": "Brandon Aiyuk",
   "pos": "WR",
   "pos_rank": "WR78",
-  "rank": 184,
+  "rank": 183,
   "team": "WAS",
   "value": 1004
  },
