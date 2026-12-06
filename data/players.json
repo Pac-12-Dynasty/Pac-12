@@ -233,7 +233,7 @@
   "name": "J.J. McCarthy",
   "pos": "QB",
   "pos_rank": "QB25",
-  "rank": 165,
+  "rank": 166,
   "team": "NYG",
   "value": 1122
  },
@@ -275,7 +275,7 @@
   "name": "Audric Estime",
   "pos": "RB",
   "pos_rank": "RB79",
-  "rank": 295,
+  "rank": 294,
   "team": "NO",
   "value": 225
  },
@@ -597,7 +597,7 @@
   "name": "Kirk Cousins",
   "pos": "QB",
   "pos_rank": "QB29",
-  "rank": 183,
+  "rank": 182,
   "team": "MIN",
   "value": 993
  },
@@ -737,7 +737,7 @@
   "name": "Jack Bech",
   "pos": "WR",
   "pos_rank": "WR83",
-  "rank": 199,
+  "rank": 198,
   "team": "LV",
   "value": 861
  },
@@ -877,7 +877,7 @@
   "name": "Tory Horton",
   "pos": "WR",
   "pos_rank": "WR101",
-  "rank": 242,
+  "rank": 243,
   "team": "SEA",
   "value": 476
  },
@@ -891,7 +891,7 @@
   "name": "Mason Taylor",
   "pos": "TE",
   "pos_rank": "TE33",
-  "rank": 204,
+  "rank": 205,
   "team": "NYJ",
   "value": 815
  },
@@ -1086,8 +1086,8 @@
   "injury_part": "",
   "name": "Luther Burden III",
   "pos": "WR",
-  "pos_rank": "WR16",
-  "rank": 29,
+  "pos_rank": "WR15",
+  "rank": 28,
   "team": "CHI",
   "value": 4088
  },
@@ -1367,7 +1367,7 @@
   "name": "CJ Daniels",
   "pos": "WR",
   "pos_rank": "WR132",
-  "rank": 324,
+  "rank": 323,
   "team": "LAR",
   "value": 154
  },
@@ -1549,7 +1549,7 @@
   "name": "Nicholas Singleton",
   "pos": "RB",
   "pos_rank": "RB52",
-  "rank": 182,
+  "rank": 183,
   "team": "TEN",
   "value": 993
  },
@@ -1787,7 +1787,7 @@
   "name": "Deion Burks",
   "pos": "WR",
   "pos_rank": "WR127",
-  "rank": 313,
+  "rank": 314,
   "team": "IND",
   "value": 175
  },
@@ -1899,7 +1899,7 @@
   "name": "Brenen Thompson",
   "pos": "WR",
   "pos_rank": "WR142",
-  "rank": 356,
+  "rank": 357,
   "team": "LAC",
   "value": 87
  },
@@ -1941,7 +1941,7 @@
   "name": "Jam Miller",
   "pos": "RB",
   "pos_rank": "RB107",
-  "rank": 401,
+  "rank": 400,
   "team": "ATL",
   "value": 31
  },
@@ -1955,7 +1955,7 @@
   "name": "Garrett Nussmeier",
   "pos": "QB",
   "pos_rank": "QB67",
-  "rank": 383,
+  "rank": 382,
   "team": "KC",
   "value": 57
  },
@@ -2024,8 +2024,8 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB117",
-  "rank": 438,
+  "pos_rank": "RB118",
+  "rank": 444,
   "team": "LV",
   "value": 3
  },
@@ -2137,7 +2137,7 @@
   "name": "Travis Kelce",
   "pos": "TE",
   "pos_rank": "TE16",
-  "rank": 131,
+  "rank": 130,
   "team": "KC",
   "value": 1418
  },
@@ -2151,7 +2151,7 @@
   "name": "Keenan Allen",
   "pos": "WR",
   "pos_rank": "WR86",
-  "rank": 205,
+  "rank": 204,
   "team": "SF",
   "value": 815
  },
@@ -2305,7 +2305,7 @@
   "name": "Tyler Higbee",
   "pos": "TE",
   "pos_rank": "TE43",
-  "rank": 286,
+  "rank": 287,
   "team": "LAR",
   "value": 254
  },
@@ -2318,8 +2318,8 @@
   "injury_part": "",
   "name": "Demarcus Robinson",
   "pos": "WR",
-  "pos_rank": "WR170",
-  "rank": 432,
+  "pos_rank": "WR171",
+  "rank": 437,
   "team": "SF",
   "value": 3
  },
@@ -2374,8 +2374,8 @@
   "injury_part": "",
   "name": "Kalif Raymond",
   "pos": "WR",
-  "pos_rank": "WR138",
-  "rank": 339,
+  "pos_rank": "WR137",
+  "rank": 338,
   "team": "CHI",
   "value": 119
  },
@@ -2473,7 +2473,7 @@
   "name": "Samaje Perine",
   "pos": "RB",
   "pos_rank": "RB57",
-  "rank": 207,
+  "rank": 208,
   "team": "CIN",
   "value": 794
  },
@@ -2851,7 +2851,7 @@
   "name": "Terry McLaurin",
   "pos": "WR",
   "pos_rank": "WR54",
-  "rank": 130,
+  "rank": 131,
   "team": "WAS",
   "value": 1418
  },
@@ -3257,7 +3257,7 @@
   "name": "Kenny Gainwell",
   "pos": "RB",
   "pos_rank": "RB50",
-  "rank": 166,
+  "rank": 165,
   "team": "TB",
   "value": 1122
  },
@@ -3509,7 +3509,7 @@
   "name": "Rachaad White",
   "pos": "RB",
   "pos_rank": "RB55",
-  "rank": 198,
+  "rank": 199,
   "team": "WAS",
   "value": 861
  },
@@ -3522,8 +3522,8 @@
   "injury_part": "",
   "name": "George Pickens",
   "pos": "WR",
-  "pos_rank": "WR15",
-  "rank": 28,
+  "pos_rank": "WR16",
+  "rank": 29,
   "team": "DAL",
   "value": 4088
  },
@@ -3691,7 +3691,7 @@
   "name": "Tyquan Thornton",
   "pos": "WR",
   "pos_rank": "WR117",
-  "rank": 287,
+  "rank": 286,
   "team": "KC",
   "value": 254
  },
