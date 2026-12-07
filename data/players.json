@@ -93,7 +93,7 @@
   "name": "Dalton Kincaid",
   "pos": "TE",
   "pos_rank": "TE11",
-  "rank": 88,
+  "rank": 87,
   "team": "BUF",
   "value": 2134
  },
@@ -428,8 +428,8 @@
   "injury_part": "",
   "name": "Xavier Worthy",
   "pos": "WR",
-  "pos_rank": "WR61",
-  "rank": 144,
+  "pos_rank": "WR60",
+  "rank": 143,
   "team": "KC",
   "value": 1268
  },
@@ -611,7 +611,7 @@
   "name": "Kirk Cousins",
   "pos": "QB",
   "pos_rank": "QB28",
-  "rank": 179,
+  "rank": 180,
   "team": "MIN",
   "value": 1003
  },
@@ -695,7 +695,7 @@
   "name": "Jordan James",
   "pos": "RB",
   "pos_rank": "RB93",
-  "rank": 356,
+  "rank": 357,
   "team": "SF",
   "value": 97
  },
@@ -1787,7 +1787,7 @@
   "name": "Kenyon Sadiq",
   "pos": "TE",
   "pos_rank": "TE12",
-  "rank": 94,
+  "rank": 93,
   "team": "NYJ",
   "value": 2031
  },
@@ -1926,7 +1926,7 @@
   "injury_part": "",
   "name": "Zach Ertz",
   "pos": "TE",
-  "pos_rank": "TE75",
+  "pos_rank": "TE73",
   "rank": 435,
   "team": "PHI",
   "value": 10
@@ -2052,8 +2052,8 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB114",
-  "rank": 426,
+  "pos_rank": "RB113",
+  "rank": 425,
   "team": "LV",
   "value": 11
  },
@@ -2277,7 +2277,7 @@
   "name": "Jared Goff",
   "pos": "QB",
   "pos_rank": "QB15",
-  "rank": 93,
+  "rank": 94,
   "team": "DET",
   "value": 2031
  },
@@ -2346,8 +2346,8 @@
   "injury_part": "",
   "name": "Demarcus Robinson",
   "pos": "WR",
-  "pos_rank": "WR174",
-  "rank": 458,
+  "pos_rank": "WR173",
+  "rank": 447,
   "team": "SF",
   "value": 9
  },
@@ -2431,7 +2431,7 @@
   "name": "Alvin Kamara",
   "pos": "RB",
   "pos_rank": "RB64",
-  "rank": 237,
+  "rank": 236,
   "team": "NO",
   "value": 568
  },
@@ -2459,7 +2459,7 @@
   "name": "Cooper Kupp",
   "pos": "WR",
   "pos_rank": "WR98",
-  "rank": 236,
+  "rank": 237,
   "team": "SEA",
   "value": 568
  },
@@ -2836,8 +2836,8 @@
   "injury_part": "Shoulder",
   "name": "Deebo Samuel Sr.",
   "pos": "WR",
-  "pos_rank": "WR60",
-  "rank": 143,
+  "pos_rank": "WR61",
+  "rank": 144,
   "team": "SF",
   "value": 1268
  },
@@ -3061,7 +3061,7 @@
   "name": "Brandon Aiyuk",
   "pos": "WR",
   "pos_rank": "WR77",
-  "rank": 180,
+  "rank": 179,
   "team": "WAS",
   "value": 1003
  },
@@ -3116,8 +3116,8 @@
   "injury_part": "",
   "name": "Michael Pittman Jr.",
   "pos": "WR",
-  "pos_rank": "WR53",
-  "rank": 128,
+  "pos_rank": "WR54",
+  "rank": 129,
   "team": "PIT",
   "value": 1427
  },
@@ -3970,8 +3970,8 @@
   "injury_part": "Shoulder",
   "name": "Tank Dell",
   "pos": "WR",
-  "pos_rank": "WR54",
-  "rank": 129,
+  "pos_rank": "WR53",
+  "rank": 128,
   "team": "HOU",
   "value": 1427
  },
@@ -4055,7 +4055,7 @@
   "name": "Zach Charbonnet",
   "pos": "RB",
   "pos_rank": "RB30",
-  "rank": 87,
+  "rank": 88,
   "team": "SEA",
   "value": 2134
  },
