@@ -79,7 +79,7 @@
   "name": "Michael Wilson",
   "pos": "WR",
   "pos_rank": "WR37",
-  "rank": 91,
+  "rank": 92,
   "team": "ARI",
   "value": 2071
  },
@@ -359,7 +359,7 @@
   "name": "Theo Johnson",
   "pos": "TE",
   "pos_rank": "TE51",
-  "rank": 331,
+  "rank": 333,
   "team": "NYG",
   "value": 129
  },
@@ -456,8 +456,8 @@
   "injury_part": "Knee",
   "name": "Xavier Legette",
   "pos": "WR",
-  "pos_rank": "WR137",
-  "rank": 339,
+  "pos_rank": "WR136",
+  "rank": 337,
   "team": "CAR",
   "value": 120
  },
@@ -1030,8 +1030,8 @@
   "injury_part": "",
   "name": "Jalen Milroe",
   "pos": "QB",
-  "pos_rank": "QB48",
-  "rank": 284,
+  "pos_rank": "QB47",
+  "rank": 283,
   "team": "SEA",
   "value": 293
  },
@@ -1283,7 +1283,7 @@
   "name": "KeAndre Lambert-Smith",
   "pos": "WR",
   "pos_rank": "WR166",
-  "rank": 413,
+  "rank": 412,
   "team": "LAC",
   "value": 23
  },
@@ -1800,8 +1800,8 @@
   "injury_part": "",
   "name": "Deion Burks",
   "pos": "WR",
-  "pos_rank": "WR136",
-  "rank": 337,
+  "pos_rank": "WR137",
+  "rank": 339,
   "team": "IND",
   "value": 120
  },
@@ -1968,8 +1968,8 @@
   "injury_part": "",
   "name": "Jam Miller",
   "pos": "RB",
-  "pos_rank": "RB115",
-  "rank": 434,
+  "pos_rank": "RB118",
+  "rank": 441,
   "team": "ATL",
   "value": 3
  },
@@ -2053,7 +2053,7 @@
   "name": "Roman Hemby",
   "pos": "RB",
   "pos_rank": "RB116",
-  "rank": 438,
+  "rank": 437,
   "team": "LV",
   "value": 3
  },
@@ -2347,7 +2347,7 @@
   "name": "Demarcus Robinson",
   "pos": "WR",
   "pos_rank": "WR170",
-  "rank": 435,
+  "rank": 430,
   "team": "SF",
   "value": 3
  },
@@ -2402,8 +2402,8 @@
   "injury_part": "",
   "name": "Kalif Raymond",
   "pos": "WR",
-  "pos_rank": "WR143",
-  "rank": 354,
+  "pos_rank": "WR142",
+  "rank": 353,
   "team": "CHI",
   "value": 90
  },
@@ -2444,8 +2444,8 @@
   "injury_part": "Shoulder",
   "name": "Chris Godwin Jr.",
   "pos": "WR",
-  "pos_rank": "WR78",
-  "rank": 184,
+  "pos_rank": "WR79",
+  "rank": 185,
   "team": "TB",
   "value": 991
  },
@@ -2626,8 +2626,8 @@
   "injury_part": "",
   "name": "Mason Rudolph",
   "pos": "QB",
-  "pos_rank": "QB47",
-  "rank": 283,
+  "pos_rank": "QB48",
+  "rank": 284,
   "team": "PIT",
   "value": 293
  },
@@ -2795,7 +2795,7 @@
   "name": "Josh Jacobs",
   "pos": "RB",
   "pos_rank": "RB30",
-  "rank": 92,
+  "rank": 91,
   "team": "GB",
   "value": 2071
  },
@@ -3060,8 +3060,8 @@
   "injury_part": "",
   "name": "Brandon Aiyuk",
   "pos": "WR",
-  "pos_rank": "WR79",
-  "rank": 185,
+  "pos_rank": "WR78",
+  "rank": 184,
   "team": "WAS",
   "value": 991
  },
@@ -3425,7 +3425,7 @@
   "name": "Zonovan Knight",
   "pos": "RB",
   "pos_rank": "RB81",
-  "rank": 306,
+  "rank": 307,
   "team": "ARI",
   "value": 226
  },
