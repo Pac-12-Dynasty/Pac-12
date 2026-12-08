@@ -751,7 +751,7 @@
   "name": "Jack Bech",
   "pos": "WR",
   "pos_rank": "WR85",
-  "rank": 202,
+  "rank": 201,
   "team": "LV",
   "value": 847
  },
@@ -779,7 +779,7 @@
   "name": "Tez Johnson",
   "pos": "WR",
   "pos_rank": "WR114",
-  "rank": 276,
+  "rank": 275,
   "team": "TB",
   "value": 326
  },
@@ -891,7 +891,7 @@
   "name": "Tory Horton",
   "pos": "WR",
   "pos_rank": "WR99",
-  "rank": 242,
+  "rank": 241,
   "team": "SEA",
   "value": 535
  },
@@ -905,7 +905,7 @@
   "name": "Mason Taylor",
   "pos": "TE",
   "pos_rank": "TE31",
-  "rank": 200,
+  "rank": 199,
   "team": "NYJ",
   "value": 848
  },
@@ -1129,7 +1129,7 @@
   "name": "Shedeur Sanders",
   "pos": "QB",
   "pos_rank": "QB31",
-  "rank": 199,
+  "rank": 200,
   "team": "CLE",
   "value": 848
  },
@@ -1283,7 +1283,7 @@
   "name": "KeAndre Lambert-Smith",
   "pos": "WR",
   "pos_rank": "WR158",
-  "rank": 396,
+  "rank": 395,
   "team": "LAC",
   "value": 40
  },
@@ -1324,8 +1324,8 @@
   "injury_part": "",
   "name": "Lan Larison",
   "pos": "RB",
-  "pos_rank": "RB107",
-  "rank": 405,
+  "pos_rank": "RB106",
+  "rank": 403,
   "team": "NE",
   "value": 32
  },
@@ -1367,7 +1367,7 @@
   "name": "Fernando Mendoza",
   "pos": "QB",
   "pos_rank": "QB13",
-  "rank": 84,
+  "rank": 83,
   "team": "LV",
   "value": 2140
  },
@@ -1437,7 +1437,7 @@
   "name": "Ty Simpson",
   "pos": "QB",
   "pos_rank": "QB27",
-  "rank": 174,
+  "rank": 173,
   "team": "LAR",
   "value": 1041
  },
@@ -1451,7 +1451,7 @@
   "name": "Omar Cooper Jr.",
   "pos": "WR",
   "pos_rank": "WR34",
-  "rank": 83,
+  "rank": 84,
   "team": "NYJ",
   "value": 2140
  },
@@ -1590,8 +1590,8 @@
   "injury_part": "",
   "name": "Ja'Kobi Lane",
   "pos": "WR",
-  "pos_rank": "WR59",
-  "rank": 144,
+  "pos_rank": "WR60",
+  "rank": 145,
   "team": "BAL",
   "value": 1283
  },
@@ -1717,7 +1717,7 @@
   "name": "Ted Hurst III",
   "pos": "WR",
   "pos_rank": "WR65",
-  "rank": 154,
+  "rank": 155,
   "team": "TB",
   "value": 1202
  },
@@ -1871,7 +1871,7 @@
   "name": "J'Mari Taylor",
   "pos": "RB",
   "pos_rank": "RB96",
-  "rank": 364,
+  "rank": 365,
   "team": "JAX",
   "value": 78
  },
@@ -1968,8 +1968,8 @@
   "injury_part": "",
   "name": "Jam Miller",
   "pos": "RB",
-  "pos_rank": "RB119",
-  "rank": 443,
+  "pos_rank": "RB118",
+  "rank": 437,
   "team": "ATL",
   "value": 9
  },
@@ -2052,8 +2052,8 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB112",
-  "rank": 428,
+  "pos_rank": "RB117",
+  "rank": 434,
   "team": "LV",
   "value": 10
  },
@@ -2332,8 +2332,8 @@
   "injury_part": "",
   "name": "Tyler Higbee",
   "pos": "TE",
-  "pos_rank": "TE45",
-  "rank": 295,
+  "pos_rank": "TE44",
+  "rank": 294,
   "team": "LAR",
   "value": 262
  },
@@ -2346,8 +2346,8 @@
   "injury_part": "",
   "name": "Demarcus Robinson",
   "pos": "WR",
-  "pos_rank": "WR175",
-  "rank": 459,
+  "pos_rank": "WR173",
+  "rank": 453,
   "team": "SF",
   "value": 8
  },
@@ -2431,7 +2431,7 @@
   "name": "Alvin Kamara",
   "pos": "RB",
   "pos_rank": "RB66",
-  "rank": 241,
+  "rank": 242,
   "team": "NO",
   "value": 535
  },
@@ -2444,8 +2444,8 @@
   "injury_part": "Shoulder",
   "name": "Chris Godwin Jr.",
   "pos": "WR",
-  "pos_rank": "WR78",
-  "rank": 184,
+  "pos_rank": "WR77",
+  "rank": 183,
   "team": "TB",
   "value": 979
  },
@@ -2725,7 +2725,7 @@
   "name": "Courtland Sutton",
   "pos": "WR",
   "pos_rank": "WR73",
-  "rank": 173,
+  "rank": 174,
   "team": "DEN",
   "value": 1041
  },
@@ -2836,8 +2836,8 @@
   "injury_part": "Shoulder",
   "name": "Deebo Samuel Sr.",
   "pos": "WR",
-  "pos_rank": "WR60",
-  "rank": 145,
+  "pos_rank": "WR59",
+  "rank": 144,
   "team": "SF",
   "value": 1283
  },
@@ -3060,8 +3060,8 @@
   "injury_part": "",
   "name": "Brandon Aiyuk",
   "pos": "WR",
-  "pos_rank": "WR77",
-  "rank": 183,
+  "pos_rank": "WR78",
+  "rank": 184,
   "team": "WAS",
   "value": 979
  },
@@ -3509,7 +3509,7 @@
   "name": "Rachaad White",
   "pos": "RB",
   "pos_rank": "RB55",
-  "rank": 201,
+  "rank": 202,
   "team": "WAS",
   "value": 847
  },
@@ -3873,7 +3873,7 @@
   "name": "Michael Mayer",
   "pos": "TE",
   "pos_rank": "TE20",
-  "rank": 155,
+  "rank": 154,
   "team": "LV",
   "value": 1202
  },
