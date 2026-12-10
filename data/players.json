@@ -121,7 +121,7 @@
   "name": "Emari Demercado",
   "pos": "RB",
   "pos_rank": "RB104",
-  "rank": 386,
+  "rank": 387,
   "team": "HOU",
   "value": 57
  },
@@ -709,7 +709,7 @@
   "name": "Jordan James",
   "pos": "RB",
   "pos_rank": "RB83",
-  "rank": 314,
+  "rank": 313,
   "team": "SF",
   "value": 186
  },
@@ -1353,7 +1353,7 @@
   "name": "Lan Larison",
   "pos": "RB",
   "pos_rank": "RB109",
-  "rank": 406,
+  "rank": 405,
   "team": "NE",
   "value": 38
  },
@@ -1367,7 +1367,7 @@
   "name": "Darius Cooper",
   "pos": "WR",
   "pos_rank": "WR128",
-  "rank": 313,
+  "rank": 314,
   "team": "PHI",
   "value": 186
  },
@@ -1632,8 +1632,8 @@
   "injury_part": "",
   "name": "Makai Lemon",
   "pos": "WR",
-  "pos_rank": "WR32",
-  "rank": 74,
+  "pos_rank": "WR31",
+  "rank": 73,
   "team": "PHI",
   "value": 2455
  },
@@ -1856,8 +1856,8 @@
   "injury_part": "Quadriceps",
   "name": "Denzel Boston",
   "pos": "WR",
-  "pos_rank": "WR31",
-  "rank": 73,
+  "pos_rank": "WR32",
+  "rank": 74,
   "team": "CLE",
   "value": 2455
  },
@@ -1899,7 +1899,7 @@
   "name": "Eli Stowers",
   "pos": "TE",
   "pos_rank": "TE18",
-  "rank": 139,
+  "rank": 138,
   "team": "PHI",
   "value": 1368
  },
@@ -1940,8 +1940,8 @@
   "injury_part": "",
   "name": "Zach Ertz",
   "pos": "TE",
-  "pos_rank": "TE71",
-  "rank": 435,
+  "pos_rank": "TE70",
+  "rank": 431,
   "team": "PHI",
   "value": 7
  },
@@ -1983,7 +1983,7 @@
   "name": "Garrett Nussmeier",
   "pos": "QB",
   "pos_rank": "QB68",
-  "rank": 395,
+  "rank": 394,
   "team": "KC",
   "value": 48
  },
@@ -2052,8 +2052,8 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB119",
-  "rank": 434,
+  "pos_rank": "RB120",
+  "rank": 436,
   "team": "LV",
   "value": 7
  },
@@ -2473,7 +2473,7 @@
   "name": "Chris Godwin Jr.",
   "pos": "WR",
   "pos_rank": "WR79",
-  "rank": 187,
+  "rank": 188,
   "team": "TB",
   "value": 965
  },
@@ -2501,7 +2501,7 @@
   "name": "Patrick Mahomes",
   "pos": "QB",
   "pos_rank": "QB6",
-  "rank": 47,
+  "rank": 46,
   "team": "KC",
   "value": 3266
  },
@@ -2655,7 +2655,7 @@
   "name": "Mason Rudolph",
   "pos": "QB",
   "pos_rank": "QB47",
-  "rank": 288,
+  "rank": 287,
   "team": "PIT",
   "value": 284
  },
@@ -2711,7 +2711,7 @@
   "name": "Dalton Schultz",
   "pos": "TE",
   "pos_rank": "TE28",
-  "rank": 188,
+  "rank": 187,
   "team": "HOU",
   "value": 965
  },
@@ -3145,7 +3145,7 @@
   "name": "Michael Pittman Jr.",
   "pos": "WR",
   "pos_rank": "WR58",
-  "rank": 138,
+  "rank": 139,
   "team": "PIT",
   "value": 1368
  },
@@ -3355,7 +3355,7 @@
   "name": "Chuba Hubbard",
   "pos": "RB",
   "pos_rank": "RB16",
-  "rank": 46,
+  "rank": 47,
   "team": "CAR",
   "value": 3266
  },
@@ -3733,7 +3733,7 @@
   "name": "Isiah Pacheco",
   "pos": "RB",
   "pos_rank": "RB68",
-  "rank": 248,
+  "rank": 247,
   "team": "DET",
   "value": 491
  },
