@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T23:58+00:00",
+ "generated": "2026-12-10T00:27+00:00",
  "now_basis": "2026 so far",
  "owners": {
   "1": {
@@ -1503,7 +1503,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "2": {
       "items": [
@@ -1682,7 +1682,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "7": {
       "items": [
@@ -1701,7 +1701,7 @@
         "label": "2027 Round 1",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 3011
+        "value": 3007
        },
        {
         "kind": "pick",
@@ -1711,8 +1711,8 @@
         "value": 0
        }
       ],
-      "got_now": 4530,
-      "gave_now": 3572,
+      "got_now": 4526,
+      "gave_now": 3569,
       "grade": "B"
      },
      "10": {
@@ -1727,11 +1727,11 @@
         "label": "2028 Round 2",
         "from": "Olave\u2019s Medical Team",
         "player": null,
-        "value": 1498
+        "value": 1495
        }
       ],
-      "got_now": 3572,
-      "gave_now": 4530,
+      "got_now": 3569,
+      "gave_now": 4526,
       "grade": "D"
      }
     }
@@ -1853,7 +1853,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "4": {
       "items": [
@@ -2010,7 +2010,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "1": {
       "items": [
@@ -2024,10 +2024,10 @@
         "label": "2027 Round 1",
         "from": "Joe Buck Yourself",
         "player": null,
-        "value": 1976
+        "value": 1969
        }
       ],
-      "got_now": 3245,
+      "got_now": 3238,
       "gave_now": 9038,
       "grade": "F"
      },
@@ -2045,7 +2045,7 @@
        }
       ],
       "got_now": 9038,
-      "gave_now": 3245,
+      "gave_now": 3238,
       "grade": "A"
      }
     }
@@ -2149,7 +2149,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "6": {
       "items": [
@@ -2386,7 +2386,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "10": {
       "items": [
@@ -2405,25 +2405,25 @@
         "label": "2027 Round 1",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 3011
+        "value": 3007
        },
        {
         "kind": "pick",
         "label": "2027 Round 2",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 1321
+        "value": 1323
        },
        {
         "kind": "pick",
         "label": "2028 Round 2",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 1498
+        "value": 1495
        }
       ],
-      "got_now": 15030,
-      "gave_now": 11740,
+      "got_now": 15025,
+      "gave_now": 11763,
       "grade": "A"
      },
      "11": {
@@ -2462,18 +2462,18 @@
         "label": "2027 Round 3",
         "from": "Lamar Jackson Fan Club",
         "player": null,
-        "value": 544
+        "value": 576
        },
        {
         "kind": "pick",
         "label": "2028 Round 2",
         "from": "Lamar Jackson Fan Club",
         "player": null,
-        "value": 1298
+        "value": 1289
        }
       ],
-      "got_now": 11740,
-      "gave_now": 15030,
+      "got_now": 11763,
+      "gave_now": 15025,
       "grade": "F"
      }
     }
@@ -2554,7 +2554,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "7": {
       "items": [
@@ -2672,7 +2672,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "10": {
       "items": [
@@ -2789,7 +2789,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "1": {
       "items": [
@@ -2913,7 +2913,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "4": {
       "items": [
@@ -3038,7 +3038,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "2": {
       "items": [
@@ -3171,7 +3171,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "4": {
       "items": [
@@ -3327,7 +3327,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "4": {
       "items": [
@@ -3520,7 +3520,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "4": {
       "items": [
@@ -3681,7 +3681,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "9": {
       "items": [
@@ -3829,7 +3829,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "1": {
       "items": [
@@ -3943,7 +3943,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "7": {
       "items": [
@@ -4062,7 +4062,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "7": {
       "items": [
@@ -4203,7 +4203,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "9": {
       "items": [
@@ -4341,7 +4341,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "11": {
       "items": [
@@ -4477,7 +4477,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "5": {
       "items": [
@@ -4611,7 +4611,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "4": {
       "items": [
@@ -4759,7 +4759,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "4": {
       "items": [
@@ -4902,7 +4902,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "6": {
       "items": [
@@ -5053,7 +5053,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "1": {
       "items": [
@@ -5201,7 +5201,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "1": {
       "items": [
@@ -5335,7 +5335,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "2": {
       "items": [
@@ -5469,7 +5469,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "2": {
       "items": [
@@ -5611,7 +5611,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "1": {
       "items": [
@@ -5761,7 +5761,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "4": {
       "items": [
@@ -5918,7 +5918,7 @@
     }
    ],
    "hindsight": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "teams": {
      "2": {
       "items": [
