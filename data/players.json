@@ -2,36 +2,36 @@
  "10213": {
   "age": 25,
   "birth_date": "2001-03-08",
-  "dp_value": 1094,
-  "fc_value": 1067,
+  "dp_value": 1093,
+  "fc_value": 1064,
   "injury": "",
   "injury_part": "",
   "name": "Tre Tucker",
   "pos": "WR",
-  "pos_rank": "WR72",
-  "rank": 173,
+  "pos_rank": "WR73",
+  "rank": 174,
   "team": "LV",
-  "value": 1053
+  "value": 1051
  },
  "10218": {
   "age": 26,
   "birth_date": "2000-06-01",
-  "dp_value": 360,
-  "fc_value": 836,
+  "dp_value": 353,
+  "fc_value": 871,
   "injury": "",
   "injury_part": "",
   "name": "Xavier Hutchinson",
   "pos": "WR",
   "pos_rank": "WR98",
-  "rank": 238,
+  "rank": 236,
   "team": "HOU",
-  "value": 583
+  "value": 596
  },
  "10219": {
   "age": 27,
   "birth_date": "1999-09-26",
-  "dp_value": 1064,
-  "fc_value": 1279,
+  "dp_value": 1055,
+  "fc_value": 1272,
   "injury": "",
   "injury_part": "",
   "name": "Chris Rodriguez Jr.",
@@ -39,13 +39,13 @@
   "pos_rank": "RB49",
   "rank": 156,
   "team": "JAX",
-  "value": 1184
+  "value": 1176
  },
  "10222": {
   "age": 26,
   "birth_date": "2000-04-28",
-  "dp_value": 1127,
-  "fc_value": 1127,
+  "dp_value": 1126,
+  "fc_value": 1126,
   "injury": "IR",
   "injury_part": "Neck",
   "name": "Jayden Reed",
@@ -53,13 +53,13 @@
   "pos_rank": "WR68",
   "rank": 166,
   "team": "GB",
-  "value": 1098
+  "value": 1097
  },
  "10229": {
   "age": 26,
   "birth_date": "2000-04-22",
-  "dp_value": 2522,
-  "fc_value": 2351,
+  "dp_value": 2504,
+  "fc_value": 2344,
   "injury": "",
   "injury_part": "",
   "name": "Rashee Rice",
@@ -67,13 +67,13 @@
   "pos_rank": "WR30",
   "rank": 73,
   "team": "KC",
-  "value": 2374
+  "value": 2361
  },
  "10232": {
   "age": 26,
   "birth_date": "2000-02-23",
-  "dp_value": 2172,
-  "fc_value": 2018,
+  "dp_value": 2161,
+  "fc_value": 2012,
   "injury": "IR",
   "injury_part": "Neck",
   "name": "Michael Wilson",
@@ -81,13 +81,13 @@
   "pos_rank": "WR37",
   "rank": 92,
   "team": "ARI",
-  "value": 2041
+  "value": 2033
  },
  "10236": {
   "age": 27,
   "birth_date": "1999-10-18",
-  "dp_value": 2611,
-  "fc_value": 1790,
+  "dp_value": 2616,
+  "fc_value": 1787,
   "injury": "",
   "injury_part": "",
   "name": "Dalton Kincaid",
@@ -95,13 +95,13 @@
   "pos_rank": "TE10",
   "rank": 80,
   "team": "BUF",
-  "value": 2226
+  "value": 2227
  },
  "10859": {
   "age": 25,
   "birth_date": "2001-01-12",
-  "dp_value": 3340,
-  "fc_value": 2611,
+  "dp_value": 3331,
+  "fc_value": 2602,
   "injury": "",
   "injury_part": "",
   "name": "Sam LaPorta",
@@ -109,13 +109,13 @@
   "pos_rank": "TE6",
   "rank": 52,
   "team": "DET",
-  "value": 3009
+  "value": 3000
  },
  "11199": {
   "age": 27,
   "birth_date": "1999-01-20",
-  "dp_value": 38,
-  "fc_value": 38,
+  "dp_value": 37,
+  "fc_value": 37,
   "injury": "",
   "injury_part": "",
   "name": "Emari Demercado",
@@ -123,13 +123,13 @@
   "pos_rank": "RB110",
   "rank": 404,
   "team": "HOU",
-  "value": 38
+  "value": 37
  },
  "11435": {
   "age": 27,
   "birth_date": "1999-05-08",
-  "dp_value": 274,
-  "fc_value": 954,
+  "dp_value": 284,
+  "fc_value": 955,
   "injury": "",
   "injury_part": "",
   "name": "Emanuel Wilson",
@@ -137,7 +137,7 @@
   "pos_rank": "RB62",
   "rank": 230,
   "team": "SEA",
-  "value": 621
+  "value": 626
  },
  "11533": {
   "age": 31,
@@ -170,22 +170,22 @@
  "11557": {
   "age": 26,
   "birth_date": "2000-03-06",
-  "dp_value": 655,
-  "fc_value": 811,
+  "dp_value": 643,
+  "fc_value": 808,
   "injury": "",
   "injury_part": "",
   "name": "Joe Milton",
   "pos": "QB",
   "pos_rank": "QB35",
-  "rank": 217,
+  "rank": 218,
   "team": "PHI",
-  "value": 709
+  "value": 702
  },
  "11559": {
   "age": 26,
   "birth_date": "2000-05-08",
-  "dp_value": 1142,
-  "fc_value": 830,
+  "dp_value": 1139,
+  "fc_value": 832,
   "injury": "IR",
   "injury_part": "Shoulder",
   "name": "Michael Penix Jr.",
@@ -198,7 +198,7 @@
  "11560": {
   "age": 25,
   "birth_date": "2001-11-18",
-  "dp_value": 3605,
+  "dp_value": 3610,
   "fc_value": 4106,
   "injury": "",
   "injury_part": "",
@@ -207,27 +207,27 @@
   "pos_rank": "QB3",
   "rank": 36,
   "team": "CHI",
-  "value": 3731
+  "value": 3733
  },
  "11563": {
   "age": 26,
   "birth_date": "2000-02-25",
-  "dp_value": 1811,
-  "fc_value": 1791,
+  "dp_value": 1813,
+  "fc_value": 1790,
   "injury": "",
   "injury_part": "",
   "name": "Bo Nix",
   "pos": "QB",
   "pos_rank": "QB20",
-  "rank": 114,
+  "rank": 113,
   "team": "DEN",
   "value": 1743
  },
  "11564": {
   "age": 24,
   "birth_date": "2002-08-30",
-  "dp_value": 4210,
-  "fc_value": 3316,
+  "dp_value": 4211,
+  "fc_value": 3312,
   "injury": "Out",
   "injury_part": "Ankle",
   "name": "Drake Maye",
@@ -235,13 +235,13 @@
   "pos_rank": "QB4",
   "rank": 38,
   "team": "NE",
-  "value": 3641
+  "value": 3640
  },
  "11565": {
   "age": 23,
   "birth_date": "2003-01-20",
-  "dp_value": 1253,
-  "fc_value": 1066,
+  "dp_value": 1260,
+  "fc_value": 1055,
   "injury": "",
   "injury_part": "",
   "name": "J.J. McCarthy",
@@ -249,13 +249,13 @@
   "pos_rank": "QB24",
   "rank": 162,
   "team": "NYG",
-  "value": 1122
+  "value": 1120
  },
  "11566": {
   "age": 25,
   "birth_date": "2000-12-18",
-  "dp_value": 3227,
-  "fc_value": 2682,
+  "dp_value": 3241,
+  "fc_value": 2681,
   "injury": "",
   "injury_part": "",
   "name": "Jayden Daniels",
@@ -263,13 +263,13 @@
   "pos_rank": "QB9",
   "rank": 58,
   "team": "WAS",
-  "value": 2859
+  "value": 2865
  },
  "11576": {
   "age": 22,
   "birth_date": "2004-01-20",
-  "dp_value": 1633,
-  "fc_value": 2154,
+  "dp_value": 1636,
+  "fc_value": 2161,
   "injury": "",
   "injury_part": "",
   "name": "Braelon Allen",
@@ -277,27 +277,27 @@
   "pos_rank": "RB32",
   "rank": 97,
   "team": "NYJ",
-  "value": 1914
+  "value": 1919
  },
  "11579": {
   "age": 23,
   "birth_date": "2003-09-06",
-  "dp_value": 67,
-  "fc_value": 880,
+  "dp_value": 69,
+  "fc_value": 892,
   "injury": "",
   "injury_part": "",
   "name": "Audric Estime",
   "pos": "RB",
-  "pos_rank": "RB70",
-  "rank": 249,
+  "pos_rank": "RB69",
+  "rank": 246,
   "team": "NO",
-  "value": 479
+  "value": 486
  },
  "11581": {
   "age": 25,
   "birth_date": "2001-01-05",
   "dp_value": 526,
-  "fc_value": 370,
+  "fc_value": 362,
   "injury": "",
   "injury_part": "",
   "name": "MarShawn Lloyd",
@@ -305,27 +305,27 @@
   "pos_rank": "RB71",
   "rank": 251,
   "team": "GB",
-  "value": 453
+  "value": 449
  },
  "11583": {
   "age": 23,
   "birth_date": "2003-07-21",
   "dp_value": 1547,
-  "fc_value": 1211,
+  "fc_value": 1222,
   "injury": "",
   "injury_part": "",
   "name": "Jonathon Brooks",
   "pos": "RB",
   "pos_rank": "RB40",
-  "rank": 130,
+  "rank": 129,
   "team": "CAR",
-  "value": 1394
+  "value": 1399
  },
  "11584": {
   "age": 24,
   "birth_date": "2002-08-19",
-  "dp_value": 4087,
-  "fc_value": 5698,
+  "dp_value": 4095,
+  "fc_value": 5721,
   "injury": "",
   "injury_part": "",
   "name": "Bucky Irving",
@@ -333,13 +333,13 @@
   "pos_rank": "RB7",
   "rank": 18,
   "team": "TB",
-  "value": 4945
+  "value": 4961
  },
  "11586": {
   "age": 26,
   "birth_date": "2000-11-25",
-  "dp_value": 2316,
-  "fc_value": 3227,
+  "dp_value": 2335,
+  "fc_value": 3252,
   "injury": "",
   "injury_part": "",
   "name": "Blake Corum",
@@ -347,41 +347,41 @@
   "pos_rank": "RB18",
   "rank": 60,
   "team": "LAR",
-  "value": 2801
+  "value": 2824
  },
  "11597": {
   "age": 25,
   "birth_date": "2001-02-26",
-  "dp_value": 148,
-  "fc_value": 133,
+  "dp_value": 149,
+  "fc_value": 130,
   "injury": "",
   "injury_part": "",
   "name": "Theo Johnson",
   "pos": "TE",
   "pos_rank": "TE50",
-  "rank": 332,
+  "rank": 331,
   "team": "NYG",
-  "value": 142
+  "value": 141
  },
  "11603": {
   "age": 24,
   "birth_date": "2002-05-03",
-  "dp_value": 1059,
-  "fc_value": 1209,
+  "dp_value": 1050,
+  "fc_value": 1200,
   "injury": "",
   "injury_part": "",
   "name": "AJ Barner",
   "pos": "TE",
   "pos_rank": "TE22",
-  "rank": 160,
+  "rank": 161,
   "team": "SEA",
-  "value": 1147
+  "value": 1138
  },
  "11604": {
   "age": 23,
   "birth_date": "2002-12-13",
-  "dp_value": 5150,
-  "fc_value": 6942,
+  "dp_value": 5152,
+  "fc_value": 6978,
   "injury": "Questionable",
   "injury_part": "Ankle",
   "name": "Brock Bowers",
@@ -389,27 +389,27 @@
   "pos_rank": "TE1",
   "rank": 9,
   "team": "LV",
-  "value": 6115
+  "value": 6134
  },
  "11610": {
   "age": 25,
   "birth_date": "2001-01-04",
-  "dp_value": 1071,
-  "fc_value": 1087,
+  "dp_value": 1074,
+  "fc_value": 1096,
   "injury": "IR",
   "injury_part": "Knee - ACL",
   "name": "Malik Washington",
   "pos": "WR",
-  "pos_rank": "WR73",
-  "rank": 174,
+  "pos_rank": "WR72",
+  "rank": 172,
   "team": "MIA",
-  "value": 1051
+  "value": 1057
  },
  "11620": {
   "age": 24,
   "birth_date": "2002-06-03",
-  "dp_value": 3354,
-  "fc_value": 3340,
+  "dp_value": 3344,
+  "fc_value": 3331,
   "injury": "",
   "injury_part": "",
   "name": "Rome Odunze",
@@ -417,27 +417,27 @@
   "pos_rank": "WR22",
   "rank": 46,
   "team": "CHI",
-  "value": 3261
+  "value": 3251
  },
  "11624": {
   "age": 23,
   "birth_date": "2003-04-27",
-  "dp_value": 1350,
-  "fc_value": 1110,
+  "dp_value": 1335,
+  "fc_value": 1111,
   "injury": "",
   "injury_part": "",
   "name": "Xavier Worthy",
   "pos": "WR",
-  "pos_rank": "WR63",
-  "rank": 153,
+  "pos_rank": "WR64",
+  "rank": 154,
   "team": "KC",
-  "value": 1198
+  "value": 1191
  },
  "11625": {
   "age": 24,
   "birth_date": "2002-10-08",
-  "dp_value": 1593,
-  "fc_value": 1225,
+  "dp_value": 1600,
+  "fc_value": 1230,
   "injury": "",
   "injury_part": "",
   "name": "Adonai Mitchell",
@@ -445,41 +445,41 @@
   "pos_rank": "WR54",
   "rank": 132,
   "team": "NYJ",
-  "value": 1373
+  "value": 1378
  },
  "11626": {
   "age": 25,
   "birth_date": "2001-01-29",
   "dp_value": 72,
-  "fc_value": 148,
+  "fc_value": 145,
   "injury": "IR",
   "injury_part": "Knee",
   "name": "Xavier Legette",
   "pos": "WR",
-  "pos_rank": "WR140",
-  "rank": 348,
+  "pos_rank": "WR141",
+  "rank": 350,
   "team": "CAR",
-  "value": 107
+  "value": 106
  },
  "11627": {
   "age": 23,
   "birth_date": "2003-02-06",
-  "dp_value": 491,
-  "fc_value": 255,
+  "dp_value": 496,
+  "fc_value": 249,
   "injury": "",
   "injury_part": "",
   "name": "Troy Franklin",
   "pos": "WR",
   "pos_rank": "WR110",
-  "rank": 269,
+  "rank": 268,
   "team": "DEN",
   "value": 363
  },
  "11628": {
   "age": 24,
   "birth_date": "2002-08-11",
-  "dp_value": 2002,
-  "fc_value": 1976,
+  "dp_value": 2007,
+  "fc_value": 1968,
   "injury": "",
   "injury_part": "",
   "name": "Marvin Harrison Jr.",
@@ -487,13 +487,13 @@
   "pos_rank": "WR38",
   "rank": 96,
   "team": "HOU",
-  "value": 1938
+  "value": 1936
  },
  "11631": {
   "age": 24,
   "birth_date": "2002-10-08",
-  "dp_value": 1976,
-  "fc_value": 1624,
+  "dp_value": 1968,
+  "fc_value": 1636,
   "injury": "",
   "injury_part": "",
   "name": "Brian Thomas Jr.",
@@ -501,13 +501,13 @@
   "pos_rank": "WR45",
   "rank": 111,
   "team": "JAX",
-  "value": 1754
+  "value": 1756
  },
  "11632": {
   "age": 23,
   "birth_date": "2003-07-28",
-  "dp_value": 6121,
-  "fc_value": 6079,
+  "dp_value": 6105,
+  "fc_value": 6080,
   "injury": "",
   "injury_part": "",
   "name": "Malik Nabers",
@@ -515,13 +515,13 @@
   "pos_rank": "WR7",
   "rank": 11,
   "team": "NYG",
-  "value": 5943
+  "value": 5935
  },
  "11635": {
   "age": 25,
   "birth_date": "2001-11-11",
-  "dp_value": 2682,
-  "fc_value": 2815,
+  "dp_value": 2668,
+  "fc_value": 2817,
   "injury": "",
   "injury_part": "",
   "name": "Ladd McConkey",
@@ -529,41 +529,41 @@
   "pos_rank": "WR27",
   "rank": 63,
   "team": "LAC",
-  "value": 2678
+  "value": 2672
  },
  "11637": {
   "age": 23,
   "birth_date": "2003-05-17",
-  "dp_value": 893,
-  "fc_value": 962,
+  "dp_value": 901,
+  "fc_value": 984,
   "injury": "",
   "injury_part": "",
   "name": "Keon Coleman",
   "pos": "WR",
-  "pos_rank": "WR81",
-  "rank": 190,
+  "pos_rank": "WR80",
+  "rank": 189,
   "team": "BUF",
-  "value": 904
+  "value": 918
  },
  "11638": {
   "age": 26,
   "birth_date": "2000-09-09",
-  "dp_value": 1083,
-  "fc_value": 1284,
+  "dp_value": 1084,
+  "fc_value": 1283,
   "injury": "IR",
   "injury_part": "Knee - PCL",
   "name": "Ricky Pearsall",
   "pos": "WR",
-  "pos_rank": "WR65",
-  "rank": 158,
+  "pos_rank": "WR66",
+  "rank": 159,
   "team": "SF",
   "value": 1153
  },
  "11646": {
   "age": 25,
   "birth_date": "2001-10-30",
-  "dp_value": 2304,
-  "fc_value": 1945,
+  "dp_value": 2316,
+  "fc_value": 1940,
   "injury": "",
   "injury_part": "",
   "name": "Jalen Coker",
@@ -571,41 +571,41 @@
   "pos_rank": "WR36",
   "rank": 89,
   "team": "CAR",
-  "value": 2070
+  "value": 2073
  },
  "11647": {
   "age": 25,
   "birth_date": "2001-08-28",
-  "dp_value": 659,
-  "fc_value": 508,
+  "dp_value": 652,
+  "fc_value": 496,
   "injury": "Out",
   "injury_part": "Knee - MCL",
   "name": "Kimani Vidal",
   "pos": "RB",
   "pos_rank": "RB65",
-  "rank": 236,
+  "rank": 239,
   "team": "LAC",
-  "value": 590
+  "value": 580
  },
  "11655": {
   "age": 27,
   "birth_date": "1999-11-23",
-  "dp_value": 797,
-  "fc_value": 801,
+  "dp_value": 779,
+  "fc_value": 779,
   "injury": "IR",
   "injury_part": "Hamstring",
   "name": "Tyrone Tracy Jr.",
   "pos": "RB",
   "pos_rank": "RB55",
-  "rank": 203,
+  "rank": 205,
   "team": "NYG",
-  "value": 808
+  "value": 787
  },
  "1166": {
   "age": 38,
   "birth_date": "1988-08-19",
-  "dp_value": 1066,
-  "fc_value": 1102,
+  "dp_value": 1063,
+  "fc_value": 1107,
   "injury": "",
   "injury_part": "",
   "name": "Kirk Cousins",
@@ -613,27 +613,27 @@
   "pos_rank": "QB27",
   "rank": 175,
   "team": "MIN",
-  "value": 1049
+  "value": 1050
  },
  "11729": {
   "age": 25,
   "birth_date": "2001-07-30",
-  "dp_value": 298,
-  "fc_value": 1074,
+  "dp_value": 292,
+  "fc_value": 1086,
   "injury": "",
   "injury_part": "",
   "name": "Sione Vaki",
   "pos": "RB",
   "pos_rank": "RB60",
-  "rank": 220,
+  "rank": 221,
   "team": "DET",
-  "value": 693
+  "value": 696
  },
  "11783": {
   "age": 27,
   "birth_date": "1999-10-27",
-  "dp_value": 1108,
-  "fc_value": 1064,
+  "dp_value": 1107,
+  "fc_value": 1063,
   "injury": "",
   "injury_part": "",
   "name": "Ryan Flournoy",
@@ -641,7 +641,7 @@
   "pos_rank": "WR71",
   "rank": 171,
   "team": "DAL",
-  "value": 1058
+  "value": 1057
  },
  "11786": {
   "age": 23,
@@ -674,16 +674,16 @@
  "11834": {
   "age": 29,
   "birth_date": "1997-12-12",
-  "dp_value": 682,
+  "dp_value": 675,
   "fc_value": 1071,
   "injury": "",
   "injury_part": "",
   "name": "Devaughn Vele",
   "pos": "WR",
-  "pos_rank": "WR82",
-  "rank": 196,
+  "pos_rank": "WR83",
+  "rank": 197,
   "team": "NO",
-  "value": 854
+  "value": 850
  },
  "12185": {
   "age": 27,
@@ -702,22 +702,22 @@
  "12467": {
   "age": 22,
   "birth_date": "2004-03-29",
-  "dp_value": 159,
-  "fc_value": 86,
+  "dp_value": 156,
+  "fc_value": 84,
   "injury": "",
   "injury_part": "",
   "name": "Jordan James",
   "pos": "RB",
-  "pos_rank": "RB90",
-  "rank": 339,
+  "pos_rank": "RB91",
+  "rank": 343,
   "team": "SF",
-  "value": 124
+  "value": 121
  },
  "12469": {
   "age": 22,
   "birth_date": "2004-09-14",
-  "dp_value": 1061,
-  "fc_value": 1383,
+  "dp_value": 1054,
+  "fc_value": 1398,
   "injury": "",
   "injury_part": "",
   "name": "Dylan Sampson",
@@ -725,55 +725,55 @@
   "pos_rank": "RB46",
   "rank": 148,
   "team": "CLE",
-  "value": 1235
+  "value": 1239
  },
  "12474": {
   "age": 25,
   "birth_date": "2000-12-29",
-  "dp_value": 1087,
-  "fc_value": 1625,
+  "dp_value": 1089,
+  "fc_value": 1602,
   "injury": "",
   "injury_part": "",
   "name": "Woody Marks",
   "pos": "RB",
-  "pos_rank": "RB41",
-  "rank": 133,
+  "pos_rank": "RB42",
+  "rank": 137,
   "team": "HOU",
-  "value": 1371
+  "value": 1360
  },
  "12481": {
   "age": 24,
   "birth_date": "2002-02-05",
-  "dp_value": 1955,
-  "fc_value": 2408,
+  "dp_value": 1963,
+  "fc_value": 2426,
   "injury": "",
   "injury_part": "",
   "name": "Cam Skattebo",
   "pos": "RB",
   "pos_rank": "RB28",
-  "rank": 82,
+  "rank": 81,
   "team": "NYG",
-  "value": 2205
+  "value": 2218
  },
  "12483": {
   "age": 23,
   "birth_date": "2002-12-18",
-  "dp_value": 632,
-  "fc_value": 991,
+  "dp_value": 634,
+  "fc_value": 990,
   "injury": "",
   "injury_part": "",
   "name": "Jack Bech",
   "pos": "WR",
-  "pos_rank": "WR89",
-  "rank": 206,
+  "pos_rank": "WR88",
+  "rank": 204,
   "team": "LV",
   "value": 791
  },
  "12484": {
   "age": 23,
   "birth_date": "2002-12-15",
-  "dp_value": 1625,
-  "fc_value": 1296,
+  "dp_value": 1636,
+  "fc_value": 1291,
   "injury": "IR",
   "injury_part": "Knee - ACL",
   "name": "Jayden Higgins",
@@ -781,41 +781,41 @@
   "pos_rank": "WR51",
   "rank": 125,
   "team": "HOU",
-  "value": 1423
+  "value": 1426
  },
  "12485": {
   "age": 24,
   "birth_date": "2002-05-18",
-  "dp_value": 562,
-  "fc_value": 206,
+  "dp_value": 565,
+  "fc_value": 201,
   "injury": "",
   "injury_part": "",
   "name": "Tez Johnson",
   "pos": "WR",
-  "pos_rank": "WR109",
-  "rank": 267,
+  "pos_rank": "WR108",
+  "rank": 266,
   "team": "TB",
-  "value": 374
+  "value": 373
  },
  "12487": {
   "age": 23,
   "birth_date": "2003-03-07",
-  "dp_value": 1724,
-  "fc_value": 1330,
+  "dp_value": 1727,
+  "fc_value": 1333,
   "injury": "IR",
   "injury_part": "Ankle",
   "name": "Terrance Ferguson",
   "pos": "TE",
   "pos_rank": "TE15",
-  "rank": 119,
+  "rank": 118,
   "team": "LAR",
-  "value": 1544
+  "value": 1547
  },
  "12489": {
   "age": 25,
   "birth_date": "2001-02-04",
-  "dp_value": 1275,
-  "fc_value": 1922,
+  "dp_value": 1272,
+  "fc_value": 1929,
   "injury": "",
   "injury_part": "",
   "name": "RJ Harvey",
@@ -823,13 +823,13 @@
   "pos_rank": "RB36",
   "rank": 117,
   "team": "DEN",
-  "value": 1616
+  "value": 1618
  },
  "12490": {
   "age": 23,
   "birth_date": "2003-02-14",
-  "dp_value": 3771,
-  "fc_value": 3486,
+  "dp_value": 3767,
+  "fc_value": 3488,
   "injury": "Questionable",
   "injury_part": "Ankle",
   "name": "Bhayshul Tuten",
@@ -837,111 +837,111 @@
   "pos_rank": "RB12",
   "rank": 37,
   "team": "JAX",
-  "value": 3668
+  "value": 3667
  },
  "12491": {
   "age": 24,
   "birth_date": "2002-01-21",
   "dp_value": 7,
-  "fc_value": 469,
+  "fc_value": 480,
   "injury": "",
   "injury_part": "",
   "name": "Corey Kiner",
   "pos": "RB",
-  "pos_rank": "RB78",
-  "rank": 300,
+  "pos_rank": "RB77",
+  "rank": 299,
   "team": "NE",
-  "value": 241
+  "value": 246
  },
  "12492": {
   "age": 24,
   "birth_date": "2002-12-10",
-  "dp_value": 1345,
-  "fc_value": 1825,
+  "dp_value": 1333,
+  "fc_value": 1813,
   "injury": "",
   "injury_part": "",
   "name": "Pat Bryant",
   "pos": "WR",
-  "pos_rank": "WR48",
-  "rank": 118,
+  "pos_rank": "WR49",
+  "rank": 121,
   "team": "DEN",
-  "value": 1544
+  "value": 1532
  },
  "12494": {
   "age": 24,
   "birth_date": "2002-09-19",
-  "dp_value": 96,
-  "fc_value": 335,
+  "dp_value": 95,
+  "fc_value": 326,
   "injury": "",
   "injury_part": "",
   "name": "Kyle McCord",
   "pos": "QB",
-  "pos_rank": "QB55",
-  "rank": 307,
+  "pos_rank": "QB56",
+  "rank": 311,
   "team": "MIA",
-  "value": 209
+  "value": 204
  },
  "12495": {
   "age": 22,
   "birth_date": "2004-01-15",
-  "dp_value": 1300,
-  "fc_value": 1750,
+  "dp_value": 1297,
+  "fc_value": 1744,
   "injury": "Doubtful",
   "injury_part": "Ankle",
   "name": "Ollie Gordon II",
   "pos": "RB",
   "pos_rank": "RB37",
-  "rank": 120,
+  "rank": 119,
   "team": "MIA",
-  "value": 1541
+  "value": 1537
  },
  "12497": {
   "age": 24,
   "birth_date": "2002-11-29",
-  "dp_value": 470,
-  "fc_value": 415,
+  "dp_value": 480,
+  "fc_value": 409,
   "injury": "",
   "injury_part": "",
   "name": "Tory Horton",
   "pos": "WR",
-  "pos_rank": "WR104",
-  "rank": 255,
+  "pos_rank": "WR103",
+  "rank": 254,
   "team": "SEA",
-  "value": 431
+  "value": 433
  },
  "12498": {
   "age": 22,
   "birth_date": "2004-05-08",
-  "dp_value": 736,
-  "fc_value": 792,
+  "dp_value": 727,
+  "fc_value": 773,
   "injury": "",
   "injury_part": "",
   "name": "Mason Taylor",
   "pos": "TE",
   "pos_rank": "TE32",
-  "rank": 209,
+  "rank": 210,
   "team": "NYJ",
-  "value": 773
+  "value": 759
  },
  "12499": {
   "age": 23,
   "birth_date": "2003-06-03",
-  "dp_value": 625,
-  "fc_value": 1032,
+  "dp_value": 621,
+  "fc_value": 1033,
   "injury": "",
   "injury_part": "",
   "name": "Elic Ayomanor",
   "pos": "WR",
   "pos_rank": "WR87",
-  "rank": 204,
+  "rank": 203,
   "team": "TEN",
-  "value": 807
+  "value": 806
  },
  "12501": {
   "age": 23,
   "birth_date": "2003-08-01",
   "dp_value": 4144,
-  "fc_value": 4951,
+  "fc_value": 4953,
   "injury": "",
   "injury_part": "",
   "name": "Matthew Golden",
@@ -949,12 +949,12 @@
   "pos_rank": "WR12",
   "rank": 23,
   "team": "GB",
-  "value": 4430
+  "value": 4431
  },
  "12502": {
   "age": 24,
   "birth_date": "2002-09-06",
-  "dp_value": 928,
+  "dp_value": 929,
   "fc_value": 839,
   "injury": "",
   "injury_part": "",
@@ -968,22 +968,22 @@
  "12504": {
   "age": 23,
   "birth_date": "2003-08-14",
-  "dp_value": 836,
-  "fc_value": 569,
+  "dp_value": 832,
+  "fc_value": 556,
   "injury": "",
   "injury_part": "",
   "name": "Kaleb Johnson",
   "pos": "RB",
-  "pos_rank": "RB58",
-  "rank": 216,
+  "pos_rank": "RB59",
+  "rank": 219,
   "team": "GB",
-  "value": 710
+  "value": 701
  },
  "12506": {
   "age": 22,
   "birth_date": "2004-07-20",
-  "dp_value": 2866,
-  "fc_value": 3354,
+  "dp_value": 2869,
+  "fc_value": 3344,
   "injury": "",
   "injury_part": "",
   "name": "Harold Fannin Jr.",
@@ -991,12 +991,12 @@
   "pos_rank": "TE4",
   "rank": 48,
   "team": "CLE",
-  "value": 3145
+  "value": 3142
  },
  "12507": {
   "age": 23,
   "birth_date": "2003-03-16",
-  "dp_value": 2946,
+  "dp_value": 2945,
   "fc_value": 3732,
   "injury": "",
   "injury_part": "",
@@ -1010,36 +1010,36 @@
  "12508": {
   "age": 23,
   "birth_date": "2003-05-13",
-  "dp_value": 1879,
-  "fc_value": 2053,
+  "dp_value": 1880,
+  "fc_value": 2051,
   "injury": "IR",
   "injury_part": "Knee - Meniscus",
   "name": "Jaxson Dart",
   "pos": "QB",
   "pos_rank": "QB16",
-  "rank": 98,
+  "rank": 99,
   "team": "NYG",
   "value": 1902
  },
  "12509": {
   "age": 24,
   "birth_date": "2002-02-28",
-  "dp_value": 1110,
-  "fc_value": 1087,
+  "dp_value": 1111,
+  "fc_value": 1084,
   "injury": "Questionable",
   "injury_part": "Back",
   "name": "Tre' Harris",
   "pos": "WR",
   "pos_rank": "WR69",
-  "rank": 167,
+  "rank": 168,
   "team": "LAC",
-  "value": 1070
+  "value": 1069
  },
  "12510": {
   "age": 23,
   "birth_date": "2002-12-13",
-  "dp_value": 370,
-  "fc_value": 259,
+  "dp_value": 362,
+  "fc_value": 265,
   "injury": "",
   "injury_part": "",
   "name": "Jalen Milroe",
@@ -1047,13 +1047,13 @@
   "pos_rank": "QB47",
   "rank": 278,
   "team": "SEA",
-  "value": 304
+  "value": 303
  },
  "12512": {
   "age": 23,
   "birth_date": "2003-10-29",
-  "dp_value": 2380,
-  "fc_value": 2866,
+  "dp_value": 2384,
+  "fc_value": 2869,
   "injury": "Out",
   "injury_part": "Concussion",
   "name": "Quinshon Judkins",
@@ -1061,13 +1061,13 @@
   "pos_rank": "RB20",
   "rank": 64,
   "team": "CLE",
-  "value": 2651
+  "value": 2655
  },
  "12514": {
   "age": 24,
   "birth_date": "2002-10-14",
-  "dp_value": 3486,
-  "fc_value": 2611,
+  "dp_value": 3488,
+  "fc_value": 2616,
   "injury": "",
   "injury_part": "",
   "name": "Emeka Egbuka",
@@ -1075,13 +1075,13 @@
   "pos_rank": "WR24",
   "rank": 54,
   "team": "TB",
-  "value": 2970
+  "value": 2973
  },
  "12517": {
   "age": 22,
   "birth_date": "2004-04-09",
-  "dp_value": 4005,
-  "fc_value": 3558,
+  "dp_value": 3983,
+  "fc_value": 3551,
   "injury": "Out",
   "injury_part": "Knee",
   "name": "Colston Loveland",
@@ -1089,7 +1089,7 @@
   "pos_rank": "TE3",
   "rank": 35,
   "team": "CHI",
-  "value": 3825
+  "value": 3810
  },
  "12518": {
   "age": 24,
@@ -1108,64 +1108,64 @@
  "12519": {
   "age": 23,
   "birth_date": "2003-12-12",
-  "dp_value": 4254,
-  "fc_value": 3674,
+  "dp_value": 4227,
+  "fc_value": 3656,
   "injury": "",
   "injury_part": "",
   "name": "Luther Burden III",
   "pos": "WR",
   "pos_rank": "WR18",
-  "rank": 32,
+  "rank": 33,
   "team": "CHI",
-  "value": 3862
+  "value": 3840
  },
  "12520": {
   "age": 24,
   "birth_date": "2002-04-12",
   "dp_value": 5,
-  "fc_value": 305,
+  "fc_value": 320,
   "injury": "",
   "injury_part": "",
   "name": "Xavier Restrepo",
   "pos": "WR",
-  "pos_rank": "WR133",
+  "pos_rank": "WR132",
   "rank": 326,
   "team": "TEN",
-  "value": 151
+  "value": 158
  },
  "12522": {
   "age": 24,
   "birth_date": "2002-05-25",
-  "dp_value": 1521,
-  "fc_value": 2255,
+  "dp_value": 1527,
+  "fc_value": 2252,
   "injury": "",
   "injury_part": "",
   "name": "Cam Ward",
   "pos": "QB",
   "pos_rank": "QB17",
-  "rank": 102,
+  "rank": 103,
   "team": "TEN",
-  "value": 1827
+  "value": 1828
  },
  "12524": {
   "age": 24,
   "birth_date": "2002-02-07",
-  "dp_value": 666,
-  "fc_value": 1067,
+  "dp_value": 672,
+  "fc_value": 1083,
   "injury": "",
   "injury_part": "",
   "name": "Shedeur Sanders",
   "pos": "QB",
   "pos_rank": "QB32",
-  "rank": 199,
+  "rank": 198,
   "team": "CLE",
-  "value": 838
+  "value": 849
  },
  "12526": {
   "age": 23,
   "birth_date": "2003-04-05",
-  "dp_value": 5150,
-  "fc_value": 4504,
+  "dp_value": 5176,
+  "fc_value": 4503,
   "injury": "",
   "injury_part": "",
   "name": "Tetairoa McMillan",
@@ -1173,13 +1173,13 @@
   "pos_rank": "WR10",
   "rank": 20,
   "team": "CAR",
-  "value": 4702
+  "value": 4715
  },
  "12527": {
   "age": 23,
   "birth_date": "2003-12-02",
-  "dp_value": 6079,
-  "fc_value": 5455,
+  "dp_value": 6080,
+  "fc_value": 5446,
   "injury": "",
   "injury_part": "",
   "name": "Ashton Jeanty",
@@ -1187,13 +1187,13 @@
   "pos_rank": "RB4",
   "rank": 12,
   "team": "LV",
-  "value": 5829
+  "value": 5825
  },
  "12529": {
   "age": 24,
   "birth_date": "2002-10-22",
-  "dp_value": 1909,
-  "fc_value": 2010,
+  "dp_value": 1910,
+  "fc_value": 2007,
   "injury": "IR",
   "injury_part": "Illness",
   "name": "TreVeyon Henderson",
@@ -1201,27 +1201,27 @@
   "pos_rank": "RB31",
   "rank": 95,
   "team": "NE",
-  "value": 1981
+  "value": 1980
  },
  "12530": {
   "age": 23,
   "birth_date": "2003-05-18",
-  "dp_value": 1209,
-  "fc_value": 853,
+  "dp_value": 1200,
+  "fc_value": 848,
   "injury": "",
   "injury_part": "",
   "name": "Travis Hunter",
   "pos": "DB",
-  "pos_rank": "WR76",
-  "rank": 180,
+  "pos_rank": "WR77",
+  "rank": 181,
   "team": "JAX",
-  "value": 1004
+  "value": 998
  },
  "12533": {
   "age": 25,
   "birth_date": "2001-04-12",
-  "dp_value": 1235,
-  "fc_value": 1655,
+  "dp_value": 1238,
+  "fc_value": 1657,
   "injury": "",
   "injury_part": "",
   "name": "Jacory Croskey-Merritt",
@@ -1229,13 +1229,13 @@
   "pos_rank": "RB38",
   "rank": 124,
   "team": "WAS",
-  "value": 1461
+  "value": 1463
  },
  "12534": {
   "age": 24,
   "birth_date": "2002-06-06",
-  "dp_value": 1790,
-  "fc_value": 1909,
+  "dp_value": 1787,
+  "fc_value": 1910,
   "injury": "",
   "injury_part": "",
   "name": "Kyle Monangai",
@@ -1243,41 +1243,41 @@
   "pos_rank": "RB34",
   "rank": 101,
   "team": "CHI",
-  "value": 1869
+  "value": 1868
  },
  "12535": {
   "age": 24,
   "birth_date": "2002-02-20",
-  "dp_value": 662,
-  "fc_value": 688,
+  "dp_value": 670,
+  "fc_value": 710,
   "injury": "",
   "injury_part": "",
   "name": "Isaac TeSlaa",
   "pos": "WR",
   "pos_rank": "WR93",
-  "rank": 225,
+  "rank": 223,
   "team": "DET",
-  "value": 658
+  "value": 672
  },
  "12536": {
   "age": 24,
   "birth_date": "2002-09-04",
-  "dp_value": 1039,
-  "fc_value": 991,
+  "dp_value": 1042,
+  "fc_value": 1025,
   "injury": "IR",
   "injury_part": "Toe",
   "name": "Jaylin Noel",
   "pos": "WR",
-  "pos_rank": "WR77",
-  "rank": 182,
+  "pos_rank": "WR76",
+  "rank": 180,
   "team": "HOU",
-  "value": 989
+  "value": 1007
  },
  "12540": {
   "age": 24,
   "birth_date": "2001-12-14",
-  "dp_value": 852,
-  "fc_value": 852,
+  "dp_value": 854,
+  "fc_value": 854,
   "injury": "IR",
   "injury_part": "Shoulder",
   "name": "Chimere Dike",
@@ -1285,13 +1285,13 @@
   "pos_rank": "WR85",
   "rank": 200,
   "team": "TEN",
-  "value": 830
+  "value": 832
  },
  "12545": {
   "age": 27,
   "birth_date": "1999-09-28",
-  "dp_value": 1750,
-  "fc_value": 1345,
+  "dp_value": 1744,
+  "fc_value": 1335,
   "injury": "Out",
   "injury_part": "Shoulder - AC Joint",
   "name": "Tyler Shough",
@@ -1299,13 +1299,13 @@
   "pos_rank": "QB21",
   "rank": 122,
   "team": "NO",
-  "value": 1497
+  "value": 1490
  },
  "12670": {
   "age": 25,
   "birth_date": "2001-10-16",
-  "dp_value": 70,
-  "fc_value": 52,
+  "dp_value": 69,
+  "fc_value": 51,
   "injury": "",
   "injury_part": "",
   "name": "KeAndre Lambert-Smith",
@@ -1313,7 +1313,7 @@
   "pos_rank": "WR156",
   "rank": 386,
   "team": "LAC",
-  "value": 59
+  "value": 58
  },
  "12711": {
   "age": 25,
@@ -1332,8 +1332,8 @@
  "12718": {
   "age": 24,
   "birth_date": "2002-10-24",
-  "dp_value": 976,
-  "fc_value": 1110,
+  "dp_value": 984,
+  "fc_value": 1117,
   "injury": "",
   "injury_part": "",
   "name": "Konata Mumpfield",
@@ -1341,54 +1341,54 @@
   "pos_rank": "WR75",
   "rank": 179,
   "team": "LAR",
-  "value": 1016
+  "value": 1023
  },
  "12969": {
   "age": 25,
   "birth_date": "2001-10-11",
-  "dp_value": 139,
+  "dp_value": 136,
   "fc_value": null,
   "injury": "",
   "injury_part": "",
   "name": "Lan Larison",
   "pos": "RB",
   "pos_rank": "RB87",
-  "rank": 330,
+  "rank": 333,
   "team": "NE",
-  "value": 142
+  "value": 138
  },
  "13150": {
   "age": 25,
   "birth_date": "2001-11-22",
-  "dp_value": 30,
-  "fc_value": 412,
+  "dp_value": 29,
+  "fc_value": 402,
   "injury": "",
   "injury_part": "",
   "name": "Darius Cooper",
   "pos": "WR",
   "pos_rank": "WR125",
-  "rank": 304,
+  "rank": 307,
   "team": "PHI",
-  "value": 215
+  "value": 210
  },
  "13268": {
   "age": 23,
   "birth_date": "2003-05-28",
-  "dp_value": 591,
-  "fc_value": 253,
+  "dp_value": 587,
+  "fc_value": 247,
   "injury": "",
   "injury_part": "",
   "name": "Elijah Sarratt",
   "pos": "WR",
-  "pos_rank": "WR105",
-  "rank": 257,
+  "pos_rank": "WR106",
+  "rank": 258,
   "team": "BAL",
-  "value": 411
+  "value": 406
  },
  "13269": {
   "age": 23,
   "birth_date": "2003-10-01",
-  "dp_value": 2085,
+  "dp_value": 2087,
   "fc_value": 2438,
   "injury": "",
   "injury_part": "",
@@ -1397,27 +1397,27 @@
   "pos_rank": "QB13",
   "rank": 83,
   "team": "LV",
-  "value": 2188
+  "value": 2189
  },
  "13270": {
   "age": 24,
   "birth_date": "2002-01-04",
   "dp_value": null,
-  "fc_value": 274,
+  "fc_value": 292,
   "injury": "",
   "injury_part": "",
   "name": "CJ Daniels",
   "pos": "WR",
-  "pos_rank": "WR123",
-  "rank": 296,
+  "pos_rank": "WR119",
+  "rank": 292,
   "team": "LAR",
-  "value": 262
+  "value": 279
  },
  "13272": {
   "age": 24,
   "birth_date": "2002-11-19",
-  "dp_value": 569,
-  "fc_value": 562,
+  "dp_value": 571,
+  "fc_value": 549,
   "injury": "Out",
   "injury_part": "Back",
   "name": "Carson Beck",
@@ -1425,13 +1425,13 @@
   "pos_rank": "QB39",
   "rank": 242,
   "team": "ARI",
-  "value": 547
+  "value": 542
  },
  "13273": {
   "age": 23,
   "birth_date": "2003-09-15",
-  "dp_value": 178,
-  "fc_value": 178,
+  "dp_value": 174,
+  "fc_value": 174,
   "injury": "",
   "injury_part": "",
   "name": "Josh Cuevas",
@@ -1439,26 +1439,26 @@
   "pos_rank": "TE48",
   "rank": 317,
   "team": "BAL",
-  "value": 180
+  "value": 176
  },
  "13274": {
   "age": 23,
   "birth_date": "2003-12-02",
-  "dp_value": 1560,
+  "dp_value": 1561,
   "fc_value": 1584,
   "injury": "",
   "injury_part": "",
   "name": "Germie Bernard",
   "pos": "WR",
-  "pos_rank": "WR49",
-  "rank": 121,
+  "pos_rank": "WR48",
+  "rank": 120,
   "team": "PIT",
-  "value": 1531
+  "value": 1532
  },
  "13275": {
   "age": 23,
   "birth_date": "2002-12-21",
-  "dp_value": 1067,
+  "dp_value": 1071,
   "fc_value": 1078,
   "injury": "",
   "injury_part": "",
@@ -1467,13 +1467,13 @@
   "pos_rank": "QB28",
   "rank": 176,
   "team": "LAR",
-  "value": 1038
+  "value": 1040
  },
  "13276": {
   "age": 22,
   "birth_date": "2003-12-14",
-  "dp_value": 2255,
-  "fc_value": 2236,
+  "dp_value": 2252,
+  "fc_value": 2229,
   "injury": "",
   "injury_part": "",
   "name": "Omar Cooper Jr.",
@@ -1481,27 +1481,27 @@
   "pos_rank": "WR33",
   "rank": 84,
   "team": "NYJ",
-  "value": 2188
+  "value": 2183
  },
  "13278": {
   "age": 23,
   "birth_date": "2003-07-08",
   "dp_value": 839,
-  "fc_value": 618,
+  "fc_value": 620,
   "injury": "",
   "injury_part": "",
   "name": "Max Klare",
   "pos": "TE",
   "pos_rank": "TE33",
-  "rank": 212,
+  "rank": 213,
   "team": "LAR",
-  "value": 737
+  "value": 738
  },
  "13279": {
   "age": 21,
   "birth_date": "2005-01-19",
-  "dp_value": 4900,
-  "fc_value": 5150,
+  "dp_value": 4919,
+  "fc_value": 5176,
   "injury": "",
   "injury_part": "",
   "name": "Carnell Tate",
@@ -1509,41 +1509,41 @@
   "pos_rank": "WR9",
   "rank": 19,
   "team": "TEN",
-  "value": 4895
+  "value": 4917
  },
  "13281": {
   "age": 22,
   "birth_date": "2004-08-12",
-  "dp_value": 3333,
+  "dp_value": 3324,
   "fc_value": 2883,
   "injury": "",
   "injury_part": "",
   "name": "Jordyn Tyson",
   "pos": "WR",
   "pos_rank": "WR23",
-  "rank": 50,
+  "rank": 51,
   "team": "NO",
-  "value": 3028
+  "value": 3023
  },
  "13282": {
   "age": 22,
   "birth_date": "2004-03-26",
-  "dp_value": 84,
-  "fc_value": 334,
+  "dp_value": 83,
+  "fc_value": 343,
   "injury": "",
   "injury_part": "",
   "name": "Jack Endries",
   "pos": "TE",
   "pos_rank": "TE47",
-  "rank": 306,
+  "rank": 305,
   "team": "CIN",
-  "value": 211
+  "value": 215
  },
  "13285": {
   "age": 23,
   "birth_date": "2003-08-26",
-  "dp_value": 1476,
-  "fc_value": 1571,
+  "dp_value": 1484,
+  "fc_value": 1568,
   "injury": "",
   "injury_part": "",
   "name": "Malachi Fields",
@@ -1551,13 +1551,13 @@
   "pos_rank": "WR50",
   "rank": 123,
   "team": "NYG",
-  "value": 1484
+  "value": 1487
  },
  "13286": {
   "age": 23,
   "birth_date": "2003-10-09",
-  "dp_value": 2184,
-  "fc_value": 2380,
+  "dp_value": 2192,
+  "fc_value": 2379,
   "injury": "IR",
   "injury_part": "Knee - ACL",
   "name": "Jadarian Price",
@@ -1565,69 +1565,69 @@
   "pos_rank": "RB26",
   "rank": 77,
   "team": "SEA",
-  "value": 2307
+  "value": 2310
  },
  "13287": {
   "age": 21,
   "birth_date": "2005-05-31",
-  "dp_value": 5871,
-  "fc_value": 5533,
+  "dp_value": 5872,
+  "fc_value": 5534,
   "injury": "IR",
   "injury_part": "Ankle",
   "name": "Jeremiyah Love",
   "pos": "RB",
-  "pos_rank": "RB5",
-  "rank": 13,
+  "pos_rank": "RB6",
+  "rank": 14,
   "team": "ARI",
-  "value": 5764
+  "value": 5765
  },
  "13288": {
   "age": 22,
   "birth_date": "2004-01-06",
-  "dp_value": 859,
-  "fc_value": 1253,
+  "dp_value": 871,
+  "fc_value": 1260,
   "injury": "",
   "injury_part": "",
   "name": "Nicholas Singleton",
   "pos": "RB",
   "pos_rank": "RB50",
-  "rank": 168,
+  "rank": 167,
   "team": "TEN",
-  "value": 1067
+  "value": 1077
  },
  "13289": {
   "age": 22,
   "birth_date": "2004-03-08",
-  "dp_value": 383,
-  "fc_value": 455,
+  "dp_value": 374,
+  "fc_value": 444,
   "injury": "",
   "injury_part": "",
   "name": "Drew Allar",
   "pos": "QB",
-  "pos_rank": "QB42",
-  "rank": 259,
+  "pos_rank": "QB44",
+  "rank": 261,
   "team": "PIT",
-  "value": 405
+  "value": 396
  },
  "13293": {
   "age": 22,
   "birth_date": "2004-05-05",
-  "dp_value": 1353,
-  "fc_value": 1248,
+  "dp_value": 1352,
+  "fc_value": 1243,
   "injury": "",
   "injury_part": "",
   "name": "Ja'Kobi Lane",
   "pos": "WR",
   "pos_rank": "WR61",
-  "rank": 146,
+  "rank": 147,
   "team": "BAL",
-  "value": 1267
+  "value": 1264
  },
  "13294": {
   "age": 22,
   "birth_date": "2004-06-02",
-  "dp_value": 2611,
-  "fc_value": 2358,
+  "dp_value": 2602,
+  "fc_value": 2384,
   "injury": "",
   "injury_part": "",
   "name": "Makai Lemon",
@@ -1635,12 +1635,12 @@
   "pos_rank": "WR29",
   "rank": 71,
   "team": "PHI",
-  "value": 2420
+  "value": 2429
  },
  "13296": {
   "age": 23,
   "birth_date": "2003-09-09",
-  "dp_value": 1791,
+  "dp_value": 1790,
   "fc_value": 1547,
   "injury": "",
   "injury_part": "",
@@ -1649,13 +1649,13 @@
   "pos_rank": "WR47",
   "rank": 116,
   "team": "MIA",
-  "value": 1626
+  "value": 1625
  },
  "13298": {
   "age": 22,
   "birth_date": "2004-09-23",
-  "dp_value": 3013,
-  "fc_value": 3013,
+  "dp_value": 3011,
+  "fc_value": 3011,
   "injury": "",
   "injury_part": "",
   "name": "KC Concepcion Jr.",
@@ -1663,27 +1663,27 @@
   "pos_rank": "WR25",
   "rank": 56,
   "team": "CLE",
-  "value": 2935
+  "value": 2933
  },
  "13301": {
   "age": 22,
   "birth_date": "2004-07-14",
-  "dp_value": 2010,
-  "fc_value": 1893,
+  "dp_value": 2008,
+  "fc_value": 1904,
   "injury": "Out",
   "injury_part": "Knee - Meniscus",
   "name": "Antonio Williams",
   "pos": "WR",
   "pos_rank": "WR39",
-  "rank": 99,
+  "rank": 98,
   "team": "WAS",
-  "value": 1901
+  "value": 1906
  },
  "13302": {
   "age": 22,
   "birth_date": "2004-07-14",
-  "dp_value": 412,
-  "fc_value": 625,
+  "dp_value": 409,
+  "fc_value": 636,
   "injury": "",
   "injury_part": "",
   "name": "Adam Randall",
@@ -1691,152 +1691,152 @@
   "pos_rank": "RB66",
   "rank": 243,
   "team": "BAL",
-  "value": 524
+  "value": 528
  },
  "13303": {
   "age": 23,
   "birth_date": "2003-10-10",
-  "dp_value": 336,
-  "fc_value": 284,
+  "dp_value": 331,
+  "fc_value": 278,
   "injury": "",
   "injury_part": "",
   "name": "Cade Klubnik",
   "pos": "QB",
-  "pos_rank": "QB48",
-  "rank": 280,
+  "pos_rank": "QB51",
+  "rank": 285,
   "team": "NYJ",
-  "value": 300
+  "value": 295
  },
  "13305": {
   "age": 23,
   "birth_date": "2003-07-03",
-  "dp_value": 1226,
-  "fc_value": 1476,
+  "dp_value": 1230,
+  "fc_value": 1484,
   "injury": "",
   "injury_part": "",
   "name": "Mike Washington Jr.",
   "pos": "RB",
-  "pos_rank": "RB42",
-  "rank": 136,
+  "pos_rank": "RB41",
+  "rank": 134,
   "team": "LV",
-  "value": 1366
+  "value": 1372
  },
  "13311": {
   "age": 22,
   "birth_date": "2004-06-07",
-  "dp_value": 1571,
-  "fc_value": 1209,
+  "dp_value": 1568,
+  "fc_value": 1221,
   "injury": "",
   "injury_part": "",
   "name": "Chris Bell",
   "pos": "WR",
-  "pos_rank": "WR57",
-  "rank": 139,
+  "pos_rank": "WR56",
+  "rank": 138,
   "team": "MIA",
-  "value": 1354
+  "value": 1359
  },
  "13317": {
   "age": 22,
   "birth_date": "2004-07-02",
   "dp_value": 1225,
-  "fc_value": 1226,
+  "fc_value": 1225,
   "injury": "",
   "injury_part": "",
   "name": "Ted Hurst III",
   "pos": "WR",
-  "pos_rank": "WR64",
-  "rank": 154,
+  "pos_rank": "WR62",
+  "rank": 152,
   "team": "TB",
-  "value": 1194
+  "value": 1193
  },
  "13319": {
   "age": 23,
   "birth_date": "2003-08-04",
-  "dp_value": 991,
-  "fc_value": 405,
+  "dp_value": 1025,
+  "fc_value": 421,
   "injury": "",
   "injury_part": "",
   "name": "Oscar Delp",
   "pos": "TE",
   "pos_rank": "TE34",
-  "rank": 218,
+  "rank": 214,
   "team": "NO",
-  "value": 706
+  "value": 731
  },
  "13320": {
   "age": 22,
   "birth_date": "2004-03-29",
-  "dp_value": 686,
-  "fc_value": 659,
+  "dp_value": 681,
+  "fc_value": 643,
   "injury": "",
   "injury_part": "",
   "name": "Zachariah Branch",
   "pos": "WR",
-  "pos_rank": "WR94",
-  "rank": 226,
+  "pos_rank": "WR95",
+  "rank": 228,
   "team": "ATL",
-  "value": 655
+  "value": 645
  },
  "13324": {
   "age": 24,
   "birth_date": "2002-03-09",
   "dp_value": null,
-  "fc_value": 291,
+  "fc_value": 284,
   "injury": "",
   "injury_part": "",
   "name": "Matt Hibner",
   "pos": "TE",
-  "pos_rank": "TE42",
-  "rank": 282,
+  "pos_rank": "TE43",
+  "rank": 289,
   "team": "BAL",
-  "value": 297
+  "value": 289
  },
  "13330": {
   "age": 21,
   "birth_date": "2005-03-04",
-  "dp_value": 2236,
-  "fc_value": 1811,
+  "dp_value": 2229,
+  "fc_value": 1800,
   "injury": "",
   "injury_part": "",
   "name": "Kenyon Sadiq",
   "pos": "TE",
   "pos_rank": "TE12",
-  "rank": 90,
+  "rank": 91,
   "team": "NYJ",
-  "value": 2047
+  "value": 2037
  },
  "13333": {
   "age": 23,
   "birth_date": "2003-01-08",
   "dp_value": 63,
-  "fc_value": 229,
+  "fc_value": 224,
   "injury": "",
   "injury_part": "",
   "name": "Deion Burks",
   "pos": "WR",
   "pos_rank": "WR136",
-  "rank": 331,
+  "rank": 332,
   "team": "IND",
-  "value": 142
+  "value": 140
  },
  "13337": {
   "age": 23,
   "birth_date": "2003-10-10",
   "dp_value": 1584,
-  "fc_value": 2461,
+  "fc_value": 2450,
   "injury": "",
   "injury_part": "",
   "name": "Emmett Johnson",
   "pos": "RB",
   "pos_rank": "RB29",
-  "rank": 91,
+  "rank": 90,
   "team": "KC",
-  "value": 2044
+  "value": 2039
  },
  "13345": {
   "age": 23,
   "birth_date": "2003-08-20",
-  "dp_value": 2408,
+  "dp_value": 2411,
   "fc_value": 4144,
   "injury": "",
   "injury_part": "",
@@ -1845,13 +1845,13 @@
   "pos_rank": "RB15",
   "rank": 44,
   "team": "DEN",
-  "value": 3311
+  "value": 3313
  },
  "13346": {
   "age": 23,
   "birth_date": "2003-12-06",
-  "dp_value": 2644,
-  "fc_value": 2374,
+  "dp_value": 2656,
+  "fc_value": 2367,
   "injury": "",
   "injury_part": "",
   "name": "Denzel Boston",
@@ -1859,27 +1859,27 @@
   "pos_rank": "WR28",
   "rank": 70,
   "team": "CLE",
-  "value": 2444
+  "value": 2447
  },
  "13347": {
   "age": 23,
   "birth_date": "2003-10-09",
-  "dp_value": 128,
-  "fc_value": 253,
+  "dp_value": 125,
+  "fc_value": 282,
   "injury": "IR",
   "injury_part": "Knee",
   "name": "Demond Claiborne",
   "pos": "RB",
-  "pos_rank": "RB82",
-  "rank": 312,
+  "pos_rank": "RB81",
+  "rank": 309,
   "team": "MIN",
-  "value": 193
+  "value": 206
  },
  "13348": {
   "age": 24,
   "birth_date": "2002-03-15",
-  "dp_value": 76,
-  "fc_value": 30,
+  "dp_value": 78,
+  "fc_value": 29,
   "injury": "",
   "injury_part": "",
   "name": "J'Mari Taylor",
@@ -1892,42 +1892,42 @@
  "13349": {
   "age": 23,
   "birth_date": "2003-04-15",
-  "dp_value": 1394,
-  "fc_value": 1373,
+  "dp_value": 1395,
+  "fc_value": 1365,
   "injury": "",
   "injury_part": "",
   "name": "Eli Stowers",
   "pos": "TE",
   "pos_rank": "TE17",
-  "rank": 129,
+  "rank": 130,
   "team": "PHI",
-  "value": 1399
+  "value": 1396
  },
  "13353": {
   "age": 23,
   "birth_date": "2003-09-22",
-  "dp_value": 510,
-  "fc_value": 682,
+  "dp_value": 523,
+  "fc_value": 709,
   "injury": "IR",
   "injury_part": "Knee",
   "name": "Chris Brazzell II",
   "pos": "WR",
-  "pos_rank": "WR99",
-  "rank": 239,
+  "pos_rank": "WR97",
+  "rank": 234,
   "team": "CAR",
-  "value": 581
+  "value": 600
  },
  "13380": {
   "age": 23,
   "birth_date": "2003-07-25",
-  "dp_value": 98,
-  "fc_value": 97,
+  "dp_value": 101,
+  "fc_value": 95,
   "injury": "IR",
   "injury_part": "Hamstring",
   "name": "Brenen Thompson",
   "pos": "WR",
   "pos_rank": "WR145",
-  "rank": 359,
+  "rank": 358,
   "team": "LAC",
   "value": 95
  },
@@ -1935,21 +1935,21 @@
   "age": 36,
   "birth_date": "1990-11-10",
   "dp_value": 7,
-  "fc_value": 65,
+  "fc_value": 63,
   "injury": "",
   "injury_part": "",
   "name": "Zach Ertz",
   "pos": "TE",
   "pos_rank": "TE65",
-  "rank": 408,
+  "rank": 406,
   "team": "PHI",
-  "value": 36
+  "value": 35
  },
  "13402": {
   "age": 24,
   "birth_date": "2002-07-05",
-  "dp_value": 597,
-  "fc_value": 336,
+  "dp_value": 611,
+  "fc_value": 328,
   "injury": "",
   "injury_part": "",
   "name": "Skyler Bell",
@@ -1957,91 +1957,91 @@
   "pos_rank": "WR101",
   "rank": 250,
   "team": "BUF",
-  "value": 454
+  "value": 457
  },
  "13403": {
   "age": 22,
   "birth_date": "2004-04-29",
   "dp_value": 6,
-  "fc_value": 86,
+  "fc_value": 84,
   "injury": "",
   "injury_part": "",
   "name": "Jam Miller",
   "pos": "RB",
-  "pos_rank": "RB108",
-  "rank": 395,
+  "pos_rank": "RB109",
+  "rank": 397,
   "team": "ATL",
-  "value": 47
+  "value": 45
  },
  "13404": {
   "age": 24,
   "birth_date": "2002-02-07",
-  "dp_value": 39,
-  "fc_value": 56,
+  "dp_value": 38,
+  "fc_value": 54,
   "injury": "",
   "injury_part": "",
   "name": "Garrett Nussmeier",
   "pos": "QB",
   "pos_rank": "QB68",
-  "rank": 396,
+  "rank": 395,
   "team": "KC",
-  "value": 46
+  "value": 45
  },
  "13405": {
   "age": 23,
   "birth_date": "2003-01-08",
   "dp_value": 153,
-  "fc_value": 339,
+  "fc_value": 331,
   "injury": "",
   "injury_part": "",
   "name": "Kaytron Allen",
   "pos": "RB",
-  "pos_rank": "RB77",
-  "rank": 299,
+  "pos_rank": "RB78",
+  "rank": 300,
   "team": "MIA",
-  "value": 249
+  "value": 245
  },
  "13411": {
   "age": 22,
   "birth_date": "2004-02-14",
-  "dp_value": 186,
-  "fc_value": 698,
+  "dp_value": 188,
+  "fc_value": 681,
   "injury": "",
   "injury_part": "",
   "name": "Zavion Thomas",
   "pos": "WR",
-  "pos_rank": "WR103",
-  "rank": 254,
+  "pos_rank": "WR104",
+  "rank": 255,
   "team": "CHI",
-  "value": 431
+  "value": 423
  },
  "13413": {
   "age": 23,
   "birth_date": "2003-02-11",
-  "dp_value": 810,
-  "fc_value": 928,
+  "dp_value": 797,
+  "fc_value": 929,
   "injury": "",
   "injury_part": "",
   "name": "Cyrus Allen",
   "pos": "WR",
   "pos_rank": "WR84",
-  "rank": 198,
+  "rank": 199,
   "team": "KC",
-  "value": 847
+  "value": 841
  },
  "13414": {
   "age": 25,
   "birth_date": "2001-10-17",
-  "dp_value": 1192,
-  "fc_value": 1593,
+  "dp_value": 1194,
+  "fc_value": 1600,
   "injury": "",
   "injury_part": "",
   "name": "Kaelon Black",
   "pos": "RB",
   "pos_rank": "RB39",
-  "rank": 127,
+  "rank": 126,
   "team": "SF",
-  "value": 1408
+  "value": 1412
  },
  "13416": {
   "age": 24,
@@ -2052,44 +2052,44 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB120",
-  "rank": 457,
+  "pos_rank": "RB117",
+  "rank": 443,
   "team": "LV",
   "value": 6
  },
  "13417": {
   "age": 23,
   "birth_date": "2002-12-18",
-  "dp_value": 1945,
-  "fc_value": 1633,
+  "dp_value": 1940,
+  "fc_value": 1636,
   "injury": "IR",
   "injury_part": "Ankle",
   "name": "De'Zhaun Stribling",
   "pos": "WR",
   "pos_rank": "WR46",
-  "rank": 113,
+  "rank": 114,
   "team": "SF",
-  "value": 1743
+  "value": 1742
  },
  "13420": {
   "age": 24,
   "birth_date": "2002-08-20",
-  "dp_value": 723,
-  "fc_value": 118,
+  "dp_value": 724,
+  "fc_value": 115,
   "injury": "",
   "injury_part": "",
   "name": "Bryce Lance",
   "pos": "WR",
-  "pos_rank": "WR106",
-  "rank": 258,
+  "pos_rank": "WR105",
+  "rank": 257,
   "team": "NO",
-  "value": 410
+  "value": 409
  },
  "13421": {
   "age": 22,
   "birth_date": "2004-02-12",
-  "dp_value": 1415,
-  "fc_value": 1353,
+  "dp_value": 1424,
+  "fc_value": 1352,
   "injury": "",
   "injury_part": "",
   "name": "Eli Raridon",
@@ -2097,49 +2097,49 @@
   "pos_rank": "TE16",
   "rank": 128,
   "team": "NE",
-  "value": 1400
+  "value": 1404
  },
  "13423": {
   "age": 23,
   "birth_date": "2003-06-28",
-  "dp_value": 229,
-  "fc_value": 77,
+  "dp_value": 239,
+  "fc_value": 75,
   "injury": "",
   "injury_part": "",
   "name": "Eli Heidenreich",
   "pos": "RB",
-  "pos_rank": "RB85",
+  "pos_rank": "RB86",
   "rank": 325,
   "team": "PIT",
-  "value": 155
+  "value": 159
  },
  "13424": {
   "age": 25,
   "birth_date": "2001-10-23",
-  "dp_value": 688,
-  "fc_value": 1148,
+  "dp_value": 696,
+  "fc_value": 1149,
   "injury": "Questionable",
   "injury_part": "Hamstring",
   "name": "Seth McGowan",
   "pos": "RB",
   "pos_rank": "RB52",
-  "rank": 188,
+  "rank": 187,
   "team": "IND",
-  "value": 928
+  "value": 932
  },
  "1373": {
   "age": 36,
   "birth_date": "1990-10-10",
-  "dp_value": 801,
+  "dp_value": 790,
   "fc_value": 797,
   "injury": "",
   "injury_part": "",
   "name": "Geno Smith",
   "pos": "QB",
   "pos_rank": "QB33",
-  "rank": 210,
+  "rank": 209,
   "team": "NYJ",
-  "value": 773
+  "value": 768
  },
  "13968": {
   "age": 23,
@@ -2158,30 +2158,30 @@
  "1466": {
   "age": 37,
   "birth_date": "1989-10-05",
-  "dp_value": 1209,
+  "dp_value": 1221,
   "fc_value": 1498,
   "injury": "",
   "injury_part": "",
   "name": "Travis Kelce",
   "pos": "TE",
   "pos_rank": "TE18",
-  "rank": 134,
+  "rank": 133,
   "team": "KC",
-  "value": 1369
+  "value": 1375
  },
  "1479": {
   "age": 34,
   "birth_date": "1992-04-27",
   "dp_value": 850,
-  "fc_value": 1061,
+  "fc_value": 1054,
   "injury": "",
   "injury_part": "",
   "name": "Keenan Allen",
   "pos": "WR",
   "pos_rank": "WR79",
-  "rank": 187,
+  "rank": 188,
   "team": "SF",
-  "value": 931
+  "value": 927
  },
  "1945": {
   "age": 35,
@@ -2214,22 +2214,22 @@
  "2133": {
   "age": 33,
   "birth_date": "1992-12-24",
-  "dp_value": 1867,
-  "fc_value": 1867,
+  "dp_value": 1866,
+  "fc_value": 1875,
   "injury": "IR",
   "injury_part": "Hamstring",
   "name": "Davante Adams",
   "pos": "WR",
   "pos_rank": "WR41",
-  "rank": 106,
+  "rank": 105,
   "team": "LAR",
-  "value": 1819
+  "value": 1822
  },
  "2216": {
   "age": 33,
   "birth_date": "1993-08-21",
-  "dp_value": 1869,
-  "fc_value": 1800,
+  "dp_value": 1875,
+  "fc_value": 1844,
   "injury": "Questionable",
   "injury_part": "Achilles",
   "name": "Mike Evans",
@@ -2237,13 +2237,13 @@
   "pos_rank": "WR42",
   "rank": 107,
   "team": "SF",
-  "value": 1787
+  "value": 1812
  },
  "2307": {
   "age": 33,
   "birth_date": "1993-10-30",
-  "dp_value": 401,
-  "fc_value": 435,
+  "dp_value": 391,
+  "fc_value": 430,
   "injury": "",
   "injury_part": "",
   "name": "Marcus Mariota",
@@ -2251,13 +2251,13 @@
   "pos_rank": "QB43",
   "rank": 260,
   "team": "WAS",
-  "value": 404
+  "value": 397
  },
  "2449": {
   "age": 33,
   "birth_date": "1993-11-29",
-  "dp_value": 1383,
-  "fc_value": 1368,
+  "dp_value": 1393,
+  "fc_value": 1357,
   "injury": "",
   "injury_part": "",
   "name": "Stefon Diggs",
@@ -2270,7 +2270,7 @@
  "2505": {
   "age": 34,
   "birth_date": "1992-09-13",
-  "dp_value": 88,
+  "dp_value": 92,
   "fc_value": 859,
   "injury": "Questionable",
   "injury_part": "Knee",
@@ -2279,7 +2279,7 @@
   "pos_rank": "TE39",
   "rank": 248,
   "team": "CAR",
-  "value": 479
+  "value": 481
  },
  "2747": {
   "age": 35,
@@ -2298,8 +2298,8 @@
  "3163": {
   "age": 32,
   "birth_date": "1994-10-14",
-  "dp_value": 2053,
-  "fc_value": 2085,
+  "dp_value": 2051,
+  "fc_value": 2087,
   "injury": "",
   "injury_part": "",
   "name": "Jared Goff",
@@ -2312,22 +2312,22 @@
  "3198": {
   "age": 32,
   "birth_date": "1994-01-04",
-  "dp_value": 2018,
-  "fc_value": 2548,
+  "dp_value": 2012,
+  "fc_value": 2540,
   "injury": "",
   "injury_part": "",
   "name": "Derrick Henry",
   "pos": "RB",
-  "pos_rank": "RB25",
-  "rank": 76,
+  "pos_rank": "RB27",
+  "rank": 78,
   "team": "BAL",
-  "value": 2308
+  "value": 2301
  },
  "3214": {
   "age": 32,
   "birth_date": "1994-12-07",
   "dp_value": 1080,
-  "fc_value": 1094,
+  "fc_value": 1093,
   "injury": "",
   "injury_part": "",
   "name": "Hunter Henry",
@@ -2340,22 +2340,22 @@
  "3257": {
   "age": 34,
   "birth_date": "1992-12-11",
-  "dp_value": 579,
-  "fc_value": 654,
+  "dp_value": 578,
+  "fc_value": 652,
   "injury": "",
   "injury_part": "",
   "name": "Jacoby Brissett",
   "pos": "QB",
   "pos_rank": "QB37",
-  "rank": 235,
+  "rank": 237,
   "team": "BAL",
-  "value": 597
+  "value": 595
  },
  "3271": {
   "age": 33,
   "birth_date": "1993-01-01",
-  "dp_value": 123,
-  "fc_value": 383,
+  "dp_value": 121,
+  "fc_value": 374,
   "injury": "",
   "injury_part": "",
   "name": "Tyler Higbee",
@@ -2363,12 +2363,12 @@
   "pos_rank": "TE46",
   "rank": 297,
   "team": "LAR",
-  "value": 256
+  "value": 250
  },
  "3286": {
   "age": 32,
   "birth_date": "1994-09-21",
-  "dp_value": 284,
+  "dp_value": 288,
   "fc_value": null,
   "injury": "",
   "injury_part": "",
@@ -2377,13 +2377,13 @@
   "pos_rank": "WR120",
   "rank": 293,
   "team": "SF",
-  "value": 272
+  "value": 276
  },
  "3294": {
   "age": 33,
   "birth_date": "1993-07-29",
-  "dp_value": 2358,
-  "fc_value": 2329,
+  "dp_value": 2367,
+  "fc_value": 2316,
   "injury": "",
   "injury_part": "",
   "name": "Dak Prescott",
@@ -2391,7 +2391,7 @@
   "pos_rank": "QB12",
   "rank": 79,
   "team": "DAL",
-  "value": 2268
+  "value": 2266
  },
  "3451": {
   "age": 32,
@@ -2410,36 +2410,36 @@
  "3634": {
   "age": 32,
   "birth_date": "1994-08-08",
-  "dp_value": 53,
-  "fc_value": 154,
+  "dp_value": 52,
+  "fc_value": 150,
   "injury": "",
   "injury_part": "",
   "name": "Kalif Raymond",
   "pos": "WR",
   "pos_rank": "WR143",
-  "rank": 353,
+  "rank": 354,
   "team": "CHI",
-  "value": 101
+  "value": 98
  },
  "4018": {
   "age": 30,
   "birth_date": "1996-07-24",
   "dp_value": 6,
-  "fc_value": 186,
+  "fc_value": 239,
   "injury": "",
   "injury_part": "",
   "name": "Joe Mixon",
   "pos": "RB",
-  "pos_rank": "RB96",
-  "rank": 357,
+  "pos_rank": "RB90",
+  "rank": 339,
   "team": "SEA",
-  "value": 97
+  "value": 124
  },
  "4034": {
   "age": 30,
   "birth_date": "1996-06-07",
   "dp_value": 3695,
-  "fc_value": 4900,
+  "fc_value": 4919,
   "injury": "",
   "injury_part": "",
   "name": "Christian McCaffrey",
@@ -2447,13 +2447,13 @@
   "pos_rank": "RB9",
   "rank": 24,
   "team": "SF",
-  "value": 4344
+  "value": 4354
  },
  "4035": {
   "age": 31,
   "birth_date": "1995-07-25",
-  "dp_value": 415,
-  "fc_value": 591,
+  "dp_value": 410,
+  "fc_value": 607,
   "injury": "",
   "injury_part": "",
   "name": "Alvin Kamara",
@@ -2461,41 +2461,41 @@
   "pos_rank": "RB68",
   "rank": 245,
   "team": "NO",
-  "value": 508
+  "value": 514
  },
  "4037": {
   "age": 30,
   "birth_date": "1996-02-27",
-  "dp_value": 1078,
-  "fc_value": 662,
+  "dp_value": 1079,
+  "fc_value": 672,
   "injury": "Questionable",
   "injury_part": "Shoulder",
   "name": "Chris Godwin Jr.",
   "pos": "WR",
-  "pos_rank": "WR83",
-  "rank": 197,
+  "pos_rank": "WR82",
+  "rank": 196,
   "team": "TB",
-  "value": 848
+  "value": 853
  },
  "4039": {
   "age": 33,
   "birth_date": "1993-06-15",
-  "dp_value": 255,
-  "fc_value": 460,
+  "dp_value": 253,
+  "fc_value": 448,
   "injury": "",
   "injury_part": "",
   "name": "Cooper Kupp",
   "pos": "WR",
-  "pos_rank": "WR112",
-  "rank": 271,
+  "pos_rank": "WR113",
+  "rank": 272,
   "team": "SEA",
-  "value": 348
+  "value": 341
  },
  "4046": {
   "age": 31,
   "birth_date": "1995-09-17",
-  "dp_value": 3674,
-  "fc_value": 2946,
+  "dp_value": 3656,
+  "fc_value": 2945,
   "injury": "",
   "injury_part": "",
   "name": "Patrick Mahomes",
@@ -2503,13 +2503,13 @@
   "pos_rank": "QB6",
   "rank": 47,
   "team": "KC",
-  "value": 3203
+  "value": 3194
  },
  "4137": {
   "age": 31,
   "birth_date": "1995-05-05",
-  "dp_value": 253,
-  "fc_value": 199,
+  "dp_value": 247,
+  "fc_value": 195,
   "injury": "IR",
   "injury_part": "Foot",
   "name": "James Conner",
@@ -2517,21 +2517,21 @@
   "pos_rank": "RB79",
   "rank": 302,
   "team": "ARI",
-  "value": 228
+  "value": 223
  },
  "4147": {
   "age": 31,
   "birth_date": "1995-09-16",
-  "dp_value": 585,
-  "fc_value": 951,
+  "dp_value": 578,
+  "fc_value": 959,
   "injury": "",
   "injury_part": "",
   "name": "Samaje Perine",
   "pos": "RB",
   "pos_rank": "RB56",
-  "rank": 208,
+  "rank": 207,
   "team": "CIN",
-  "value": 776
+  "value": 777
  },
  "4195": {
   "age": 31,
@@ -2550,8 +2550,8 @@
  "4199": {
   "age": 32,
   "birth_date": "1994-12-02",
-  "dp_value": 991,
-  "fc_value": 1401,
+  "dp_value": 1033,
+  "fc_value": 1402,
   "injury": "",
   "injury_part": "",
   "name": "Aaron Jones Sr.",
@@ -2559,13 +2559,13 @@
   "pos_rank": "RB47",
   "rank": 149,
   "team": "MIN",
-  "value": 1209
+  "value": 1231
  },
  "421": {
   "age": 38,
   "birth_date": "1988-02-07",
-  "dp_value": 1226,
-  "fc_value": 1059,
+  "dp_value": 1234,
+  "fc_value": 1050,
   "injury": "",
   "injury_part": "",
   "name": "Matthew Stafford",
@@ -2578,8 +2578,8 @@
  "4217": {
   "age": 33,
   "birth_date": "1993-10-09",
-  "dp_value": 2284,
-  "fc_value": 2685,
+  "dp_value": 2289,
+  "fc_value": 2668,
   "injury": "",
   "injury_part": "",
   "name": "George Kittle",
@@ -2587,27 +2587,27 @@
   "pos_rank": "TE9",
   "rank": 69,
   "team": "SF",
-  "value": 2513
+  "value": 2507
  },
  "4866": {
   "age": 29,
   "birth_date": "1997-02-09",
-  "dp_value": 2548,
-  "fc_value": 2663,
+  "dp_value": 2540,
+  "fc_value": 2656,
   "injury": "",
   "injury_part": "",
   "name": "Saquon Barkley",
   "pos": "RB",
-  "pos_rank": "RB22",
-  "rank": 67,
+  "pos_rank": "RB21",
+  "rank": 66,
   "team": "PHI",
-  "value": 2634
+  "value": 2626
  },
  "4881": {
   "age": 29,
   "birth_date": "1997-01-07",
-  "dp_value": 3416,
-  "fc_value": 2692,
+  "dp_value": 3384,
+  "fc_value": 2690,
   "injury": "IR",
   "injury_part": "Thumb",
   "name": "Lamar Jackson",
@@ -2615,13 +2615,13 @@
   "pos_rank": "QB8",
   "rank": 55,
   "team": "BAL",
-  "value": 2955
+  "value": 2939
  },
  "4892": {
   "age": 31,
   "birth_date": "1995-04-14",
-  "dp_value": 1373,
-  "fc_value": 1275,
+  "dp_value": 1365,
+  "fc_value": 1279,
   "injury": "",
   "injury_part": "",
   "name": "Baker Mayfield",
@@ -2629,13 +2629,13 @@
   "pos_rank": "QB22",
   "rank": 145,
   "team": "TB",
-  "value": 1281
+  "value": 1279
  },
  "4943": {
   "age": 29,
   "birth_date": "1997-06-05",
-  "dp_value": 1296,
-  "fc_value": 1153,
+  "dp_value": 1291,
+  "fc_value": 1149,
   "injury": "",
   "injury_part": "",
   "name": "Sam Darnold",
@@ -2643,27 +2643,27 @@
   "pos_rank": "QB23",
   "rank": 155,
   "team": "SEA",
-  "value": 1185
+  "value": 1180
  },
  "4972": {
   "age": 31,
   "birth_date": "1995-07-17",
   "dp_value": 74,
-  "fc_value": 540,
+  "fc_value": 537,
   "injury": "",
   "injury_part": "",
   "name": "Mason Rudolph",
   "pos": "QB",
   "pos_rank": "QB49",
-  "rank": 281,
+  "rank": 283,
   "team": "PIT",
-  "value": 297
+  "value": 296
  },
  "4983": {
   "age": 29,
   "birth_date": "1997-04-14",
-  "dp_value": 2410,
-  "fc_value": 2002,
+  "dp_value": 2426,
+  "fc_value": 2008,
   "injury": "",
   "injury_part": "",
   "name": "DJ Moore",
@@ -2671,13 +2671,13 @@
   "pos_rank": "WR35",
   "rank": 86,
   "team": "BUF",
-  "value": 2149
+  "value": 2160
  },
  "4984": {
   "age": 30,
   "birth_date": "1996-05-21",
-  "dp_value": 5533,
-  "fc_value": 5150,
+  "dp_value": 5534,
+  "fc_value": 5152,
   "injury": "",
   "injury_part": "",
   "name": "Josh Allen",
@@ -2685,27 +2685,27 @@
   "pos_rank": "QB1",
   "rank": 17,
   "team": "BUF",
-  "value": 5168
+  "value": 5170
  },
  "4993": {
   "age": 31,
   "birth_date": "1995-10-03",
-  "dp_value": 618,
-  "fc_value": 691,
+  "dp_value": 617,
+  "fc_value": 675,
   "injury": "",
   "injury_part": "",
   "name": "Mike Gesicki",
   "pos": "TE",
   "pos_rank": "TE37",
-  "rank": 224,
+  "rank": 225,
   "team": "CIN",
-  "value": 662
+  "value": 653
  },
  "5001": {
   "age": 30,
   "birth_date": "1996-07-11",
-  "dp_value": 880,
-  "fc_value": 723,
+  "dp_value": 886,
+  "fc_value": 727,
   "injury": "",
   "injury_part": "",
   "name": "Dalton Schultz",
@@ -2713,49 +2713,49 @@
   "pos_rank": "TE30",
   "rank": 201,
   "team": "HOU",
-  "value": 811
+  "value": 816
  },
  "5012": {
   "age": 31,
   "birth_date": "1995-09-06",
-  "dp_value": 1050,
-  "fc_value": 1050,
+  "dp_value": 1044,
+  "fc_value": 1044,
   "injury": "",
   "injury_part": "",
   "name": "Mark Andrews",
   "pos": "TE",
   "pos_rank": "TE25",
-  "rank": 169,
+  "rank": 173,
   "team": "BAL",
-  "value": 1062
+  "value": 1056
  },
  "5022": {
   "age": 31,
   "birth_date": "1995-01-03",
   "dp_value": 1279,
-  "fc_value": 686,
+  "fc_value": 670,
   "injury": "Out",
   "injury_part": "Shoulder",
   "name": "Dallas Goedert",
   "pos": "TE",
   "pos_rank": "TE27",
-  "rank": 181,
+  "rank": 182,
   "team": "PHI",
-  "value": 994
+  "value": 986
  },
  "5045": {
   "age": 31,
   "birth_date": "1995-10-10",
-  "dp_value": 1248,
-  "fc_value": 655,
+  "dp_value": 1244,
+  "fc_value": 639,
   "injury": "",
   "injury_part": "",
   "name": "Courtland Sutton",
   "pos": "WR",
-  "pos_rank": "WR80",
-  "rank": 189,
+  "pos_rank": "WR81",
+  "rank": 190,
   "team": "DEN",
-  "value": 927
+  "value": 917
  },
  "5189": {
   "age": 31,
@@ -2774,50 +2774,50 @@
  "5844": {
   "age": 29,
   "birth_date": "1997-07-03",
-  "dp_value": 1756,
-  "fc_value": 1854,
+  "dp_value": 1779,
+  "fc_value": 1846,
   "injury": "",
   "injury_part": "",
   "name": "T.J. Hockenson",
   "pos": "TE",
   "pos_rank": "TE13",
-  "rank": 103,
+  "rank": 102,
   "team": "MIN",
-  "value": 1826
+  "value": 1833
  },
  "5846": {
   "age": 28,
   "birth_date": "1997-12-14",
-  "dp_value": 2351,
-  "fc_value": 1395,
+  "dp_value": 2352,
+  "fc_value": 1393,
   "injury": "",
   "injury_part": "",
   "name": "DK Metcalf",
   "pos": "WR",
   "pos_rank": "WR40",
-  "rank": 105,
+  "rank": 104,
   "team": "PIT",
-  "value": 1825
+  "value": 1824
  },
  "5849": {
   "age": 29,
   "birth_date": "1997-08-07",
-  "dp_value": 962,
-  "fc_value": 541,
+  "dp_value": 959,
+  "fc_value": 529,
   "injury": "",
   "injury_part": "",
   "name": "Kyler Murray",
   "pos": "QB",
   "pos_rank": "QB34",
-  "rank": 214,
+  "rank": 215,
   "team": "MIN",
-  "value": 727
+  "value": 720
  },
  "5850": {
   "age": 28,
   "birth_date": "1998-02-11",
-  "dp_value": 1655,
-  "fc_value": 2316,
+  "dp_value": 1657,
+  "fc_value": 2335,
   "injury": "Questionable",
   "injury_part": "Finger",
   "name": "Josh Jacobs",
@@ -2825,55 +2825,55 @@
   "pos_rank": "RB30",
   "rank": 93,
   "team": "GB",
-  "value": 2007
+  "value": 2018
  },
  "5859": {
   "age": 29,
   "birth_date": "1997-06-30",
-  "dp_value": 2746,
-  "fc_value": 1806,
+  "dp_value": 2737,
+  "fc_value": 1797,
   "injury": "IR",
   "injury_part": "Hamstring",
   "name": "A.J. Brown",
   "pos": "WR",
   "pos_rank": "WR32",
-  "rank": 81,
+  "rank": 82,
   "team": "NE",
-  "value": 2217
+  "value": 2209
  },
  "5870": {
   "age": 29,
   "birth_date": "1997-05-27",
-  "dp_value": 698,
-  "fc_value": 629,
+  "dp_value": 710,
+  "fc_value": 634,
   "injury": "",
   "injury_part": "",
   "name": "Daniel Jones",
   "pos": "QB",
   "pos_rank": "QB36",
-  "rank": 227,
+  "rank": 226,
   "team": "ATL",
-  "value": 642
+  "value": 650
  },
  "5872": {
   "age": 30,
   "birth_date": "1996-01-15",
-  "dp_value": 1110,
-  "fc_value": 1350,
+  "dp_value": 1117,
+  "fc_value": 1331,
   "injury": "Questionable",
   "injury_part": "Shoulder",
   "name": "Deebo Samuel Sr.",
   "pos": "WR",
-  "pos_rank": "WR62",
-  "rank": 152,
+  "pos_rank": "WR63",
+  "rank": 153,
   "team": "SF",
-  "value": 1198
+  "value": 1192
  },
  "5892": {
   "age": 29,
   "birth_date": "1997-06-07",
-  "dp_value": 1153,
-  "fc_value": 1521,
+  "dp_value": 1149,
+  "fc_value": 1527,
   "injury": "IR",
   "injury_part": "Foot",
   "name": "David Montgomery",
@@ -2881,13 +2881,13 @@
   "pos_rank": "RB43",
   "rank": 140,
   "team": "HOU",
-  "value": 1351
+  "value": 1352
  },
  "5927": {
   "age": 31,
   "birth_date": "1995-09-15",
-  "dp_value": 1624,
-  "fc_value": 1226,
+  "dp_value": 1602,
+  "fc_value": 1244,
   "injury": "IR",
   "injury_part": "Knee",
   "name": "Terry McLaurin",
@@ -2895,27 +2895,27 @@
   "pos_rank": "WR53",
   "rank": 131,
   "team": "WAS",
-  "value": 1388
+  "value": 1386
  },
  "5947": {
   "age": 30,
   "birth_date": "1996-11-09",
   "dp_value": 1498,
-  "fc_value": 1394,
+  "fc_value": 1395,
   "injury": "Questionable",
   "injury_part": "Ankle",
   "name": "Jakobi Meyers",
   "pos": "WR",
   "pos_rank": "WR52",
-  "rank": 126,
+  "rank": 127,
   "team": "JAX",
   "value": 1409
  },
  "5967": {
   "age": 29,
   "birth_date": "1997-04-30",
-  "dp_value": 1395,
-  "fc_value": 2304,
+  "dp_value": 1398,
+  "fc_value": 2352,
   "injury": "",
   "injury_part": "",
   "name": "Tony Pollard",
@@ -2923,13 +2923,13 @@
   "pos_rank": "RB33",
   "rank": 100,
   "team": "TEN",
-  "value": 1869
+  "value": 1895
  },
  "5995": {
   "age": 29,
   "birth_date": "1997-11-14",
-  "dp_value": 208,
-  "fc_value": 1039,
+  "dp_value": 219,
+  "fc_value": 1035,
   "injury": "",
   "injury_part": "",
   "name": "Justice Hill",
@@ -2937,7 +2937,7 @@
   "pos_rank": "RB61",
   "rank": 229,
   "team": "BAL",
-  "value": 630
+  "value": 634
  },
  "6083": {
   "age": 32,
@@ -2956,16 +2956,16 @@
  "6130": {
   "age": 29,
   "birth_date": "1997-09-03",
-  "dp_value": 137,
-  "fc_value": 510,
+  "dp_value": 135,
+  "fc_value": 526,
   "injury": "",
   "injury_part": "",
   "name": "Devin Singletary",
   "pos": "RB",
   "pos_rank": "RB75",
-  "rank": 274,
+  "rank": 273,
   "team": "NYG",
-  "value": 327
+  "value": 334
  },
  "6650": {
   "age": 30,
@@ -2985,35 +2985,35 @@
   "age": 30,
   "birth_date": "1996-12-10",
   "dp_value": 3732,
-  "fc_value": 4210,
+  "fc_value": 4211,
   "injury": "",
   "injury_part": "",
   "name": "Joe Burrow",
   "pos": "QB",
   "pos_rank": "QB2",
-  "rank": 33,
+  "rank": 32,
   "team": "CIN",
-  "value": 3842
+  "value": 3843
  },
  "6783": {
   "age": 27,
   "birth_date": "1999-04-24",
-  "dp_value": 634,
-  "fc_value": 666,
+  "dp_value": 636,
+  "fc_value": 696,
   "injury": "",
   "injury_part": "",
   "name": "Jerry Jeudy",
   "pos": "WR",
-  "pos_rank": "WR95",
-  "rank": 228,
+  "pos_rank": "WR94",
+  "rank": 227,
   "team": "CLE",
-  "value": 633
+  "value": 649
  },
  "6786": {
   "age": 27,
   "birth_date": "1999-04-08",
-  "dp_value": 7099,
-  "fc_value": 7099,
+  "dp_value": 7128,
+  "fc_value": 7128,
   "injury": "Questionable",
   "injury_part": "Ankle",
   "name": "CeeDee Lamb",
@@ -3021,13 +3021,13 @@
   "pos_rank": "WR4",
   "rank": 6,
   "team": "DAL",
-  "value": 6916
+  "value": 6944
  },
  "6790": {
   "age": 27,
   "birth_date": "1999-01-14",
-  "dp_value": 2461,
-  "fc_value": 3179,
+  "dp_value": 2450,
+  "fc_value": 3166,
   "injury": "Questionable",
   "injury_part": "Knee",
   "name": "D'Andre Swift",
@@ -3035,13 +3035,13 @@
   "pos_rank": "RB17",
   "rank": 59,
   "team": "CHI",
-  "value": 2850
+  "value": 2838
  },
  "6794": {
   "age": 27,
   "birth_date": "1999-06-16",
-  "dp_value": 6942,
-  "fc_value": 6345,
+  "dp_value": 6978,
+  "fc_value": 6354,
   "injury": "",
   "injury_part": "",
   "name": "Justin Jefferson",
@@ -3049,27 +3049,27 @@
   "pos_rank": "WR5",
   "rank": 7,
   "team": "MIN",
-  "value": 6472
+  "value": 6494
  },
  "6797": {
   "age": 28,
   "birth_date": "1998-03-10",
-  "dp_value": 1806,
-  "fc_value": 1869,
+  "dp_value": 1800,
+  "fc_value": 1866,
   "injury": "",
   "injury_part": "",
   "name": "Justin Herbert",
   "pos": "QB",
   "pos_rank": "QB18",
-  "rank": 108,
+  "rank": 110,
   "team": "LAC",
-  "value": 1778
+  "value": 1774
  },
  "6801": {
   "age": 27,
   "birth_date": "1999-01-18",
-  "dp_value": 3558,
-  "fc_value": 3773,
+  "dp_value": 3551,
+  "fc_value": 3767,
   "injury": "",
   "injury_part": "",
   "name": "Tee Higgins",
@@ -3077,27 +3077,27 @@
   "pos_rank": "WR20",
   "rank": 39,
   "team": "CIN",
-  "value": 3571
+  "value": 3565
  },
  "6803": {
   "age": 28,
   "birth_date": "1998-03-17",
-  "dp_value": 985,
-  "fc_value": 1192,
+  "dp_value": 990,
+  "fc_value": 1194,
   "injury": "",
   "injury_part": "",
   "name": "Brandon Aiyuk",
   "pos": "WR",
   "pos_rank": "WR70",
-  "rank": 170,
+  "rank": 169,
   "team": "WAS",
-  "value": 1060
+  "value": 1064
  },
  "6804": {
   "age": 28,
   "birth_date": "1998-11-02",
-  "dp_value": 2663,
-  "fc_value": 2805,
+  "dp_value": 2661,
+  "fc_value": 2812,
   "injury": "",
   "injury_part": "",
   "name": "Jordan Love",
@@ -3105,13 +3105,13 @@
   "pos_rank": "QB11",
   "rank": 65,
   "team": "GB",
-  "value": 2645
+  "value": 2648
  },
  "6806": {
   "age": 27,
   "birth_date": "1998-12-17",
-  "dp_value": 654,
-  "fc_value": 1098,
+  "dp_value": 639,
+  "fc_value": 1074,
   "injury": "",
   "injury_part": "",
   "name": "J.K. Dobbins",
@@ -3119,41 +3119,41 @@
   "pos_rank": "RB53",
   "rank": 192,
   "team": "JAX",
-  "value": 885
+  "value": 866
  },
  "6813": {
   "age": 27,
   "birth_date": "1999-01-19",
-  "dp_value": 4568,
-  "fc_value": 4568,
+  "dp_value": 4542,
+  "fc_value": 4542,
   "injury": "",
   "injury_part": "",
   "name": "Jonathan Taylor",
   "pos": "RB",
   "pos_rank": "RB8",
-  "rank": 21,
+  "rank": 22,
   "team": "IND",
-  "value": 4617
+  "value": 4591
  },
  "6819": {
   "age": 29,
   "birth_date": "1997-10-05",
-  "dp_value": 1825,
-  "fc_value": 908,
+  "dp_value": 1844,
+  "fc_value": 886,
   "injury": "",
   "injury_part": "",
   "name": "Michael Pittman Jr.",
   "pos": "WR",
   "pos_rank": "WR59",
-  "rank": 142,
+  "rank": 143,
   "team": "PIT",
-  "value": 1331
+  "value": 1330
  },
  "6904": {
   "age": 28,
   "birth_date": "1998-08-07",
-  "dp_value": 2685,
-  "fc_value": 1693,
+  "dp_value": 2681,
+  "fc_value": 1685,
   "injury": "IR",
   "injury_part": "Calf",
   "name": "Jalen Hurts",
@@ -3161,12 +3161,12 @@
   "pos_rank": "QB14",
   "rank": 87,
   "team": "PHI",
-  "value": 2118
+  "value": 2112
  },
  "7021": {
   "age": 28,
   "birth_date": "1998-06-14",
-  "dp_value": 1148,
+  "dp_value": 1149,
   "fc_value": 1238,
   "injury": "Questionable",
   "injury_part": "Concussion",
@@ -3194,22 +3194,22 @@
  "7523": {
   "age": 27,
   "birth_date": "1999-10-06",
-  "dp_value": 3251,
-  "fc_value": 3004,
+  "dp_value": 3252,
+  "fc_value": 3001,
   "injury": "",
   "injury_part": "",
   "name": "Trevor Lawrence",
   "pos": "QB",
   "pos_rank": "QB7",
-  "rank": 51,
+  "rank": 50,
   "team": "JAX",
-  "value": 3026
+  "value": 3025
  },
  "7525": {
   "age": 28,
   "birth_date": "1998-11-14",
-  "dp_value": 3912,
-  "fc_value": 3416,
+  "dp_value": 3906,
+  "fc_value": 3384,
   "injury": "",
   "injury_part": "",
   "name": "DeVonta Smith",
@@ -3217,13 +3217,13 @@
   "pos_rank": "WR21",
   "rank": 40,
   "team": "PHI",
-  "value": 3569
+  "value": 3551
  },
  "7526": {
   "age": 28,
   "birth_date": "1998-11-25",
-  "dp_value": 2870,
-  "fc_value": 1879,
+  "dp_value": 2883,
+  "fc_value": 1880,
   "injury": "",
   "injury_part": "",
   "name": "Jaylen Waddle",
@@ -3231,27 +3231,27 @@
   "pos_rank": "WR31",
   "rank": 75,
   "team": "DEN",
-  "value": 2313
+  "value": 2320
  },
  "7543": {
   "age": 27,
   "birth_date": "1999-01-26",
-  "dp_value": 2329,
-  "fc_value": 2227,
+  "dp_value": 2344,
+  "fc_value": 2229,
   "injury": "",
   "injury_part": "",
   "name": "Travis Etienne Jr.",
   "pos": "RB",
-  "pos_rank": "RB27",
-  "rank": 78,
+  "pos_rank": "RB25",
+  "rank": 76,
   "team": "NO",
-  "value": 2303
+  "value": 2311
  },
  "7547": {
   "age": 27,
   "birth_date": "1999-10-24",
-  "dp_value": 7260,
-  "fc_value": 7260,
+  "dp_value": 7250,
+  "fc_value": 7250,
   "injury": "",
   "injury_part": "",
   "name": "Amon-Ra St. Brown",
@@ -3259,7 +3259,7 @@
   "pos_rank": "WR3",
   "rank": 5,
   "team": "DET",
-  "value": 7073
+  "value": 7063
  },
  "7553": {
   "age": 26,
@@ -3278,8 +3278,8 @@
  "7564": {
   "age": 26,
   "birth_date": "2000-03-01",
-  "dp_value": 10032,
-  "fc_value": 9098,
+  "dp_value": 10027,
+  "fc_value": 9107,
   "injury": "",
   "injury_part": "",
   "name": "Ja'Marr Chase",
@@ -3287,13 +3287,13 @@
   "pos_rank": "WR2",
   "rank": 4,
   "team": "CIN",
-  "value": 9318
+  "value": 9320
  },
  "7567": {
   "age": 27,
   "birth_date": "1999-03-14",
-  "dp_value": 1074,
-  "fc_value": 844,
+  "dp_value": 1078,
+  "fc_value": 824,
   "injury": "IR",
   "injury_part": "Shoulder",
   "name": "Kenny Gainwell",
@@ -3301,13 +3301,13 @@
   "pos_rank": "RB51",
   "rank": 183,
   "team": "TB",
-  "value": 969
+  "value": 961
  },
  "7569": {
   "age": 27,
   "birth_date": "1999-03-19",
-  "dp_value": 4370,
-  "fc_value": 3912,
+  "dp_value": 4399,
+  "fc_value": 3906,
   "injury": "",
   "injury_part": "",
   "name": "Nico Collins",
@@ -3315,26 +3315,26 @@
   "pos_rank": "WR17",
   "rank": 30,
   "team": "HOU",
-  "value": 4034
+  "value": 4045
  },
  "7571": {
   "age": 27,
   "birth_date": "1999-11-29",
-  "dp_value": 844,
-  "fc_value": 368,
+  "dp_value": 848,
+  "fc_value": 358,
   "injury": "Doubtful",
   "injury_part": "Illness",
   "name": "Rashod Bateman",
   "pos": "WR",
-  "pos_rank": "WR97",
-  "rank": 237,
+  "pos_rank": "WR99",
+  "rank": 238,
   "team": "BAL",
-  "value": 590
+  "value": 587
  },
  "7588": {
   "age": 26,
   "birth_date": "2000-04-25",
-  "dp_value": 2883,
+  "dp_value": 2892,
   "fc_value": 3695,
   "injury": "Questionable",
   "injury_part": "Ankle",
@@ -3343,13 +3343,13 @@
   "pos_rank": "RB14",
   "rank": 43,
   "team": "DAL",
-  "value": 3325
+  "value": 3329
  },
  "7594": {
   "age": 27,
   "birth_date": "1999-06-11",
-  "dp_value": 2374,
-  "fc_value": 4122,
+  "dp_value": 2379,
+  "fc_value": 4118,
   "injury": "",
   "injury_part": "",
   "name": "Chuba Hubbard",
@@ -3357,13 +3357,13 @@
   "pos_rank": "RB16",
   "rank": 45,
   "team": "CAR",
-  "value": 3283
+  "value": 3284
  },
  "7600": {
   "age": 28,
   "birth_date": "1998-10-25",
-  "dp_value": 951,
-  "fc_value": 1083,
+  "dp_value": 953,
+  "fc_value": 1089,
   "injury": "",
   "injury_part": "",
   "name": "Pat Freiermuth",
@@ -3371,21 +3371,21 @@
   "pos_rank": "TE26",
   "rank": 178,
   "team": "PIT",
-  "value": 1029
+  "value": 1033
  },
  "7611": {
   "age": 28,
   "birth_date": "1998-02-23",
-  "dp_value": 1441,
-  "fc_value": 2172,
+  "dp_value": 1437,
+  "fc_value": 2160,
   "injury": "",
   "injury_part": "",
   "name": "Rhamondre Stevenson",
   "pos": "RB",
   "pos_rank": "RB35",
-  "rank": 104,
+  "rank": 106,
   "team": "NE",
-  "value": 1826
+  "value": 1818
  },
  "7839": {
   "age": 27,
@@ -3404,8 +3404,8 @@
  "8111": {
   "age": 27,
   "birth_date": "1999-04-15",
-  "dp_value": 541,
-  "fc_value": 816,
+  "dp_value": 537,
+  "fc_value": 797,
   "injury": "",
   "injury_part": "",
   "name": "Cade Otton",
@@ -3413,13 +3413,13 @@
   "pos_rank": "TE35",
   "rank": 222,
   "team": "TB",
-  "value": 686
+  "value": 675
  },
  "8112": {
   "age": 25,
   "birth_date": "2001-07-24",
-  "dp_value": 5698,
-  "fc_value": 4991,
+  "dp_value": 5721,
+  "fc_value": 4986,
   "injury": "",
   "injury_part": "",
   "name": "Drake London",
@@ -3427,41 +3427,41 @@
   "pos_rank": "WR8",
   "rank": 16,
   "team": "ATL",
-  "value": 5207
+  "value": 5215
  },
  "8121": {
   "age": 26,
   "birth_date": "2000-04-13",
-  "dp_value": 1330,
-  "fc_value": 985,
+  "dp_value": 1331,
+  "fc_value": 1042,
   "injury": "",
   "injury_part": "",
   "name": "Romeo Doubs",
   "pos": "WR",
-  "pos_rank": "WR67",
-  "rank": 161,
+  "pos_rank": "WR65",
+  "rank": 158,
   "team": "NE",
-  "value": 1128
+  "value": 1156
  },
  "8122": {
   "age": 25,
   "birth_date": "2001-04-11",
-  "dp_value": 273,
-  "fc_value": 149,
+  "dp_value": 282,
+  "fc_value": 153,
   "injury": "Out",
   "injury_part": "Back",
   "name": "Zonovan Knight",
   "pos": "RB",
   "pos_rank": "RB80",
-  "rank": 305,
+  "rank": 303,
   "team": "ARI",
-  "value": 213
+  "value": 220
  },
  "8126": {
   "age": 25,
   "birth_date": "2001-01-05",
-  "dp_value": 1474,
-  "fc_value": 1235,
+  "dp_value": 1475,
+  "fc_value": 1234,
   "injury": "IR",
   "injury_part": "Ankle",
   "name": "Wan'Dale Robinson",
@@ -3474,8 +3474,8 @@
  "8130": {
   "age": 27,
   "birth_date": "1999-11-22",
-  "dp_value": 4991,
-  "fc_value": 5871,
+  "dp_value": 4986,
+  "fc_value": 5872,
   "injury": "",
   "injury_part": "",
   "name": "Trey McBride",
@@ -3483,13 +3483,13 @@
   "pos_rank": "TE2",
   "rank": 15,
   "team": "ARI",
-  "value": 5493
+  "value": 5491
  },
  "8131": {
   "age": 26,
   "birth_date": "2000-04-18",
-  "dp_value": 2694,
-  "fc_value": 3333,
+  "dp_value": 2690,
+  "fc_value": 3324,
   "injury": "",
   "injury_part": "",
   "name": "Isaiah Likely",
@@ -3497,41 +3497,41 @@
   "pos_rank": "TE5",
   "rank": 49,
   "team": "NYG",
-  "value": 3048
+  "value": 3041
  },
  "8132": {
   "age": 26,
   "birth_date": "2000-04-15",
-  "dp_value": 1068,
-  "fc_value": 1560,
+  "dp_value": 1074,
+  "fc_value": 1561,
   "injury": "",
   "injury_part": "",
   "name": "Tyler Allgeier",
   "pos": "RB",
   "pos_rank": "RB44",
-  "rank": 143,
+  "rank": 142,
   "team": "ARI",
-  "value": 1328
+  "value": 1332
  },
  "8134": {
   "age": 26,
   "birth_date": "2000-02-03",
-  "dp_value": 1368,
-  "fc_value": 1441,
+  "dp_value": 1357,
+  "fc_value": 1437,
   "injury": "",
   "injury_part": "",
   "name": "Khalil Shakir",
   "pos": "WR",
   "pos_rank": "WR55",
-  "rank": 135,
+  "rank": 136,
   "team": "BUF",
-  "value": 1368
+  "value": 1361
  },
  "8136": {
   "age": 27,
   "birth_date": "1999-01-12",
-  "dp_value": 954,
-  "fc_value": 526,
+  "dp_value": 955,
+  "fc_value": 523,
   "injury": "",
   "injury_part": "",
   "name": "Rachaad White",
@@ -3539,13 +3539,13 @@
   "pos_rank": "RB57",
   "rank": 211,
   "team": "WAS",
-  "value": 748
+  "value": 747
  },
  "8137": {
   "age": 25,
   "birth_date": "2001-03-04",
-  "dp_value": 3773,
-  "fc_value": 4087,
+  "dp_value": 3767,
+  "fc_value": 4095,
   "injury": "",
   "injury_part": "",
   "name": "George Pickens",
@@ -3553,55 +3553,55 @@
   "pos_rank": "WR19",
   "rank": 34,
   "team": "DAL",
-  "value": 3829
+  "value": 3830
  },
  "8138": {
   "age": 27,
   "birth_date": "1999-09-25",
-  "dp_value": 5699,
-  "fc_value": 5699,
+  "dp_value": 5739,
+  "fc_value": 5739,
   "injury": "",
   "injury_part": "",
   "name": "James Cook III",
   "pos": "RB",
-  "pos_rank": "RB6",
-  "rank": 14,
+  "pos_rank": "RB5",
+  "rank": 13,
   "team": "BUF",
-  "value": 5761
+  "value": 5801
  },
  "8142": {
   "age": 26,
   "birth_date": "2000-05-02",
-  "dp_value": 1922,
-  "fc_value": 1724,
+  "dp_value": 1929,
+  "fc_value": 1727,
   "injury": "IR",
   "injury_part": "Heel",
   "name": "Alec Pierce",
   "pos": "WR",
   "pos_rank": "WR44",
-  "rank": 110,
+  "rank": 109,
   "team": "IND",
-  "value": 1776
+  "value": 1781
  },
  "8144": {
   "age": 26,
   "birth_date": "2000-06-27",
-  "dp_value": 5455,
-  "fc_value": 4005,
+  "dp_value": 5446,
+  "fc_value": 3983,
   "injury": "",
   "injury_part": "",
   "name": "Chris Olave",
   "pos": "WR",
   "pos_rank": "WR11",
-  "rank": 22,
+  "rank": 21,
   "team": "NO",
-  "value": 4608
+  "value": 4593
  },
  "8146": {
   "age": 26,
   "birth_date": "2000-07-22",
-  "dp_value": 4951,
-  "fc_value": 3605,
+  "dp_value": 4953,
+  "fc_value": 3610,
   "injury": "",
   "injury_part": "",
   "name": "Garrett Wilson",
@@ -3609,13 +3609,13 @@
   "pos_rank": "WR14",
   "rank": 26,
   "team": "NYJ",
-  "value": 4168
+  "value": 4171
  },
  "8148": {
   "age": 25,
   "birth_date": "2001-03-26",
-  "dp_value": 3179,
-  "fc_value": 2746,
+  "dp_value": 3166,
+  "fc_value": 2737,
   "injury": "",
   "injury_part": "",
   "name": "Jameson Williams",
@@ -3623,13 +3623,13 @@
   "pos_rank": "WR26",
   "rank": 57,
   "team": "DET",
-  "value": 2886
+  "value": 2875
  },
  "8150": {
   "age": 26,
   "birth_date": "2000-08-26",
-  "dp_value": 2815,
-  "fc_value": 2644,
+  "dp_value": 2817,
+  "fc_value": 2661,
   "injury": "",
   "injury_part": "",
   "name": "Kyren Williams",
@@ -3637,13 +3637,13 @@
   "pos_rank": "RB19",
   "rank": 61,
   "team": "LAR",
-  "value": 2759
+  "value": 2769
  },
  "8151": {
   "age": 26,
   "birth_date": "2000-10-20",
-  "dp_value": 6304,
-  "fc_value": 6304,
+  "dp_value": 6303,
+  "fc_value": 6303,
   "injury": "",
   "injury_part": "",
   "name": "Kenneth Walker III",
@@ -3651,27 +3651,27 @@
   "pos_rank": "RB3",
   "rank": 8,
   "team": "KC",
-  "value": 6372
+  "value": 6371
  },
  "8154": {
   "age": 27,
   "birth_date": "1999-03-22",
-  "dp_value": 830,
-  "fc_value": 556,
+  "dp_value": 824,
+  "fc_value": 573,
   "injury": "IR",
   "injury_part": "Hamstring",
   "name": "Brian Robinson Jr.",
   "pos": "RB",
-  "pos_rank": "RB59",
-  "rank": 219,
+  "pos_rank": "RB58",
+  "rank": 217,
   "team": "ATL",
-  "value": 700
+  "value": 706
  },
  "8155": {
   "age": 25,
   "birth_date": "2001-05-31",
-  "dp_value": 4504,
-  "fc_value": 3251,
+  "dp_value": 4503,
+  "fc_value": 3241,
   "injury": "",
   "injury_part": "",
   "name": "Breece Hall",
@@ -3679,13 +3679,13 @@
   "pos_rank": "RB11",
   "rank": 31,
   "team": "NYJ",
-  "value": 3919
+  "value": 3914
  },
  "8167": {
   "age": 27,
   "birth_date": "1999-05-12",
-  "dp_value": 4007,
-  "fc_value": 4312,
+  "dp_value": 4002,
+  "fc_value": 4304,
   "injury": "",
   "injury_part": "",
   "name": "Christian Watson",
@@ -3693,13 +3693,13 @@
   "pos_rank": "WR16",
   "rank": 29,
   "team": "GB",
-  "value": 4052
+  "value": 4046
  },
  "8183": {
   "age": 26,
   "birth_date": "1999-12-27",
-  "dp_value": 3316,
-  "fc_value": 3771,
+  "dp_value": 3312,
+  "fc_value": 3767,
   "injury": "",
   "injury_part": "",
   "name": "Brock Purdy",
@@ -3707,13 +3707,13 @@
   "pos_rank": "QB5",
   "rank": 41,
   "team": "SF",
-  "value": 3429
+  "value": 3425
  },
  "8188": {
   "age": 26,
   "birth_date": "2000-08-07",
-  "dp_value": 540,
-  "fc_value": 177,
+  "dp_value": 529,
+  "fc_value": 173,
   "injury": "IR",
   "injury_part": "Ankle",
   "name": "Tyquan Thornton",
@@ -3721,13 +3721,13 @@
   "pos_rank": "WR111",
   "rank": 270,
   "team": "KC",
-  "value": 349
+  "value": 342
  },
  "8205": {
   "age": 27,
   "birth_date": "1999-03-02",
-  "dp_value": 124,
-  "fc_value": 893,
+  "dp_value": 121,
+  "fc_value": 901,
   "injury": "IR",
   "injury_part": "Back",
   "name": "Isiah Pacheco",
@@ -3735,27 +3735,27 @@
   "pos_rank": "RB67",
   "rank": 244,
   "team": "DET",
-  "value": 514
+  "value": 517
  },
  "8210": {
   "age": 27,
   "birth_date": "1999-09-08",
-  "dp_value": 1401,
-  "fc_value": 1300,
+  "dp_value": 1402,
+  "fc_value": 1297,
   "injury": "",
   "injury_part": "",
   "name": "Chig Okonkwo",
   "pos": "TE",
   "pos_rank": "TE19",
-  "rank": 137,
+  "rank": 135,
   "team": "WAS",
-  "value": 1366
+  "value": 1365
  },
  "8228": {
   "age": 28,
   "birth_date": "1998-11-01",
-  "dp_value": 2227,
-  "fc_value": 2410,
+  "dp_value": 2229,
+  "fc_value": 2411,
   "injury": "",
   "injury_part": "",
   "name": "Jaylen Warren",
@@ -3763,7 +3763,7 @@
   "pos_rank": "RB24",
   "rank": 74,
   "team": "PIT",
-  "value": 2344
+  "value": 2345
  },
  "8259": {
   "age": 26,
@@ -3782,22 +3782,22 @@
  "8408": {
   "age": 27,
   "birth_date": "1999-05-24",
-  "dp_value": 1087,
-  "fc_value": 1415,
+  "dp_value": 1086,
+  "fc_value": 1424,
   "injury": "",
   "injury_part": "",
   "name": "Jordan Mason",
   "pos": "RB",
   "pos_rank": "RB45",
-  "rank": 147,
+  "rank": 146,
   "team": "MIN",
-  "value": 1265
+  "value": 1269
  },
  "9221": {
   "age": 24,
   "birth_date": "2002-03-20",
-  "dp_value": 9098,
-  "fc_value": 11720,
+  "dp_value": 9107,
+  "fc_value": 11687,
   "injury": "Questionable",
   "injury_part": "Ankle",
   "name": "Jahmyr Gibbs",
@@ -3805,41 +3805,41 @@
   "pos_rank": "RB1",
   "rank": 2,
   "team": "DET",
-  "value": 10521
+  "value": 10509
  },
  "9224": {
   "age": 26,
   "birth_date": "2000-03-21",
-  "dp_value": 2692,
-  "fc_value": 2522,
+  "dp_value": 2685,
+  "fc_value": 2504,
   "injury": "",
   "injury_part": "",
   "name": "Chase Brown",
   "pos": "RB",
-  "pos_rank": "RB21",
-  "rank": 66,
+  "pos_rank": "RB22",
+  "rank": 67,
   "team": "CIN",
-  "value": 2635
+  "value": 2623
  },
  "9225": {
   "age": 24,
   "birth_date": "2002-08-30",
-  "dp_value": 742,
-  "fc_value": 976,
+  "dp_value": 746,
+  "fc_value": 953,
   "injury": "IR",
   "injury_part": "Abdomen",
   "name": "Tank Bigsby",
   "pos": "RB",
   "pos_rank": "RB54",
-  "rank": 193,
+  "rank": 194,
   "team": "PHI",
-  "value": 868
+  "value": 859
  },
  "9226": {
   "age": 25,
   "birth_date": "2001-10-13",
   "dp_value": 4106,
-  "fc_value": 4007,
+  "fc_value": 4002,
   "injury": "IR",
   "injury_part": "Knee - ACL",
   "name": "De'Von Achane",
@@ -3847,13 +3847,13 @@
   "pos_rank": "RB10",
   "rank": 27,
   "team": "MIA",
-  "value": 4100
+  "value": 4098
  },
  "9228": {
   "age": 25,
   "birth_date": "2001-07-25",
   "dp_value": 1664,
-  "fc_value": 1955,
+  "fc_value": 1963,
   "injury": "",
   "injury_part": "",
   "name": "Bryce Young",
@@ -3861,41 +3861,41 @@
   "pos_rank": "QB19",
   "rank": 112,
   "team": "CAR",
-  "value": 1751
+  "value": 1755
  },
  "9229": {
   "age": 24,
   "birth_date": "2002-05-22",
-  "dp_value": 1284,
-  "fc_value": 892,
+  "dp_value": 1283,
+  "fc_value": 909,
   "injury": "",
   "injury_part": "",
   "name": "Anthony Richardson Sr.",
   "pos": "QB",
   "pos_rank": "QB26",
-  "rank": 172,
+  "rank": 170,
   "team": "IND",
-  "value": 1053
+  "value": 1060
  },
  "9479": {
   "age": 25,
   "birth_date": "2001-08-17",
-  "dp_value": 792,
-  "fc_value": 420,
+  "dp_value": 773,
+  "fc_value": 410,
   "injury": "",
   "injury_part": "",
   "name": "Darnell Washington",
   "pos": "TE",
   "pos_rank": "TE38",
-  "rank": 231,
+  "rank": 235,
   "team": "PIT",
-  "value": 613
+  "value": 598
  },
  "9480": {
   "age": 25,
   "birth_date": "2000-12-27",
-  "dp_value": 1800,
-  "fc_value": 1474,
+  "dp_value": 1797,
+  "fc_value": 1475,
   "injury": "",
   "injury_part": "",
   "name": "Brenton Strange",
@@ -3903,12 +3903,12 @@
   "pos_rank": "TE14",
   "rank": 115,
   "team": "JAX",
-  "value": 1656
+  "value": 1655
  },
  "9482": {
   "age": 25,
   "birth_date": "2001-07-06",
-  "dp_value": 1102,
+  "dp_value": 1105,
   "fc_value": 1282,
   "injury": "",
   "injury_part": "",
@@ -3917,13 +3917,13 @@
   "pos_rank": "TE20",
   "rank": 150,
   "team": "LV",
-  "value": 1206
+  "value": 1207
  },
  "9484": {
   "age": 26,
   "birth_date": "2000-11-03",
-  "dp_value": 2805,
-  "fc_value": 2184,
+  "dp_value": 2812,
+  "fc_value": 2192,
   "injury": "",
   "injury_part": "",
   "name": "Tucker Kraft",
@@ -3931,13 +3931,13 @@
   "pos_rank": "TE8",
   "rank": 68,
   "team": "GB",
-  "value": 2523
+  "value": 2531
  },
  "9487": {
   "age": 24,
   "birth_date": "2002-03-21",
-  "dp_value": 4122,
-  "fc_value": 4254,
+  "dp_value": 4118,
+  "fc_value": 4227,
   "injury": "Questionable",
   "injury_part": "Shoulder",
   "name": "Parker Washington",
@@ -3945,13 +3945,13 @@
   "pos_rank": "WR15",
   "rank": 28,
   "team": "JAX",
-  "value": 4080
+  "value": 4065
  },
  "9488": {
   "age": 24,
   "birth_date": "2002-02-14",
-  "dp_value": 11720,
-  "fc_value": 10032,
+  "dp_value": 11687,
+  "fc_value": 10027,
   "injury": "",
   "injury_part": "",
   "name": "Jaxon Smith-Njigba",
@@ -3959,13 +3959,13 @@
   "pos_rank": "WR1",
   "rank": 1,
   "team": "SEA",
-  "value": 10595
+  "value": 10577
  },
  "9493": {
   "age": 25,
   "birth_date": "2001-05-29",
-  "dp_value": 6345,
-  "fc_value": 6121,
+  "dp_value": 6354,
+  "fc_value": 6105,
   "injury": "IR",
   "injury_part": "Knee - MCL",
   "name": "Puka Nacua",
@@ -3973,13 +3973,13 @@
   "pos_rank": "WR6",
   "rank": 10,
   "team": "LAR",
-  "value": 6072
+  "value": 6069
  },
  "9500": {
   "age": 25,
   "birth_date": "2001-08-12",
-  "dp_value": 2154,
-  "fc_value": 2284,
+  "dp_value": 2160,
+  "fc_value": 2289,
   "injury": "",
   "injury_part": "",
   "name": "Josh Downs",
@@ -3987,69 +3987,69 @@
   "pos_rank": "WR34",
   "rank": 85,
   "team": "KC",
-  "value": 2162
+  "value": 2167
  },
  "9501": {
   "age": 26,
   "birth_date": "2000-12-08",
-  "dp_value": 816,
-  "fc_value": 810,
+  "dp_value": 808,
+  "fc_value": 790,
   "injury": "",
   "injury_part": "",
   "name": "DeMario Douglas",
   "pos": "WR",
-  "pos_rank": "WR88",
-  "rank": 205,
+  "pos_rank": "WR89",
+  "rank": 206,
   "team": "NE",
-  "value": 792
+  "value": 778
  },
  "9502": {
   "age": 27,
   "birth_date": "1999-10-29",
-  "dp_value": 1693,
-  "fc_value": 1108,
+  "dp_value": 1685,
+  "fc_value": 1105,
   "injury": "Questionable",
   "injury_part": "Shoulder",
   "name": "Tank Dell",
   "pos": "WR",
-  "pos_rank": "WR56",
-  "rank": 138,
+  "pos_rank": "WR57",
+  "rank": 139,
   "team": "HOU",
-  "value": 1364
+  "value": 1359
  },
  "9504": {
   "age": 24,
   "birth_date": "2002-05-07",
-  "dp_value": 853,
-  "fc_value": 570,
+  "dp_value": 859,
+  "fc_value": 577,
   "injury": "Out",
   "injury_part": "Hip",
   "name": "Kayshon Boutte",
   "pos": "WR",
   "pos_rank": "WR92",
-  "rank": 221,
+  "rank": 220,
   "team": "HOU",
-  "value": 693
+  "value": 699
  },
  "9508": {
   "age": 25,
   "birth_date": "2001-06-15",
-  "dp_value": 578,
-  "fc_value": 634,
+  "dp_value": 577,
+  "fc_value": 621,
   "injury": "IR",
   "injury_part": "Knee",
   "name": "Tyjae Spears",
   "pos": "RB",
-  "pos_rank": "RB63",
-  "rank": 232,
+  "pos_rank": "RB64",
+  "rank": 233,
   "team": "TEN",
-  "value": 613
+  "value": 605
  },
  "9509": {
   "age": 24,
   "birth_date": "2002-01-30",
-  "dp_value": 9993,
-  "fc_value": 9993,
+  "dp_value": 9972,
+  "fc_value": 9972,
   "injury": "",
   "injury_part": "",
   "name": "Bijan Robinson",
@@ -4057,27 +4057,27 @@
   "pos_rank": "RB2",
   "rank": 3,
   "team": "ATL",
-  "value": 10101
+  "value": 10080
  },
  "9511": {
   "age": 24,
   "birth_date": "2002-01-17",
-  "dp_value": 565,
-  "fc_value": 619,
+  "dp_value": 567,
+  "fc_value": 633,
   "injury": "",
   "injury_part": "",
   "name": "Keaton Mitchell",
   "pos": "RB",
-  "pos_rank": "RB64",
-  "rank": 234,
+  "pos_rank": "RB63",
+  "rank": 232,
   "team": "LAC",
-  "value": 598
+  "value": 606
  },
  "9753": {
   "age": 25,
   "birth_date": "2001-01-08",
-  "dp_value": 1854,
-  "fc_value": 2870,
+  "dp_value": 1846,
+  "fc_value": 2892,
   "injury": "",
   "injury_part": "",
   "name": "Zach Charbonnet",
@@ -4085,41 +4085,41 @@
   "pos_rank": "RB23",
   "rank": 72,
   "team": "SEA",
-  "value": 2388
+  "value": 2395
  },
  "9754": {
   "age": 25,
   "birth_date": "2001-09-06",
   "dp_value": 1282,
-  "fc_value": 1083,
+  "fc_value": 1080,
   "injury": "",
   "injury_part": "",
   "name": "Quentin Johnston",
   "pos": "WR",
-  "pos_rank": "WR66",
-  "rank": 159,
+  "pos_rank": "WR67",
+  "rank": 160,
   "team": "LAC",
-  "value": 1152
+  "value": 1151
  },
  "9756": {
   "age": 24,
   "birth_date": "2002-01-27",
-  "dp_value": 1893,
-  "fc_value": 1756,
+  "dp_value": 1904,
+  "fc_value": 1779,
   "injury": "",
   "injury_part": "",
   "name": "Jordan Addison",
   "pos": "WR",
   "pos_rank": "WR43",
-  "rank": 109,
+  "rank": 108,
   "team": "MIN",
-  "value": 1777
+  "value": 1794
  },
  "9758": {
   "age": 25,
   "birth_date": "2001-10-03",
-  "dp_value": 3004,
-  "fc_value": 2694,
+  "dp_value": 3001,
+  "fc_value": 2685,
   "injury": "",
   "injury_part": "",
   "name": "C.J. Stroud",
@@ -4127,13 +4127,13 @@
   "pos_rank": "QB10",
   "rank": 62,
   "team": "HOU",
-  "value": 2757
+  "value": 2751
  },
  "9997": {
   "age": 26,
   "birth_date": "2000-09-11",
-  "dp_value": 4312,
-  "fc_value": 4370,
+  "dp_value": 4304,
+  "fc_value": 4399,
   "injury": "",
   "injury_part": "",
   "name": "Zay Flowers",
@@ -4141,7 +4141,7 @@
   "pos_rank": "WR13",
   "rank": 25,
   "team": "BAL",
-  "value": 4229
+  "value": 4239
  },
  "BAL": {
   "age": null,
