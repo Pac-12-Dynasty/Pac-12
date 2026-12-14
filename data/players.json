@@ -23,7 +23,7 @@
   "name": "Xavier Hutchinson",
   "pos": "WR",
   "pos_rank": "WR100",
-  "rank": 240,
+  "rank": 239,
   "team": "HOU",
   "value": 597
  },
@@ -359,7 +359,7 @@
   "name": "Theo Johnson",
   "pos": "TE",
   "pos_rank": "TE53",
-  "rank": 339,
+  "rank": 340,
   "team": "NYG",
   "value": 159
  },
@@ -429,7 +429,7 @@
   "name": "Xavier Worthy",
   "pos": "WR",
   "pos_rank": "WR65",
-  "rank": 157,
+  "rank": 156,
   "team": "KC",
   "value": 1167
  },
@@ -499,7 +499,7 @@
   "name": "Brian Thomas Jr.",
   "pos": "WR",
   "pos_rank": "WR42",
-  "rank": 105,
+  "rank": 106,
   "team": "JAX",
   "value": 1777
  },
@@ -624,8 +624,8 @@
   "injury_part": "Ribs",
   "name": "Sione Vaki",
   "pos": "RB",
-  "pos_rank": "RB58",
-  "rank": 215,
+  "pos_rank": "RB59",
+  "rank": 216,
   "team": "DET",
   "value": 732
  },
@@ -974,8 +974,8 @@
   "injury_part": "",
   "name": "Kaleb Johnson",
   "pos": "RB",
-  "pos_rank": "RB59",
-  "rank": 216,
+  "pos_rank": "RB58",
+  "rank": 215,
   "team": "GB",
   "value": 732
  },
@@ -1129,7 +1129,7 @@
   "name": "Xavier Restrepo",
   "pos": "WR",
   "pos_rank": "WR126",
-  "rank": 313,
+  "rank": 314,
   "team": "TEN",
   "value": 216
  },
@@ -1703,7 +1703,7 @@
   "name": "Cade Klubnik",
   "pos": "QB",
   "pos_rank": "QB50",
-  "rank": 291,
+  "rank": 290,
   "team": "NYJ",
   "value": 296
  },
@@ -1786,8 +1786,8 @@
   "injury_part": "",
   "name": "Matt Hibner",
   "pos": "TE",
-  "pos_rank": "TE44",
-  "rank": 283,
+  "pos_rank": "TE43",
+  "rank": 282,
   "team": "BAL",
   "value": 315
  },
@@ -1884,8 +1884,8 @@
   "injury_part": "",
   "name": "J'Mari Taylor",
   "pos": "RB",
-  "pos_rank": "RB103",
-  "rank": 370,
+  "pos_rank": "RB102",
+  "rank": 369,
   "team": "JAX",
   "value": 90
  },
@@ -1969,7 +1969,7 @@
   "name": "Jam Miller",
   "pos": "RB",
   "pos_rank": "RB106",
-  "rank": 376,
+  "rank": 375,
   "team": "ATL",
   "value": 80
  },
@@ -2010,8 +2010,8 @@
   "injury_part": "",
   "name": "Zavion Thomas",
   "pos": "WR",
-  "pos_rank": "WR107",
-  "rank": 259,
+  "pos_rank": "WR106",
+  "rank": 258,
   "team": "CHI",
   "value": 430
  },
@@ -2052,8 +2052,8 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB115",
-  "rank": 433,
+  "pos_rank": "RB117",
+  "rank": 434,
   "team": "LV",
   "value": 3
  },
@@ -2361,7 +2361,7 @@
   "name": "Tyler Higbee",
   "pos": "TE",
   "pos_rank": "TE46",
-  "rank": 290,
+  "rank": 291,
   "team": "LAR",
   "value": 296
  },
@@ -2417,7 +2417,7 @@
   "name": "Kalif Raymond",
   "pos": "WR",
   "pos_rank": "WR146",
-  "rank": 358,
+  "rank": 357,
   "team": "CHI",
   "value": 114
  },
@@ -2963,7 +2963,7 @@
   "name": "Devin Singletary",
   "pos": "RB",
   "pos_rank": "RB77",
-  "rank": 277,
+  "rank": 276,
   "team": "NYG",
   "value": 340
  },
@@ -3522,8 +3522,8 @@
   "injury_part": "",
   "name": "Khalil Shakir",
   "pos": "WR",
-  "pos_rank": "WR57",
-  "rank": 137,
+  "pos_rank": "WR58",
+  "rank": 138,
   "team": "BUF",
   "value": 1345
  },
@@ -3803,7 +3803,7 @@
   "name": "Jahmyr Gibbs",
   "pos": "RB",
   "pos_rank": "RB1",
-  "rank": 2,
+  "rank": 1,
   "team": "DET",
   "value": 10500
  },
@@ -3859,7 +3859,7 @@
   "name": "Bryce Young",
   "pos": "QB",
   "pos_rank": "QB17",
-  "rank": 106,
+  "rank": 105,
   "team": "CAR",
   "value": 1777
  },
@@ -3957,7 +3957,7 @@
   "name": "Jaxon Smith-Njigba",
   "pos": "WR",
   "pos_rank": "WR1",
-  "rank": 1,
+  "rank": 2,
   "team": "SEA",
   "value": 10500
  },
@@ -4012,8 +4012,8 @@
   "injury_part": "",
   "name": "Tank Dell",
   "pos": "WR",
-  "pos_rank": "WR58",
-  "rank": 138,
+  "pos_rank": "WR57",
+  "rank": 137,
   "team": "HOU",
   "value": 1345
  },
@@ -4041,7 +4041,7 @@
   "name": "Tyjae Spears",
   "pos": "RB",
   "pos_rank": "RB65",
-  "rank": 239,
+  "rank": 240,
   "team": "TEN",
   "value": 597
  },
