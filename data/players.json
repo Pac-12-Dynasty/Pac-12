@@ -8,8 +8,8 @@
   "injury_part": "",
   "name": "Tre Tucker",
   "pos": "WR",
-  "pos_rank": "WR72",
-  "rank": 171,
+  "pos_rank": "WR71",
+  "rank": 170,
   "team": "LV",
   "value": 1083
  },
@@ -876,8 +876,8 @@
   "injury_part": "",
   "name": "Kyle McCord",
   "pos": "QB",
-  "pos_rank": "QB53",
-  "rank": 304,
+  "pos_rank": "QB54",
+  "rank": 305,
   "team": "MIA",
   "value": 234
  },
@@ -1030,8 +1030,8 @@
   "injury_part": "Back",
   "name": "Tre' Harris",
   "pos": "WR",
-  "pos_rank": "WR71",
-  "rank": 170,
+  "pos_rank": "WR72",
+  "rank": 171,
   "team": "LAC",
   "value": 1083
  },
@@ -1311,7 +1311,7 @@
   "name": "KeAndre Lambert-Smith",
   "pos": "WR",
   "pos_rank": "WR154",
-  "rank": 381,
+  "rank": 382,
   "team": "LAC",
   "value": 74
  },
@@ -1353,7 +1353,7 @@
   "name": "Lan Larison",
   "pos": "RB",
   "pos_rank": "RB87",
-  "rank": 333,
+  "rank": 332,
   "team": "NE",
   "value": 147
  },
@@ -1786,8 +1786,8 @@
   "injury_part": "",
   "name": "Matt Hibner",
   "pos": "TE",
-  "pos_rank": "TE45",
-  "rank": 280,
+  "pos_rank": "TE44",
+  "rank": 279,
   "team": "BAL",
   "value": 291
  },
@@ -1969,7 +1969,7 @@
   "name": "Jam Miller",
   "pos": "RB",
   "pos_rank": "RB108",
-  "rank": 391,
+  "rank": 390,
   "team": "ATL",
   "value": 60
  },
@@ -1982,8 +1982,8 @@
   "injury_part": "Coach's Decision",
   "name": "Garrett Nussmeier",
   "pos": "QB",
-  "pos_rank": "QB68",
-  "rank": 416,
+  "pos_rank": "QB69",
+  "rank": 417,
   "team": "KC",
   "value": 26
  },
@@ -2052,8 +2052,8 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB119",
-  "rank": 441,
+  "pos_rank": "RB116",
+  "rank": 433,
   "team": "LV",
   "value": 6
  },
@@ -2417,7 +2417,7 @@
   "name": "Kalif Raymond",
   "pos": "WR",
   "pos_rank": "WR147",
-  "rank": 357,
+  "rank": 358,
   "team": "CHI",
   "value": 106
  },
@@ -2627,7 +2627,7 @@
   "name": "Baker Mayfield",
   "pos": "QB",
   "pos_rank": "QB22",
-  "rank": 145,
+  "rank": 144,
   "team": "TB",
   "value": 1299
  },
@@ -2655,7 +2655,7 @@
   "name": "Mason Rudolph",
   "pos": "QB",
   "pos_rank": "QB46",
-  "rank": 274,
+  "rank": 275,
   "team": "PIT",
   "value": 313
  },
@@ -3018,8 +3018,8 @@
   "injury_part": "Ankle",
   "name": "CeeDee Lamb",
   "pos": "WR",
-  "pos_rank": "WR3",
-  "rank": 5,
+  "pos_rank": "WR4",
+  "rank": 6,
   "team": "DAL",
   "value": 6992
  },
@@ -3256,8 +3256,8 @@
   "injury_part": "",
   "name": "Amon-Ra St. Brown",
   "pos": "WR",
-  "pos_rank": "WR4",
-  "rank": 6,
+  "pos_rank": "WR3",
+  "rank": 5,
   "team": "DET",
   "value": 6992
  },
@@ -3467,7 +3467,7 @@
   "name": "Wan'Dale Robinson",
   "pos": "WR",
   "pos_rank": "WR60",
-  "rank": 144,
+  "rank": 145,
   "team": "TEN",
   "value": 1299
  },
@@ -3845,7 +3845,7 @@
   "name": "De'Von Achane",
   "pos": "RB",
   "pos_rank": "RB9",
-  "rank": 24,
+  "rank": 25,
   "team": "MIA",
   "value": 4202
  },
@@ -4139,7 +4139,7 @@
   "name": "Zay Flowers",
   "pos": "WR",
   "pos_rank": "WR13",
-  "rank": 25,
+  "rank": 24,
   "team": "BAL",
   "value": 4202
  },
