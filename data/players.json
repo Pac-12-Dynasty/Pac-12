@@ -177,7 +177,7 @@
   "name": "Joe Milton",
   "pos": "QB",
   "pos_rank": "QB35",
-  "rank": 217,
+  "rank": 218,
   "team": "PHI",
   "value": 706
  },
@@ -219,7 +219,7 @@
   "name": "Spencer Rattler",
   "pos": "QB",
   "pos_rank": "QB44",
-  "rank": 273,
+  "rank": 272,
   "team": "NO",
   "value": 345
  },
@@ -386,8 +386,8 @@
   "injury_part": "",
   "name": "AJ Barner",
   "pos": "TE",
-  "pos_rank": "TE24",
-  "rank": 165,
+  "pos_rank": "TE23",
+  "rank": 164,
   "team": "SEA",
   "value": 1117
  },
@@ -470,8 +470,8 @@
   "injury_part": "Knee",
   "name": "Xavier Legette",
   "pos": "WR",
-  "pos_rank": "WR158",
-  "rank": 390,
+  "pos_rank": "WR156",
+  "rank": 387,
   "team": "CAR",
   "value": 61
  },
@@ -723,7 +723,7 @@
   "name": "Jordan James",
   "pos": "RB",
   "pos_rank": "RB94",
-  "rank": 352,
+  "rank": 353,
   "team": "SF",
   "value": 114
  },
@@ -764,8 +764,8 @@
   "injury_part": "",
   "name": "Woody Marks",
   "pos": "RB",
-  "pos_rank": "RB43",
-  "rank": 142,
+  "pos_rank": "RB44",
+  "rank": 143,
   "team": "HOU",
   "value": 1322
  },
@@ -1507,7 +1507,7 @@
   "name": "Max Klare",
   "pos": "TE",
   "pos_rank": "TE35",
-  "rank": 218,
+  "rank": 217,
   "team": "LAR",
   "value": 706
  },
@@ -2066,8 +2066,8 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB149",
-  "rank": 556,
+  "pos_rank": "RB145",
+  "rank": 525,
   "team": "LV",
   "value": 1
  },
@@ -2263,7 +2263,7 @@
   "name": "Marcus Mariota",
   "pos": "QB",
   "pos_rank": "QB45",
-  "rank": 280,
+  "rank": 279,
   "team": "WAS",
   "value": 311
  },
@@ -2360,8 +2360,8 @@
   "injury_part": "",
   "name": "Jacoby Brissett",
   "pos": "QB",
-  "pos_rank": "QB36",
-  "rank": 233,
+  "pos_rank": "QB37",
+  "rank": 234,
   "team": "BAL",
   "value": 624
  },
@@ -2430,8 +2430,8 @@
   "injury_part": "",
   "name": "Kalif Raymond",
   "pos": "WR",
-  "pos_rank": "WR147",
-  "rank": 362,
+  "pos_rank": "WR148",
+  "rank": 364,
   "team": "CHI",
   "value": 97
  },
@@ -2878,8 +2878,8 @@
   "injury_part": "Foot",
   "name": "David Montgomery",
   "pos": "RB",
-  "pos_rank": "RB44",
-  "rank": 143,
+  "pos_rank": "RB43",
+  "rank": 142,
   "team": "HOU",
   "value": 1322
  },
