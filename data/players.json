@@ -540,8 +540,8 @@
   "injury_part": "",
   "name": "Keon Coleman",
   "pos": "WR",
-  "pos_rank": "WR82",
-  "rank": 195,
+  "pos_rank": "WR83",
+  "rank": 196,
   "team": "BUF",
   "value": 876
  },
@@ -876,8 +876,8 @@
   "injury_part": "",
   "name": "Kyle McCord",
   "pos": "QB",
-  "pos_rank": "QB54",
-  "rank": 305,
+  "pos_rank": "QB53",
+  "rank": 304,
   "team": "MIA",
   "value": 236
  },
@@ -1255,7 +1255,7 @@
   "name": "Isaac TeSlaa",
   "pos": "WR",
   "pos_rank": "WR93",
-  "rank": 224,
+  "rank": 223,
   "team": "DET",
   "value": 653
  },
@@ -1912,8 +1912,8 @@
   "injury_part": "Knee",
   "name": "Chris Brazzell II",
   "pos": "WR",
-  "pos_rank": "WR97",
-  "rank": 231,
+  "pos_rank": "WR98",
+  "rank": 232,
   "team": "CAR",
   "value": 634
  },
@@ -1969,7 +1969,7 @@
   "name": "Jam Miller",
   "pos": "RB",
   "pos_rank": "RB109",
-  "rank": 393,
+  "rank": 392,
   "team": "ATL",
   "value": 54
  },
@@ -2039,7 +2039,7 @@
   "name": "Kaelon Black",
   "pos": "RB",
   "pos_rank": "RB39",
-  "rank": 124,
+  "rank": 125,
   "team": "SF",
   "value": 1444
  },
@@ -2095,7 +2095,7 @@
   "name": "Eli Raridon",
   "pos": "TE",
   "pos_rank": "TE16",
-  "rank": 125,
+  "rank": 124,
   "team": "NE",
   "value": 1444
  },
@@ -2417,7 +2417,7 @@
   "name": "Kalif Raymond",
   "pos": "WR",
   "pos_rank": "WR146",
-  "rank": 359,
+  "rank": 358,
   "team": "CHI",
   "value": 108
  },
@@ -2529,7 +2529,7 @@
   "name": "Samaje Perine",
   "pos": "RB",
   "pos_rank": "RB60",
-  "rank": 223,
+  "rank": 224,
   "team": "CIN",
   "value": 653
  },
@@ -2752,8 +2752,8 @@
   "injury_part": "",
   "name": "Courtland Sutton",
   "pos": "WR",
-  "pos_rank": "WR83",
-  "rank": 196,
+  "pos_rank": "WR82",
+  "rank": 195,
   "team": "DEN",
   "value": 876
  },
@@ -2864,8 +2864,8 @@
   "injury_part": "Shoulder",
   "name": "Deebo Samuel Sr.",
   "pos": "WR",
-  "pos_rank": "WR64",
-  "rank": 153,
+  "pos_rank": "WR63",
+  "rank": 152,
   "team": "SF",
   "value": 1199
  },
@@ -3004,8 +3004,8 @@
   "injury_part": "",
   "name": "Jerry Jeudy",
   "pos": "WR",
-  "pos_rank": "WR98",
-  "rank": 232,
+  "pos_rank": "WR97",
+  "rank": 231,
   "team": "CLE",
   "value": 634
  },
@@ -3438,8 +3438,8 @@
   "injury_part": "",
   "name": "Romeo Doubs",
   "pos": "WR",
-  "pos_rank": "WR63",
-  "rank": 152,
+  "pos_rank": "WR64",
+  "rank": 153,
   "team": "NE",
   "value": 1199
  },
@@ -3467,7 +3467,7 @@
   "name": "Wan'Dale Robinson",
   "pos": "WR",
   "pos_rank": "WR60",
-  "rank": 145,
+  "rank": 146,
   "team": "TEN",
   "value": 1300
  },
@@ -3789,7 +3789,7 @@
   "name": "Jordan Mason",
   "pos": "RB",
   "pos_rank": "RB45",
-  "rank": 146,
+  "rank": 145,
   "team": "MIN",
   "value": 1300
  },

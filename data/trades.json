@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:14+00:00",
+ "generated": "2026-12-16T04:36+00:00",
  "now_basis": "2026 so far",
  "owners": {
   "1": {
@@ -1701,7 +1701,7 @@
         "label": "2027 Round 1",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 3031
+        "value": 3045
        },
        {
         "kind": "pick",
@@ -1711,8 +1711,8 @@
         "value": 0
        }
       ],
-      "got_now": 4513,
-      "gave_now": 3555,
+      "got_now": 4527,
+      "gave_now": 3557,
       "grade": "B"
      },
      "10": {
@@ -1727,11 +1727,11 @@
         "label": "2028 Round 2",
         "from": "Olave\u2019s Medical Team",
         "player": null,
-        "value": 1478
+        "value": 1480
        }
       ],
-      "got_now": 3555,
-      "gave_now": 4513,
+      "got_now": 3557,
+      "gave_now": 4527,
       "grade": "D"
      }
     }
@@ -2024,10 +2024,10 @@
         "label": "2027 Round 1",
         "from": "Joe Buck Yourself",
         "player": null,
-        "value": 1999
+        "value": 2027
        }
       ],
-      "got_now": 3198,
+      "got_now": 3226,
       "gave_now": 9299,
       "grade": "F"
      },
@@ -2045,7 +2045,7 @@
        }
       ],
       "got_now": 9299,
-      "gave_now": 3198,
+      "gave_now": 3226,
       "grade": "A"
      }
     }
@@ -2405,25 +2405,25 @@
         "label": "2027 Round 1",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 3031
+        "value": 3045
        },
        {
         "kind": "pick",
         "label": "2027 Round 2",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 1301
+        "value": 1302
        },
        {
         "kind": "pick",
         "label": "2028 Round 2",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 1478
+        "value": 1480
        }
       ],
-      "got_now": 14644,
-      "gave_now": 12093,
+      "got_now": 14661,
+      "gave_now": 12114,
       "grade": "A"
      },
      "11": {
@@ -2462,18 +2462,18 @@
         "label": "2027 Round 3",
         "from": "Lamar Jackson Fan Club",
         "player": null,
-        "value": 522
+        "value": 534
        },
        {
         "kind": "pick",
         "label": "2028 Round 2",
         "from": "Lamar Jackson Fan Club",
         "player": null,
-        "value": 1266
+        "value": 1275
        }
       ],
-      "got_now": 12093,
-      "gave_now": 14644,
+      "got_now": 12114,
+      "gave_now": 14661,
       "grade": "F"
      }
     }
