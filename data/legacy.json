@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:36+00:00",
+ "generated": "2026-12-16T10:04+00:00",
  "seasons": [
   2023,
   2024,
@@ -32,7 +32,7 @@
    "pa": 6296.68,
    "pw": 0,
    "pl": 5,
-   "playoffs": 3,
+   "playoffs": 4,
    "titles": 0,
    "runner_up": 0,
    "third": 0,
@@ -80,7 +80,7 @@
      "t": 0,
      "pf": 1806.46,
      "pa": 1608.18,
-     "finish": ""
+     "finish": "Playoffs"
     }
    ]
   },
@@ -737,7 +737,7 @@
    "pa": 6437.08,
    "pw": 3,
    "pl": 0,
-   "playoffs": 1,
+   "playoffs": 2,
    "titles": 1,
    "runner_up": 0,
    "third": 0,
@@ -791,7 +791,7 @@
      "t": 0,
      "pf": 1737.24,
      "pa": 1565.42,
-     "finish": ""
+     "finish": "Playoffs"
     }
    ]
   },
@@ -3239,7 +3239,7 @@
      "owner": "11",
      "player": "Jordyn Tyson",
      "pos": "WR",
-     "rank": 53,
+     "rank": 54,
      "pos_rank": "WR24"
     },
     {
@@ -3255,7 +3255,7 @@
      "owner": "11",
      "player": "Fernando Mendoza",
      "pos": "QB",
-     "rank": 83,
+     "rank": 84,
      "pos_rank": "QB13"
     },
     {
@@ -3271,7 +3271,7 @@
      "owner": "3",
      "player": "KC Concepcion",
      "pos": "WR",
-     "rank": 54,
+     "rank": 55,
      "pos_rank": "WR25"
     },
     {
@@ -3279,7 +3279,7 @@
      "owner": "1",
      "player": "Omar Cooper",
      "pos": "WR",
-     "rank": 85,
+     "rank": 86,
      "pos_rank": "WR34"
     },
     {
@@ -3287,7 +3287,7 @@
      "owner": "5",
      "player": "Denzel Boston",
      "pos": "WR",
-     "rank": 71,
+     "rank": 70,
      "pos_rank": "WR28"
     },
     {
@@ -3333,8 +3333,8 @@
      "owner": "6",
      "player": "Tetairoa McMillan",
      "pos": "WR",
-     "rank": 21,
-     "pos_rank": "WR11"
+     "rank": 20,
+     "pos_rank": "WR10"
     },
     {
      "pick": 4,
@@ -3357,15 +3357,15 @@
      "owner": "3",
      "player": "Travis Hunter",
      "pos": "WR",
-     "rank": 166,
-     "pos_rank": "WR68"
+     "rank": 167,
+     "pos_rank": "WR69"
     },
     {
      "pick": 7,
      "owner": "2",
      "player": "Tyler Warren",
      "pos": "TE",
-     "rank": 55,
+     "rank": 52,
      "pos_rank": "TE7"
     },
     {
@@ -3381,7 +3381,7 @@
      "owner": "11",
      "player": "Emeka Egbuka",
      "pos": "WR",
-     "rank": 52,
+     "rank": 51,
      "pos_rank": "WR23"
     },
     {
@@ -3419,7 +3419,7 @@
      "owner": "12",
      "player": "Marvin Harrison",
      "pos": "WR",
-     "rank": 97,
+     "rank": 96,
      "pos_rank": "WR38"
     },
     {
@@ -3451,15 +3451,15 @@
      "owner": "11",
      "player": "Jayden Daniels",
      "pos": "QB",
-     "rank": 59,
-     "pos_rank": "QB9"
+     "rank": 61,
+     "pos_rank": "QB10"
     },
     {
      "pick": 6,
      "owner": "6",
      "player": "Rome Odunze",
      "pos": "WR",
-     "rank": 44,
+     "rank": 45,
      "pos_rank": "WR22"
     },
     {
@@ -3475,24 +3475,24 @@
      "owner": "3",
      "player": "Keon Coleman",
      "pos": "WR",
-     "rank": 196,
-     "pos_rank": "WR83"
+     "rank": 194,
+     "pos_rank": "WR81"
     },
     {
      "pick": 9,
      "owner": "8",
      "player": "Xavier Worthy",
      "pos": "WR",
-     "rank": 155,
-     "pos_rank": "WR65"
+     "rank": 156,
+     "pos_rank": "WR66"
     },
     {
      "pick": 10,
      "owner": "2",
      "player": "Brian Thomas",
      "pos": "WR",
-     "rank": 113,
-     "pos_rank": "WR46"
+     "rank": 112,
+     "pos_rank": "WR45"
     },
     {
      "pick": 11,
@@ -3521,7 +3521,7 @@
      "owner": "10",
      "player": "Justin Jefferson",
      "pos": "WR",
-     "rank": 8,
+     "rank": 7,
      "pos_rank": "WR5"
     },
     {
@@ -3545,8 +3545,8 @@
      "owner": "7",
      "player": "CeeDee Lamb",
      "pos": "WR",
-     "rank": 6,
-     "pos_rank": "WR4"
+     "rank": 5,
+     "pos_rank": "WR3"
     },
     {
      "pick": 5,
