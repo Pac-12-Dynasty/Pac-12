@@ -191,7 +191,7 @@
   "name": "Michael Penix Jr.",
   "pos": "QB",
   "pos_rank": "QB30",
-  "rank": 187,
+  "rank": 188,
   "team": "ATL",
   "value": 934
  },
@@ -751,7 +751,7 @@
   "name": "Raheim Sanders",
   "pos": "RB",
   "pos_rank": "RB65",
-  "rank": 226,
+  "rank": 225,
   "team": "CLE",
   "value": 663
  },
@@ -919,7 +919,7 @@
   "name": "Tory Horton",
   "pos": "WR",
   "pos_rank": "WR111",
-  "rank": 274,
+  "rank": 276,
   "team": "SEA",
   "value": 331
  },
@@ -975,7 +975,7 @@
   "name": "Gunnar Helm",
   "pos": "TE",
   "pos_rank": "TE28",
-  "rank": 188,
+  "rank": 187,
   "team": "TEN",
   "value": 934
  },
@@ -1268,8 +1268,8 @@
   "injury_part": "",
   "name": "Isaac TeSlaa",
   "pos": "WR",
-  "pos_rank": "WR83",
-  "rank": 200,
+  "pos_rank": "WR84",
+  "rank": 201,
   "team": "DET",
   "value": 815
  },
@@ -1521,7 +1521,7 @@
   "name": "Max Klare",
   "pos": "TE",
   "pos_rank": "TE34",
-  "rank": 224,
+  "rank": 226,
   "team": "LAR",
   "value": 663
  },
@@ -1787,7 +1787,7 @@
   "name": "Oscar Delp",
   "pos": "TE",
   "pos_rank": "TE36",
-  "rank": 235,
+  "rank": 234,
   "team": "NO",
   "value": 625
  },
@@ -1997,7 +1997,7 @@
   "name": "Jam Miller",
   "pos": "RB",
   "pos_rank": "RB100",
-  "rank": 384,
+  "rank": 382,
   "team": "ATL",
   "value": 62
  },
@@ -2011,7 +2011,7 @@
   "name": "Garrett Nussmeier",
   "pos": "QB",
   "pos_rank": "QB70",
-  "rank": 407,
+  "rank": 406,
   "team": "KC",
   "value": 38
  },
@@ -2038,8 +2038,8 @@
   "injury_part": "",
   "name": "Zavion Thomas",
   "pos": "WR",
-  "pos_rank": "WR105",
-  "rank": 262,
+  "pos_rank": "WR104",
+  "rank": 261,
   "team": "CHI",
   "value": 393
  },
@@ -2080,7 +2080,7 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB116",
+  "pos_rank": "RB117",
   "rank": 431,
   "team": "LV",
   "value": 14
@@ -2108,8 +2108,8 @@
   "injury_part": "",
   "name": "Bryce Lance",
   "pos": "WR",
-  "pos_rank": "WR104",
-  "rank": 261,
+  "pos_rank": "WR105",
+  "rank": 262,
   "team": "NO",
   "value": 393
  },
@@ -2136,8 +2136,8 @@
   "injury_part": "",
   "name": "Eli Heidenreich",
   "pos": "RB",
-  "pos_rank": "RB94",
-  "rank": 354,
+  "pos_rank": "RB95",
+  "rank": 355,
   "team": "PIT",
   "value": 97
  },
@@ -2361,7 +2361,7 @@
   "name": "Jacoby Brissett",
   "pos": "QB",
   "pos_rank": "QB36",
-  "rank": 234,
+  "rank": 235,
   "team": "BAL",
   "value": 625
  },
@@ -2486,8 +2486,8 @@
   "injury_part": "",
   "name": "Cooper Kupp",
   "pos": "WR",
-  "pos_rank": "WR115",
-  "rank": 284,
+  "pos_rank": "WR114",
+  "rank": 283,
   "team": "SEA",
   "value": 296
  },
@@ -2529,7 +2529,7 @@
   "name": "Samaje Perine",
   "pos": "RB",
   "pos_rank": "RB68",
-  "rank": 241,
+  "rank": 240,
   "team": "CIN",
   "value": 577
  },
@@ -2655,7 +2655,7 @@
   "name": "Mason Rudolph",
   "pos": "QB",
   "pos_rank": "QB43",
-  "rank": 275,
+  "rank": 274,
   "team": "PIT",
   "value": 331
  },
@@ -3182,7 +3182,7 @@
   "birth_date": "1999-10-06",
   "dp_value": 2938,
   "fc_value": 2924,
-  "injury": "Questionable",
+  "injury": "Out",
   "injury_part": "Concussion",
   "name": "Trevor Lawrence",
   "pos": "QB",
@@ -4013,7 +4013,7 @@
   "name": "Kayshon Boutte",
   "pos": "WR",
   "pos_rank": "WR93",
-  "rank": 225,
+  "rank": 224,
   "team": "HOU",
   "value": 663
  },
