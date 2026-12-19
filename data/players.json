@@ -218,8 +218,8 @@
   "injury_part": "",
   "name": "Spencer Rattler",
   "pos": "QB",
-  "pos_rank": "QB42",
-  "rank": 270,
+  "pos_rank": "QB41",
+  "rank": 269,
   "team": "NO",
   "value": 353
  },
@@ -317,7 +317,7 @@
   "name": "MarShawn Lloyd",
   "pos": "RB",
   "pos_rank": "RB73",
-  "rank": 251,
+  "rank": 252,
   "team": "GB",
   "value": 505
  },
@@ -919,7 +919,7 @@
   "name": "Tory Horton",
   "pos": "WR",
   "pos_rank": "WR110",
-  "rank": 273,
+  "rank": 271,
   "team": "SEA",
   "value": 335
  },
@@ -1059,7 +1059,7 @@
   "name": "Jalen Milroe",
   "pos": "QB",
   "pos_rank": "QB49",
-  "rank": 301,
+  "rank": 300,
   "team": "SEA",
   "value": 221
  },
@@ -1437,7 +1437,7 @@
   "name": "CJ Daniels",
   "pos": "WR",
   "pos_rank": "WR140",
-  "rank": 339,
+  "rank": 338,
   "team": "LAR",
   "value": 129
  },
@@ -1507,7 +1507,7 @@
   "name": "Omar Cooper Jr.",
   "pos": "WR",
   "pos_rank": "WR36",
-  "rank": 89,
+  "rank": 90,
   "team": "NYJ",
   "value": 2064
  },
@@ -1899,7 +1899,7 @@
   "name": "Demond Claiborne",
   "pos": "RB",
   "pos_rank": "RB80",
-  "rank": 300,
+  "rank": 301,
   "team": "MIN",
   "value": 221
  },
@@ -1997,7 +1997,7 @@
   "name": "Jam Miller",
   "pos": "RB",
   "pos_rank": "RB103",
-  "rank": 387,
+  "rank": 389,
   "team": "ATL",
   "value": 56
  },
@@ -2010,8 +2010,8 @@
   "injury_part": "",
   "name": "Garrett Nussmeier",
   "pos": "QB",
-  "pos_rank": "QB68",
-  "rank": 406,
+  "pos_rank": "QB69",
+  "rank": 407,
   "team": "KC",
   "value": 36
  },
@@ -2080,8 +2080,8 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB115",
-  "rank": 430,
+  "pos_rank": "RB116",
+  "rank": 435,
   "team": "LV",
   "value": 12
  },
@@ -2164,8 +2164,8 @@
   "injury_part": "",
   "name": "Harrison Wallace III",
   "pos": "WR",
-  "pos_rank": "WR97",
-  "rank": 238,
+  "pos_rank": "WR98",
+  "rank": 239,
   "team": "ARI",
   "value": 599
  },
@@ -2445,7 +2445,7 @@
   "name": "Joe Mixon",
   "pos": "RB",
   "pos_rank": "RB100",
-  "rank": 375,
+  "rank": 376,
   "team": "SEA",
   "value": 63
  },
@@ -2655,7 +2655,7 @@
   "name": "Mason Rudolph",
   "pos": "QB",
   "pos_rank": "QB43",
-  "rank": 272,
+  "rank": 273,
   "team": "PIT",
   "value": 335
  },
@@ -2921,7 +2921,7 @@
   "name": "Tony Pollard",
   "pos": "RB",
   "pos_rank": "RB30",
-  "rank": 90,
+  "rank": 89,
   "team": "TEN",
   "value": 2064
  },
@@ -3704,8 +3704,8 @@
   "injury_part": "Ankle",
   "name": "Tyquan Thornton",
   "pos": "WR",
-  "pos_rank": "WR115",
-  "rank": 282,
+  "pos_rank": "WR114",
+  "rank": 281,
   "team": "KC",
   "value": 311
  },
