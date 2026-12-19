@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T01:54+00:00",
+ "generated": "2026-12-19T03:46+00:00",
  "now_basis": "2026 so far",
  "owners": {
   "1": {
@@ -1701,7 +1701,7 @@
         "label": "2027 Round 1",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 2987
+        "value": 2980
        },
        {
         "kind": "pick",
@@ -1711,8 +1711,8 @@
         "value": 0
        }
       ],
-      "got_now": 4378,
-      "gave_now": 3746,
+      "got_now": 4371,
+      "gave_now": 3748,
       "grade": "C"
      },
      "10": {
@@ -1727,11 +1727,11 @@
         "label": "2028 Round 2",
         "from": "Olave\u2019s Medical Team",
         "player": null,
-        "value": 1509
+        "value": 1511
        }
       ],
-      "got_now": 3746,
-      "gave_now": 4378,
+      "got_now": 3748,
+      "gave_now": 4371,
       "grade": "C"
      }
     }
@@ -2405,25 +2405,25 @@
         "label": "2027 Round 1",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 2987
+        "value": 2980
        },
        {
         "kind": "pick",
         "label": "2027 Round 2",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 1319
+        "value": 1326
        },
        {
         "kind": "pick",
         "label": "2028 Round 2",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 1509
+        "value": 1511
        }
       ],
-      "got_now": 14695,
-      "gave_now": 12029,
+      "got_now": 14697,
+      "gave_now": 12051,
       "grade": "A"
      },
      "11": {
@@ -2462,18 +2462,18 @@
         "label": "2027 Round 3",
         "from": "Lamar Jackson Fan Club",
         "player": null,
-        "value": 522
+        "value": 534
        },
        {
         "kind": "pick",
         "label": "2028 Round 2",
         "from": "Lamar Jackson Fan Club",
         "player": null,
-        "value": 1279
+        "value": 1289
        }
       ],
-      "got_now": 12029,
-      "gave_now": 14695,
+      "got_now": 12051,
+      "gave_now": 14697,
       "grade": "F"
      }
     }
