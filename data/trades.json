@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:40+00:00",
+ "generated": "2026-12-20T20:29+00:00",
  "now_basis": "2026 so far",
  "owners": {
   "1": {
@@ -1701,7 +1701,7 @@
         "label": "2027 Round 1",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 2996
+        "value": 2991
        },
        {
         "kind": "pick",
@@ -1711,7 +1711,7 @@
         "value": 0
        }
       ],
-      "got_now": 4389,
+      "got_now": 4384,
       "gave_now": 3701,
       "grade": "C"
      },
@@ -1731,7 +1731,7 @@
        }
       ],
       "got_now": 3701,
-      "gave_now": 4389,
+      "gave_now": 4384,
       "grade": "C"
      }
     }
@@ -2024,10 +2024,10 @@
         "label": "2027 Round 1",
         "from": "Joe Buck Yourself",
         "player": null,
-        "value": 2028
+        "value": 2034
        }
       ],
-      "got_now": 3394,
+      "got_now": 3400,
       "gave_now": 9241,
       "grade": "F"
      },
@@ -2045,7 +2045,7 @@
        }
       ],
       "got_now": 9241,
-      "gave_now": 3394,
+      "gave_now": 3400,
       "grade": "A"
      }
     }
@@ -2405,14 +2405,14 @@
         "label": "2027 Round 1",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 2996
+        "value": 2991
        },
        {
         "kind": "pick",
         "label": "2027 Round 2",
         "from": "Mia KALIFa ",
         "player": null,
-        "value": 1325
+        "value": 1328
        },
        {
         "kind": "pick",
@@ -2422,8 +2422,8 @@
         "value": 1514
        }
       ],
-      "got_now": 14695,
-      "gave_now": 12058,
+      "got_now": 14693,
+      "gave_now": 12051,
       "grade": "A"
      },
      "11": {
@@ -2462,18 +2462,18 @@
         "label": "2027 Round 3",
         "from": "Lamar Jackson Fan Club",
         "player": null,
-        "value": 519
+        "value": 514
        },
        {
         "kind": "pick",
         "label": "2028 Round 2",
         "from": "Lamar Jackson Fan Club",
         "player": null,
-        "value": 1291
+        "value": 1289
        }
       ],
-      "got_now": 12058,
-      "gave_now": 14695,
+      "got_now": 12051,
+      "gave_now": 14693,
       "grade": "F"
      }
     }
