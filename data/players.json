@@ -121,7 +121,7 @@
   "name": "Emari Demercado",
   "pos": "RB",
   "pos_rank": "RB109",
-  "rank": 402,
+  "rank": 404,
   "team": "HOU",
   "value": 42
  },
@@ -135,7 +135,7 @@
   "name": "Emanuel Wilson",
   "pos": "RB",
   "pos_rank": "RB59",
-  "rank": 211,
+  "rank": 210,
   "team": "SEA",
   "value": 740
  },
@@ -904,8 +904,8 @@
   "injury_part": "",
   "name": "Tory Horton",
   "pos": "WR",
-  "pos_rank": "WR110",
-  "rank": 274,
+  "pos_rank": "WR111",
+  "rank": 275,
   "team": "SEA",
   "value": 327
  },
@@ -974,8 +974,8 @@
   "injury_part": "",
   "name": "Kaleb Johnson",
   "pos": "RB",
-  "pos_rank": "RB64",
-  "rank": 224,
+  "pos_rank": "RB65",
+  "rank": 225,
   "team": "GB",
   "value": 675
  },
@@ -1282,8 +1282,8 @@
   "injury_part": "Shoulder",
   "name": "Chimere Dike",
   "pos": "WR",
-  "pos_rank": "WR90",
-  "rank": 213,
+  "pos_rank": "WR89",
+  "rank": 212,
   "team": "TEN",
   "value": 738
  },
@@ -1311,7 +1311,7 @@
   "name": "KeAndre Lambert-Smith",
   "pos": "WR",
   "pos_rank": "WR158",
-  "rank": 389,
+  "rank": 387,
   "team": "LAC",
   "value": 54
  },
@@ -1800,8 +1800,8 @@
   "injury_part": "",
   "name": "Matt Hibner",
   "pos": "TE",
-  "pos_rank": "TE45",
-  "rank": 277,
+  "pos_rank": "TE44",
+  "rank": 276,
   "team": "BAL",
   "value": 323
  },
@@ -1828,8 +1828,8 @@
   "injury_part": "",
   "name": "Deion Burks",
   "pos": "WR",
-  "pos_rank": "WR132",
-  "rank": 322,
+  "pos_rank": "WR131",
+  "rank": 321,
   "team": "IND",
   "value": 168
  },
@@ -1968,8 +1968,8 @@
   "injury_part": "Coach's Decision",
   "name": "Skyler Bell",
   "pos": "WR",
-  "pos_rank": "WR111",
-  "rank": 275,
+  "pos_rank": "WR110",
+  "rank": 274,
   "team": "BUF",
   "value": 327
  },
@@ -1997,7 +1997,7 @@
   "name": "Garrett Nussmeier",
   "pos": "QB",
   "pos_rank": "QB68",
-  "rank": 404,
+  "rank": 402,
   "team": "KC",
   "value": 42
  },
@@ -2067,7 +2067,7 @@
   "name": "Roman Hemby",
   "pos": "RB",
   "pos_rank": "RB117",
-  "rank": 433,
+  "rank": 434,
   "team": "LV",
   "value": 10
  },
@@ -2305,7 +2305,7 @@
   "name": "Jared Goff",
   "pos": "QB",
   "pos_rank": "QB16",
-  "rank": 100,
+  "rank": 99,
   "team": "DET",
   "value": 1914
  },
@@ -2360,8 +2360,8 @@
   "injury_part": "",
   "name": "Tyler Higbee",
   "pos": "TE",
-  "pos_rank": "TE44",
-  "rank": 276,
+  "pos_rank": "TE45",
+  "rank": 277,
   "team": "LAR",
   "value": 323
  },
@@ -2697,7 +2697,7 @@
   "name": "Dalton Schultz",
   "pos": "TE",
   "pos_rank": "TE32",
-  "rank": 210,
+  "rank": 211,
   "team": "HOU",
   "value": 740
  },
@@ -2795,7 +2795,7 @@
   "name": "DK Metcalf",
   "pos": "WR",
   "pos_rank": "WR39",
-  "rank": 99,
+  "rank": 100,
   "team": "PIT",
   "value": 1914
  },
@@ -2850,8 +2850,8 @@
   "injury_part": "Shoulder",
   "name": "Deebo Samuel Sr.",
   "pos": "WR",
-  "pos_rank": "WR58",
-  "rank": 138,
+  "pos_rank": "WR57",
+  "rank": 137,
   "team": "SF",
   "value": 1361
  },
@@ -3130,8 +3130,8 @@
   "injury_part": "",
   "name": "Michael Pittman Jr.",
   "pos": "WR",
-  "pos_rank": "WR57",
-  "rank": 137,
+  "pos_rank": "WR58",
+  "rank": 138,
   "team": "PIT",
   "value": 1361
  },
@@ -3718,8 +3718,8 @@
   "injury_part": "Ankle",
   "name": "Isiah Pacheco",
   "pos": "RB",
-  "pos_rank": "RB65",
-  "rank": 225,
+  "pos_rank": "RB64",
+  "rank": 224,
   "team": "DET",
   "value": 675
  },
