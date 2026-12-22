@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T03:40+00:00",
+ "generated": "2026-12-22T05:27+00:00",
  "seasons": [
   2023,
   2024,
@@ -30,7 +30,7 @@
    "t": 0,
    "pf": 6946.14,
    "pa": 6296.68,
-   "pw": 0,
+   "pw": 1,
    "pl": 5,
    "playoffs": 4,
    "titles": 0,
@@ -262,7 +262,7 @@
    "pf": 5993.46,
    "pa": 6309.06,
    "pw": 4,
-   "pl": 1,
+   "pl": 2,
    "playoffs": 2,
    "titles": 1,
    "runner_up": 0,
@@ -735,7 +735,7 @@
    "t": 0,
    "pf": 6737.74,
    "pa": 6437.08,
-   "pw": 3,
+   "pw": 4,
    "pl": 0,
    "playoffs": 2,
    "titles": 1,
@@ -902,7 +902,7 @@
    "pf": 6117.7,
    "pa": 6765.92,
    "pw": 3,
-   "pl": 2,
+   "pl": 3,
    "playoffs": 2,
    "titles": 0,
    "runner_up": 0,
@@ -1033,8 +1033,8 @@
   "1": [
    {
     "opponent": "12",
-    "score": 8.0,
-    "wins": 4,
+    "score": 9.5,
+    "wins": 5,
     "losses": 3,
     "ties": 0
    },
@@ -1096,17 +1096,17 @@
   ],
   "5": [
    {
+    "opponent": "7",
+    "score": 8.0,
+    "wins": 3,
+    "losses": 4,
+    "ties": 0
+   },
+   {
     "opponent": "1",
     "score": 6.5,
     "wins": 4,
     "losses": 3,
-    "ties": 0
-   },
-   {
-    "opponent": "7",
-    "score": 6.5,
-    "wins": 2,
-    "losses": 4,
     "ties": 0
    }
   ],
@@ -1120,8 +1120,8 @@
    },
    {
     "opponent": "11",
-    "score": 6.0,
-    "wins": 3,
+    "score": 6.5,
+    "wins": 4,
     "losses": 3,
     "ties": 0
    }
@@ -1199,25 +1199,25 @@
     "ties": 0
    },
    {
-    "opponent": "12",
-    "score": 6.0,
+    "opponent": "6",
+    "score": 6.5,
     "wins": 3,
-    "losses": 3,
+    "losses": 4,
     "ties": 0
    }
   ],
   "12": [
    {
-    "opponent": "10",
-    "score": 8.0,
-    "wins": 4,
-    "losses": 4,
+    "opponent": "1",
+    "score": 9.5,
+    "wins": 3,
+    "losses": 5,
     "ties": 0
    },
    {
-    "opponent": "1",
+    "opponent": "10",
     "score": 8.0,
-    "wins": 3,
+    "wins": 4,
     "losses": 4,
     "ties": 0
    }
@@ -1227,32 +1227,32 @@
   {
    "owner": "1",
    "opponent": "12",
-   "games": 7,
-   "wins": 4,
+   "games": 8,
+   "wins": 5,
    "losses": 3,
    "ties": 0,
-   "playoff_meetings": 1,
-   "weighted_games": 8.0,
-   "weighted_wins": 4.0,
+   "playoff_meetings": 2,
+   "weighted_games": 11.0,
+   "weighted_wins": 7.0,
    "weighted_losses": 4.0,
-   "balance": 1.0,
-   "score": 8.0,
+   "balance": 0.727,
+   "score": 9.5,
    "rank": 1
   },
   {
    "owner": "12",
    "opponent": "1",
-   "games": 7,
+   "games": 8,
    "wins": 3,
-   "losses": 4,
+   "losses": 5,
    "ties": 0,
-   "playoff_meetings": 1,
-   "weighted_games": 8.0,
+   "playoff_meetings": 2,
+   "weighted_games": 11.0,
    "weighted_wins": 4.0,
-   "weighted_losses": 4.0,
-   "balance": 1.0,
-   "score": 8.0,
-   "rank": 2
+   "weighted_losses": 7.0,
+   "balance": 0.727,
+   "score": 9.5,
+   "rank": 1
   },
   {
    "owner": "2",
@@ -1507,7 +1507,7 @@
    "weighted_losses": 4.0,
    "balance": 0.4,
    "score": 3.5,
-   "rank": 8
+   "rank": 9
   },
   {
    "owner": "5",
@@ -1582,7 +1582,7 @@
    "weighted_losses": 4.0,
    "balance": 0.857,
    "score": 6.5,
-   "rank": 3
+   "rank": 4
   },
   {
    "owner": "1",
@@ -1677,32 +1677,32 @@
   {
    "owner": "10",
    "opponent": "4",
-   "games": 4,
-   "wins": 3,
+   "games": 5,
+   "wins": 4,
    "losses": 1,
    "ties": 0,
-   "playoff_meetings": 0,
-   "weighted_games": 4.0,
-   "weighted_wins": 3.0,
+   "playoff_meetings": 1,
+   "weighted_games": 7.0,
+   "weighted_wins": 6.0,
    "weighted_losses": 1.0,
-   "balance": 0.5,
-   "score": 3.0,
-   "rank": 10
+   "balance": 0.286,
+   "score": 4.5,
+   "rank": 6
   },
   {
    "owner": "4",
    "opponent": "10",
-   "games": 4,
+   "games": 5,
    "wins": 1,
-   "losses": 3,
+   "losses": 4,
    "ties": 0,
-   "playoff_meetings": 0,
-   "weighted_games": 4.0,
+   "playoff_meetings": 1,
+   "weighted_games": 7.0,
    "weighted_wins": 1.0,
-   "weighted_losses": 3.0,
-   "balance": 0.5,
-   "score": 3.0,
-   "rank": 9
+   "weighted_losses": 6.0,
+   "balance": 0.286,
+   "score": 4.5,
+   "rank": 8
   },
   {
    "owner": "5",
@@ -2062,7 +2062,7 @@
    "weighted_losses": 5.0,
    "balance": 0.571,
    "score": 5.5,
-   "rank": 3
+   "rank": 4
   },
   {
    "owner": "10",
@@ -2107,7 +2107,7 @@
    "weighted_losses": 3.0,
    "balance": 1.0,
    "score": 6.0,
-   "rank": 2
+   "rank": 3
   },
   {
    "owner": "12",
@@ -2302,7 +2302,7 @@
    "weighted_losses": 4.0,
    "balance": 1.0,
    "score": 8.0,
-   "rank": 1
+   "rank": 2
   },
   {
    "owner": "1",
@@ -2332,36 +2332,36 @@
    "weighted_losses": 4.0,
    "balance": 0.4,
    "score": 3.5,
-   "rank": 9
+   "rank": 10
   },
   {
    "owner": "2",
    "opponent": "3",
-   "games": 4,
-   "wins": 2,
+   "games": 5,
+   "wins": 3,
    "losses": 2,
    "ties": 0,
    "playoff_meetings": 0,
-   "weighted_games": 4.0,
-   "weighted_wins": 2.0,
+   "weighted_games": 5.0,
+   "weighted_wins": 3.0,
    "weighted_losses": 2.0,
-   "balance": 1.0,
-   "score": 4.0,
+   "balance": 0.8,
+   "score": 4.5,
    "rank": 8
   },
   {
    "owner": "3",
    "opponent": "2",
-   "games": 4,
+   "games": 5,
    "wins": 2,
-   "losses": 2,
+   "losses": 3,
    "ties": 0,
    "playoff_meetings": 0,
-   "weighted_games": 4.0,
+   "weighted_games": 5.0,
    "weighted_wins": 2.0,
-   "weighted_losses": 2.0,
-   "balance": 1.0,
-   "score": 4.0,
+   "weighted_losses": 3.0,
+   "balance": 0.8,
+   "score": 4.5,
    "rank": 7
   },
   {
@@ -2377,7 +2377,7 @@
    "weighted_losses": 2.0,
    "balance": 1.0,
    "score": 4.0,
-   "rank": 8
+   "rank": 9
   },
   {
    "owner": "9",
@@ -2397,31 +2397,31 @@
   {
    "owner": "5",
    "opponent": "7",
-   "games": 6,
-   "wins": 2,
+   "games": 7,
+   "wins": 3,
    "losses": 4,
    "ties": 0,
    "playoff_meetings": 1,
-   "weighted_games": 7.0,
-   "weighted_wins": 3.0,
+   "weighted_games": 8.0,
+   "weighted_wins": 4.0,
    "weighted_losses": 4.0,
-   "balance": 0.857,
-   "score": 6.5,
-   "rank": 2
+   "balance": 1.0,
+   "score": 8.0,
+   "rank": 1
   },
   {
    "owner": "7",
    "opponent": "5",
-   "games": 6,
+   "games": 7,
    "wins": 4,
-   "losses": 2,
+   "losses": 3,
    "ties": 0,
    "playoff_meetings": 1,
-   "weighted_games": 7.0,
+   "weighted_games": 8.0,
    "weighted_wins": 4.0,
-   "weighted_losses": 3.0,
-   "balance": 0.857,
-   "score": 6.5,
+   "weighted_losses": 4.0,
+   "balance": 1.0,
+   "score": 8.0,
    "rank": 3
   },
   {
@@ -2557,7 +2557,7 @@
    "weighted_losses": 2.0,
    "balance": 1.0,
    "score": 4.0,
-   "rank": 6
+   "rank": 7
   },
   {
    "owner": "3",
@@ -2607,62 +2607,62 @@
   {
    "owner": "11",
    "opponent": "6",
-   "games": 6,
+   "games": 7,
    "wins": 3,
-   "losses": 3,
+   "losses": 4,
    "ties": 0,
    "playoff_meetings": 0,
-   "weighted_games": 6.0,
+   "weighted_games": 7.0,
    "weighted_wins": 3.0,
-   "weighted_losses": 3.0,
-   "balance": 1.0,
-   "score": 6.0,
-   "rank": 3
+   "weighted_losses": 4.0,
+   "balance": 0.857,
+   "score": 6.5,
+   "rank": 2
   },
   {
    "owner": "6",
    "opponent": "11",
-   "games": 6,
-   "wins": 3,
+   "games": 7,
+   "wins": 4,
    "losses": 3,
    "ties": 0,
    "playoff_meetings": 0,
-   "weighted_games": 6.0,
-   "weighted_wins": 3.0,
+   "weighted_games": 7.0,
+   "weighted_wins": 4.0,
    "weighted_losses": 3.0,
-   "balance": 1.0,
-   "score": 6.0,
+   "balance": 0.857,
+   "score": 6.5,
    "rank": 2
   },
   {
    "owner": "8",
    "opponent": "9",
-   "games": 5,
-   "wins": 2,
+   "games": 6,
+   "wins": 3,
    "losses": 3,
    "ties": 0,
    "playoff_meetings": 1,
-   "weighted_games": 7.0,
-   "weighted_wins": 2.0,
+   "weighted_games": 8.0,
+   "weighted_wins": 3.0,
    "weighted_losses": 5.0,
-   "balance": 0.571,
-   "score": 5.5,
-   "rank": 4
+   "balance": 0.75,
+   "score": 7.0,
+   "rank": 3
   },
   {
    "owner": "9",
    "opponent": "8",
-   "games": 5,
+   "games": 6,
    "wins": 3,
-   "losses": 2,
+   "losses": 3,
    "ties": 0,
    "playoff_meetings": 1,
-   "weighted_games": 7.0,
+   "weighted_games": 8.0,
    "weighted_wins": 5.0,
-   "weighted_losses": 2.0,
-   "balance": 0.571,
-   "score": 5.5,
-   "rank": 4
+   "weighted_losses": 3.0,
+   "balance": 0.75,
+   "score": 7.0,
+   "rank": 3
   },
   {
    "owner": "1",
@@ -2692,7 +2692,7 @@
    "weighted_losses": 3.0,
    "balance": 0.857,
    "score": 6.5,
-   "rank": 1
+   "rank": 2
   },
   {
    "owner": "2",
@@ -2977,7 +2977,7 @@
    "weighted_losses": 2.0,
    "balance": 1.0,
    "score": 4.0,
-   "rank": 7
+   "rank": 8
   },
   {
    "owner": "8",
@@ -3279,7 +3279,7 @@
      "owner": "1",
      "player": "Omar Cooper",
      "pos": "WR",
-     "rank": 87,
+     "rank": 88,
      "pos_rank": "WR35"
     },
     {
@@ -3341,7 +3341,7 @@
      "owner": "7",
      "player": "TreVeyon Henderson",
      "pos": "RB",
-     "rank": 88,
+     "rank": 87,
      "pos_rank": "RB30"
     },
     {
@@ -3357,7 +3357,7 @@
      "owner": "3",
      "player": "Travis Hunter",
      "pos": "WR",
-     "rank": 174,
+     "rank": 175,
      "pos_rank": "WR74"
     },
     {
@@ -3373,7 +3373,7 @@
      "owner": "9",
      "player": "RJ Harvey",
      "pos": "RB",
-     "rank": 114,
+     "rank": 113,
      "pos_rank": "RB36"
     },
     {
@@ -3381,7 +3381,7 @@
      "owner": "11",
      "player": "Emeka Egbuka",
      "pos": "WR",
-     "rank": 53,
+     "rank": 52,
      "pos_rank": "WR24"
     },
     {
@@ -3405,7 +3405,7 @@
      "owner": "12",
      "player": "Kaleb Johnson",
      "pos": "RB",
-     "rank": 228,
+     "rank": 227,
      "pos_rank": "RB65"
     }
    ]
@@ -3499,7 +3499,7 @@
      "owner": "7",
      "player": "Xavier Legette",
      "pos": "WR",
-     "rank": 355,
+     "rank": 357,
      "pos_rank": "WR145"
     },
     {
@@ -3545,8 +3545,8 @@
      "owner": "7",
      "player": "CeeDee Lamb",
      "pos": "WR",
-     "rank": 6,
-     "pos_rank": "WR4"
+     "rank": 5,
+     "pos_rank": "WR3"
     },
     {
      "pick": 5,
@@ -3594,7 +3594,7 @@
      "player": "Jalen Hurts",
      "pos": "QB",
      "rank": 93,
-     "pos_rank": "QB15"
+     "pos_rank": "QB14"
     },
     {
      "pick": 11,
@@ -3647,8 +3647,8 @@
     {
      "player": "Jahmyr Gibbs",
      "pos": "RB",
-     "points": 1131.5,
-     "games": 53,
+     "points": 1161.7,
+     "games": 54,
      "seasons": [
       2023,
       2024,
@@ -3659,8 +3659,8 @@
     {
      "player": "Jaxon Smith-Njigba",
      "pos": "WR",
-     "points": 785.26,
-     "games": 41,
+     "points": 802.76,
+     "games": 42,
      "seasons": [
       2023,
       2024,
@@ -3671,8 +3671,8 @@
     {
      "player": "Garrett Wilson",
      "pos": "WR",
-     "points": 643.0,
-     "games": 46,
+     "points": 660.7,
+     "games": 47,
      "seasons": [
       2023,
       2024,
@@ -3741,8 +3741,8 @@
     {
      "player": "Houston Texans",
      "pos": "DEF",
-     "points": 292.0,
-     "games": 34,
+     "points": 297.0,
+     "games": 35,
      "seasons": [
       2023,
       2024,
@@ -3825,6 +3825,15 @@
      ]
     },
     {
+     "player": "Javonte Williams",
+     "pos": "RB",
+     "points": 82.5,
+     "games": 5,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "Anthony Richardson Sr.",
      "pos": "QB",
      "points": 79.18,
@@ -3841,15 +3850,6 @@
      "games": 8,
      "seasons": [
       2023
-     ]
-    },
-    {
-     "player": "Javonte Williams",
-     "pos": "RB",
-     "points": 72.7,
-     "games": 4,
-     "seasons": [
-      2026
      ]
     },
     {
@@ -3904,8 +3904,8 @@
     {
      "player": "Ka'imi Fairbairn",
      "pos": "K",
-     "points": 50.0,
-     "games": 5,
+     "points": 56.0,
+     "games": 6,
      "seasons": [
       2026
      ]
@@ -3972,6 +3972,15 @@
      ]
     },
     {
+     "player": "Cam Ward",
+     "pos": "QB",
+     "points": 18.76,
+     "games": 1,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "Will Levis",
      "pos": "QB",
      "points": 7.02,
@@ -3994,8 +4003,8 @@
     {
      "player": "Jahmyr Gibbs",
      "pos": "RB",
-     "points": 1131.5,
-     "games": 53,
+     "points": 1161.7,
+     "games": 54,
      "seasons": [
       2023,
       2024,
@@ -4048,8 +4057,8 @@
     {
      "player": "Javonte Williams",
      "pos": "RB",
-     "points": 72.7,
-     "games": 4,
+     "points": 82.5,
+     "games": 5,
      "seasons": [
       2026
      ]
@@ -4077,8 +4086,8 @@
     {
      "player": "Breece Hall",
      "pos": "RB",
-     "points": 47.8,
-     "games": 4,
+     "points": 53.7,
+     "games": 5,
      "seasons": [
       2026
      ]
@@ -4097,6 +4106,15 @@
      "pos": "RB",
      "points": 26.8,
      "games": 2,
+     "seasons": [
+      2026
+     ]
+    },
+    {
+     "player": "Sean Tucker",
+     "pos": "RB",
+     "points": 21.3,
+     "games": 1,
      "seasons": [
       2026
      ]
@@ -4133,8 +4151,8 @@
     {
      "player": "Jaxon Smith-Njigba",
      "pos": "WR",
-     "points": 785.26,
-     "games": 41,
+     "points": 802.76,
+     "games": 42,
      "seasons": [
       2023,
       2024,
@@ -4145,8 +4163,8 @@
     {
      "player": "Garrett Wilson",
      "pos": "WR",
-     "points": 643.0,
-     "games": 46,
+     "points": 660.7,
+     "games": 47,
      "seasons": [
       2023,
       2024,
@@ -4308,6 +4326,15 @@
      ]
     },
     {
+     "player": "Tommy Tremble",
+     "pos": "TE",
+     "points": 17.0,
+     "games": 1,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "Luke Musgrave",
      "pos": "TE",
      "points": 14.1,
@@ -4359,8 +4386,8 @@
     {
      "player": "Ka'imi Fairbairn",
      "pos": "K",
-     "points": 50.0,
-     "games": 5,
+     "points": 56.0,
+     "games": 6,
      "seasons": [
       2026
      ]
@@ -4433,8 +4460,8 @@
     {
      "player": "Houston Texans",
      "pos": "DEF",
-     "points": 292.0,
-     "games": 34,
+     "points": 297.0,
+     "games": 35,
      "seasons": [
       2023,
       2024,
@@ -4523,8 +4550,8 @@
     {
      "player": "Josh Allen",
      "pos": "QB",
-     "points": 1319.06,
-     "games": 59,
+     "points": 1351.6,
+     "games": 60,
      "seasons": [
       2023,
       2024,
@@ -4535,8 +4562,8 @@
     {
      "player": "Amon-Ra St. Brown",
      "pos": "WR",
-     "points": 1136.58,
-     "games": 58,
+     "points": 1142.98,
+     "games": 59,
      "seasons": [
       2023,
       2024,
@@ -4571,8 +4598,8 @@
     {
      "player": "Brandon Aubrey",
      "pos": "K",
-     "points": 568.6,
-     "games": 57,
+     "points": 573.6,
+     "games": 58,
      "seasons": [
       2023,
       2024,
@@ -4583,8 +4610,8 @@
     {
      "player": "Travis Etienne Jr.",
      "pos": "RB",
-     "points": 548.5,
-     "games": 38,
+     "points": 562.9,
+     "games": 39,
      "seasons": [
       2023,
       2024,
@@ -4628,8 +4655,8 @@
     {
      "player": "Tyler Warren",
      "pos": "TE",
-     "points": 276.3,
-     "games": 25,
+     "points": 288.8,
+     "games": 26,
      "seasons": [
       2025,
       2026
@@ -4672,8 +4699,8 @@
     {
      "player": "Stefon Diggs",
      "pos": "WR",
-     "points": 203.5,
-     "games": 16,
+     "points": 215.9,
+     "games": 17,
      "seasons": [
       2025,
       2026
@@ -4692,8 +4719,8 @@
     {
      "player": "Bhayshul Tuten",
      "pos": "RB",
-     "points": 169.7,
-     "games": 11,
+     "points": 183.6,
+     "games": 12,
      "seasons": [
       2026
      ]
@@ -4701,8 +4728,8 @@
     {
      "player": "Los Angeles Rams",
      "pos": "DEF",
-     "points": 146.0,
-     "games": 20,
+     "points": 153.0,
+     "games": 21,
      "seasons": [
       2025,
       2026
@@ -4742,8 +4769,8 @@
     {
      "player": "Tyler Allgeier",
      "pos": "RB",
-     "points": 78.2,
-     "games": 5,
+     "points": 84.6,
+     "games": 6,
      "seasons": [
       2026
      ]
@@ -4789,8 +4816,8 @@
     {
      "player": "Josh Allen",
      "pos": "QB",
-     "points": 1319.06,
-     "games": 59,
+     "points": 1351.6,
+     "games": 60,
      "seasons": [
       2023,
       2024,
@@ -4835,8 +4862,8 @@
     {
      "player": "Travis Etienne Jr.",
      "pos": "RB",
-     "points": 548.5,
-     "games": 38,
+     "points": 562.9,
+     "games": 39,
      "seasons": [
       2023,
       2024,
@@ -4868,8 +4895,8 @@
     {
      "player": "Bhayshul Tuten",
      "pos": "RB",
-     "points": 169.7,
-     "games": 11,
+     "points": 183.6,
+     "games": 12,
      "seasons": [
       2026
      ]
@@ -4887,8 +4914,8 @@
     {
      "player": "Tyler Allgeier",
      "pos": "RB",
-     "points": 78.2,
-     "games": 5,
+     "points": 84.6,
+     "games": 6,
      "seasons": [
       2026
      ]
@@ -4934,8 +4961,8 @@
     {
      "player": "Amon-Ra St. Brown",
      "pos": "WR",
-     "points": 1136.58,
-     "games": 58,
+     "points": 1142.98,
+     "games": 59,
      "seasons": [
       2023,
       2024,
@@ -4980,8 +5007,8 @@
     {
      "player": "Stefon Diggs",
      "pos": "WR",
-     "points": 203.5,
-     "games": 16,
+     "points": 215.9,
+     "games": 17,
      "seasons": [
       2025,
       2026
@@ -5035,6 +5062,15 @@
      ]
     },
     {
+     "player": "Konata Mumpfield",
+     "pos": "WR",
+     "points": 26.6,
+     "games": 2,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "Michael Pittman Jr.",
      "pos": "WR",
      "points": 23.7,
@@ -5059,15 +5095,6 @@
      "games": 1,
      "seasons": [
       2023
-     ]
-    },
-    {
-     "player": "Konata Mumpfield",
-     "pos": "WR",
-     "points": 9.7,
-     "games": 1,
-     "seasons": [
-      2026
      ]
     },
     {
@@ -5123,8 +5150,8 @@
     {
      "player": "Tyler Warren",
      "pos": "TE",
-     "points": 276.3,
-     "games": 25,
+     "points": 288.8,
+     "games": 26,
      "seasons": [
       2025,
       2026
@@ -5153,8 +5180,8 @@
     {
      "player": "Brandon Aubrey",
      "pos": "K",
-     "points": 568.6,
-     "games": 57,
+     "points": 573.6,
+     "games": 58,
      "seasons": [
       2023,
       2024,
@@ -5199,8 +5226,8 @@
     {
      "player": "Los Angeles Rams",
      "pos": "DEF",
-     "points": 146.0,
-     "games": 20,
+     "points": 153.0,
+     "games": 21,
      "seasons": [
       2025,
       2026
@@ -5258,8 +5285,8 @@
     {
      "player": "Bijan Robinson",
      "pos": "RB",
-     "points": 1047.2,
-     "games": 57,
+     "points": 1058.7,
+     "games": 58,
      "seasons": [
       2023,
       2024,
@@ -5292,6 +5319,18 @@
      ]
     },
     {
+     "player": "DJ Moore",
+     "pos": "WR",
+     "points": 656.08,
+     "games": 46,
+     "seasons": [
+      2023,
+      2024,
+      2025,
+      2026
+     ]
+    },
+    {
      "player": "Tee Higgins",
      "pos": "WR",
      "points": 647.7,
@@ -5316,22 +5355,10 @@
      ]
     },
     {
-     "player": "DJ Moore",
-     "pos": "WR",
-     "points": 626.78,
-     "games": 45,
-     "seasons": [
-      2023,
-      2024,
-      2025,
-      2026
-     ]
-    },
-    {
      "player": "Chase Brown",
      "pos": "RB",
-     "points": 558.9,
-     "games": 37,
+     "points": 570.0,
+     "games": 38,
      "seasons": [
       2024,
       2025,
@@ -5416,8 +5443,8 @@
     {
      "player": "KC Concepcion Jr.",
      "pos": "WR",
-     "points": 115.4,
-     "games": 9,
+     "points": 121.0,
+     "games": 10,
      "seasons": [
       2026
      ]
@@ -5425,8 +5452,8 @@
     {
      "player": "Spencer Shrader",
      "pos": "K",
-     "points": 96.0,
-     "games": 11,
+     "points": 98.0,
+     "games": 12,
      "seasons": [
       2026
      ]
@@ -5434,9 +5461,20 @@
     {
      "player": "Isaiah Likely",
      "pos": "TE",
-     "points": 90.8,
-     "games": 6,
+     "points": 94.8,
+     "games": 7,
      "seasons": [
+      2026
+     ]
+    },
+    {
+     "player": "Keon Coleman",
+     "pos": "WR",
+     "points": 91.8,
+     "games": 12,
+     "seasons": [
+      2024,
+      2025,
       2026
      ]
     },
@@ -5471,17 +5509,6 @@
      ]
     },
     {
-     "player": "Keon Coleman",
-     "pos": "WR",
-     "points": 80.5,
-     "games": 11,
-     "seasons": [
-      2024,
-      2025,
-      2026
-     ]
-    },
-    {
      "player": "Jason Sanders",
      "pos": "K",
      "points": 79.0,
@@ -5493,8 +5520,8 @@
     {
      "player": "Rashee Rice",
      "pos": "WR",
-     "points": 71.3,
-     "games": 7,
+     "points": 74.0,
+     "games": 8,
      "seasons": [
       2026
      ]
@@ -5512,8 +5539,8 @@
     {
      "player": "Dallas Cowboys",
      "pos": "DEF",
-     "points": 52.0,
-     "games": 11,
+     "points": 51.0,
+     "games": 12,
      "seasons": [
       2025,
       2026
@@ -5548,7 +5575,7 @@
      "player": "Kyle McCord",
      "pos": "QB",
      "points": 28.88,
-     "games": 2,
+     "games": 3,
      "seasons": [
       2026
      ]
@@ -5585,8 +5612,8 @@
     {
      "player": "Bijan Robinson",
      "pos": "RB",
-     "points": 1047.2,
-     "games": 57,
+     "points": 1058.7,
+     "games": 58,
      "seasons": [
       2023,
       2024,
@@ -5609,8 +5636,8 @@
     {
      "player": "Chase Brown",
      "pos": "RB",
-     "points": 558.9,
-     "games": 37,
+     "points": 570.0,
+     "games": 38,
      "seasons": [
       2024,
       2025,
@@ -5677,10 +5704,10 @@
    ],
    "WR": [
     {
-     "player": "Tee Higgins",
+     "player": "DJ Moore",
      "pos": "WR",
-     "points": 647.7,
-     "games": 44,
+     "points": 656.08,
+     "games": 46,
      "seasons": [
       2023,
       2024,
@@ -5689,10 +5716,10 @@
      ]
     },
     {
-     "player": "DJ Moore",
+     "player": "Tee Higgins",
      "pos": "WR",
-     "points": 626.78,
-     "games": 45,
+     "points": 647.7,
+     "games": 44,
      "seasons": [
       2023,
       2024,
@@ -5724,9 +5751,20 @@
     {
      "player": "KC Concepcion Jr.",
      "pos": "WR",
-     "points": 115.4,
-     "games": 9,
+     "points": 121.0,
+     "games": 10,
      "seasons": [
+      2026
+     ]
+    },
+    {
+     "player": "Keon Coleman",
+     "pos": "WR",
+     "points": 91.8,
+     "games": 12,
+     "seasons": [
+      2024,
+      2025,
       2026
      ]
     },
@@ -5742,21 +5780,10 @@
      ]
     },
     {
-     "player": "Keon Coleman",
-     "pos": "WR",
-     "points": 80.5,
-     "games": 11,
-     "seasons": [
-      2024,
-      2025,
-      2026
-     ]
-    },
-    {
      "player": "Rashee Rice",
      "pos": "WR",
-     "points": 71.3,
-     "games": 7,
+     "points": 74.0,
+     "games": 8,
      "seasons": [
       2026
      ]
@@ -5852,8 +5879,8 @@
     {
      "player": "Isaiah Likely",
      "pos": "TE",
-     "points": 90.8,
-     "games": 6,
+     "points": 94.8,
+     "games": 7,
      "seasons": [
       2026
      ]
@@ -5891,8 +5918,8 @@
     {
      "player": "Spencer Shrader",
      "pos": "K",
-     "points": 96.0,
-     "games": 11,
+     "points": 98.0,
+     "games": 12,
      "seasons": [
       2026
      ]
@@ -5978,8 +6005,8 @@
     {
      "player": "Dallas Cowboys",
      "pos": "DEF",
-     "points": 52.0,
-     "games": 11,
+     "points": 51.0,
+     "games": 12,
      "seasons": [
       2025,
       2026
@@ -6078,8 +6105,8 @@
     {
      "player": "Patrick Mahomes",
      "pos": "QB",
-     "points": 1042.76,
-     "games": 56,
+     "points": 1049.22,
+     "games": 57,
      "seasons": [
       2023,
       2024,
@@ -6090,8 +6117,8 @@
     {
      "player": "George Kittle",
      "pos": "TE",
-     "points": 713.0,
-     "games": 49,
+     "points": 726.8,
+     "games": 50,
      "seasons": [
       2023,
       2024,
@@ -6137,8 +6164,18 @@
     {
      "player": "Jameson Williams",
      "pos": "WR",
-     "points": 331.4,
-     "games": 22,
+     "points": 345.2,
+     "games": 23,
+     "seasons": [
+      2025,
+      2026
+     ]
+    },
+    {
+     "player": "Kenneth Walker III",
+     "pos": "RB",
+     "points": 330.1,
+     "games": 19,
      "seasons": [
       2025,
       2026
@@ -6156,20 +6193,10 @@
      ]
     },
     {
-     "player": "Kenneth Walker III",
-     "pos": "RB",
-     "points": 305.3,
-     "games": 18,
-     "seasons": [
-      2025,
-      2026
-     ]
-    },
-    {
      "player": "Nico Collins",
      "pos": "WR",
-     "points": 301.8,
-     "games": 19,
+     "points": 310.5,
+     "games": 20,
      "seasons": [
       2025,
       2026
@@ -6219,6 +6246,16 @@
      ]
     },
     {
+     "player": "Evan McPherson",
+     "pos": "K",
+     "points": 153.0,
+     "games": 17,
+     "seasons": [
+      2025,
+      2026
+     ]
+    },
+    {
      "player": "Daniel Carlson",
      "pos": "K",
      "points": 147.0,
@@ -6227,16 +6264,6 @@
       2023,
       2024,
       2025
-     ]
-    },
-    {
-     "player": "Evan McPherson",
-     "pos": "K",
-     "points": 143.0,
-     "games": 16,
-     "seasons": [
-      2025,
-      2026
      ]
     },
     {
@@ -6252,8 +6279,8 @@
     {
      "player": "Justin Jefferson",
      "pos": "WR",
-     "points": 101.7,
-     "games": 5,
+     "points": 121.1,
+     "games": 6,
      "seasons": [
       2026
      ]
@@ -6299,6 +6326,15 @@
      ]
     },
     {
+     "player": "Seattle Seahawks",
+     "pos": "DEF",
+     "points": 61.0,
+     "games": 6,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "Detroit Lions",
      "pos": "DEF",
      "points": 59.0,
@@ -6309,18 +6345,9 @@
      ]
     },
     {
-     "player": "Seattle Seahawks",
-     "pos": "DEF",
-     "points": 54.0,
-     "games": 5,
-     "seasons": [
-      2026
-     ]
-    },
-    {
-     "player": "Romeo Doubs",
-     "pos": "WR",
-     "points": 51.4,
+     "player": "Kyle Monangai",
+     "pos": "RB",
+     "points": 54.5,
      "games": 5,
      "seasons": [
       2025,
@@ -6328,12 +6355,12 @@
      ]
     },
     {
-     "player": "Tyler Allgeier",
+     "player": "Saquon Barkley",
      "pos": "RB",
-     "points": 51.2,
-     "games": 8,
+     "points": 51.7,
+     "games": 5,
      "seasons": [
-      2023
+      2026
      ]
     }
    ],
@@ -6341,8 +6368,8 @@
     {
      "player": "Patrick Mahomes",
      "pos": "QB",
-     "points": 1042.76,
-     "games": 56,
+     "points": 1049.22,
+     "games": 57,
      "seasons": [
       2023,
       2024,
@@ -6404,8 +6431,8 @@
     {
      "player": "Kenneth Walker III",
      "pos": "RB",
-     "points": 305.3,
-     "games": 18,
+     "points": 330.1,
+     "games": 19,
      "seasons": [
       2025,
       2026
@@ -6433,31 +6460,31 @@
      ]
     },
     {
+     "player": "Kyle Monangai",
+     "pos": "RB",
+     "points": 54.5,
+     "games": 5,
+     "seasons": [
+      2025,
+      2026
+     ]
+    },
+    {
+     "player": "Saquon Barkley",
+     "pos": "RB",
+     "points": 51.7,
+     "games": 5,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "Tyler Allgeier",
      "pos": "RB",
      "points": 51.2,
      "games": 8,
      "seasons": [
       2023
-     ]
-    },
-    {
-     "player": "Saquon Barkley",
-     "pos": "RB",
-     "points": 44.1,
-     "games": 4,
-     "seasons": [
-      2026
-     ]
-    },
-    {
-     "player": "Kyle Monangai",
-     "pos": "RB",
-     "points": 41.6,
-     "games": 4,
-     "seasons": [
-      2025,
-      2026
      ]
     },
     {
@@ -6581,8 +6608,8 @@
     {
      "player": "Jameson Williams",
      "pos": "WR",
-     "points": 331.4,
-     "games": 22,
+     "points": 345.2,
+     "games": 23,
      "seasons": [
       2025,
       2026
@@ -6602,8 +6629,8 @@
     {
      "player": "Nico Collins",
      "pos": "WR",
-     "points": 301.8,
-     "games": 19,
+     "points": 310.5,
+     "games": 20,
      "seasons": [
       2025,
       2026
@@ -6632,8 +6659,8 @@
     {
      "player": "Justin Jefferson",
      "pos": "WR",
-     "points": 101.7,
-     "games": 5,
+     "points": 121.1,
+     "games": 6,
      "seasons": [
       2026
      ]
@@ -6709,8 +6736,8 @@
     {
      "player": "George Kittle",
      "pos": "TE",
-     "points": 713.0,
-     "games": 49,
+     "points": 726.8,
+     "games": 50,
      "seasons": [
       2023,
       2024,
@@ -6768,6 +6795,16 @@
    ],
    "K": [
     {
+     "player": "Evan McPherson",
+     "pos": "K",
+     "points": 153.0,
+     "games": 17,
+     "seasons": [
+      2025,
+      2026
+     ]
+    },
+    {
      "player": "Daniel Carlson",
      "pos": "K",
      "points": 147.0,
@@ -6776,16 +6813,6 @@
       2023,
       2024,
       2025
-     ]
-    },
-    {
-     "player": "Evan McPherson",
-     "pos": "K",
-     "points": 143.0,
-     "games": 16,
-     "seasons": [
-      2025,
-      2026
      ]
     },
     {
@@ -6831,21 +6858,21 @@
      ]
     },
     {
+     "player": "Seattle Seahawks",
+     "pos": "DEF",
+     "points": 61.0,
+     "games": 6,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "Detroit Lions",
      "pos": "DEF",
      "points": 59.0,
      "games": 11,
      "seasons": [
       2025,
-      2026
-     ]
-    },
-    {
-     "player": "Seattle Seahawks",
-     "pos": "DEF",
-     "points": 54.0,
-     "games": 5,
-     "seasons": [
       2026
      ]
     },
@@ -6878,8 +6905,8 @@
     {
      "player": "D'Andre Swift",
      "pos": "RB",
-     "points": 776.2,
-     "games": 55,
+     "points": 792.7,
+     "games": 56,
      "seasons": [
       2023,
       2024,
@@ -6900,23 +6927,23 @@
      ]
     },
     {
-     "player": "Travis Kelce",
-     "pos": "TE",
-     "points": 743.6,
-     "games": 58,
+     "player": "Christian McCaffrey",
+     "pos": "RB",
+     "points": 765.6,
+     "games": 34,
      "seasons": [
-      2023,
       2024,
       2025,
       2026
      ]
     },
     {
-     "player": "Christian McCaffrey",
-     "pos": "RB",
-     "points": 737.4,
-     "games": 33,
+     "player": "Travis Kelce",
+     "pos": "TE",
+     "points": 754.8,
+     "games": 59,
      "seasons": [
+      2023,
       2024,
       2025,
       2026
@@ -6936,8 +6963,8 @@
     {
      "player": "Minnesota Vikings",
      "pos": "DEF",
-     "points": 450.0,
-     "games": 45,
+     "points": 451.0,
+     "games": 46,
      "seasons": [
       2023,
       2024,
@@ -6980,6 +7007,17 @@
      ]
     },
     {
+     "player": "Caleb Williams",
+     "pos": "QB",
+     "points": 270.92,
+     "games": 14,
+     "seasons": [
+      2024,
+      2025,
+      2026
+     ]
+    },
+    {
      "player": "Ja'Marr Chase",
      "pos": "WR",
      "points": 256.82,
@@ -7000,21 +7038,10 @@
      ]
     },
     {
-     "player": "Caleb Williams",
-     "pos": "QB",
-     "points": 238.38,
-     "games": 13,
-     "seasons": [
-      2024,
-      2025,
-      2026
-     ]
-    },
-    {
      "player": "Harold Fannin Jr.",
      "pos": "TE",
-     "points": 178.2,
-     "games": 16,
+     "points": 196.6,
+     "games": 17,
      "seasons": [
       2025,
       2026
@@ -7023,8 +7050,8 @@
     {
      "player": "Jordan Mason",
      "pos": "RB",
-     "points": 161.2,
-     "games": 14,
+     "points": 165.0,
+     "games": 15,
      "seasons": [
       2024,
       2025,
@@ -7062,6 +7089,15 @@
      ]
     },
     {
+     "player": "Jalen Coker",
+     "pos": "WR",
+     "points": 97.5,
+     "games": 11,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "Ezekiel Elliott",
      "pos": "RB",
      "points": 94.5,
@@ -7069,15 +7105,6 @@
      "seasons": [
       2023,
       2024
-     ]
-    },
-    {
-     "player": "Jalen Coker",
-     "pos": "WR",
-     "points": 92.7,
-     "games": 10,
-     "seasons": [
-      2026
      ]
     },
     {
@@ -7092,8 +7119,8 @@
     {
      "player": "Matt Gay",
      "pos": "K",
-     "points": 71.0,
-     "games": 7,
+     "points": 85.0,
+     "games": 8,
      "seasons": [
       2026
      ]
@@ -7141,8 +7168,8 @@
     {
      "player": "Caleb Williams",
      "pos": "QB",
-     "points": 238.38,
-     "games": 13,
+     "points": 270.92,
+     "games": 14,
      "seasons": [
       2024,
       2025,
@@ -7191,8 +7218,8 @@
     {
      "player": "D'Andre Swift",
      "pos": "RB",
-     "points": 776.2,
-     "games": 55,
+     "points": 792.7,
+     "games": 56,
      "seasons": [
       2023,
       2024,
@@ -7203,8 +7230,8 @@
     {
      "player": "Christian McCaffrey",
      "pos": "RB",
-     "points": 737.4,
-     "games": 33,
+     "points": 765.6,
+     "games": 34,
      "seasons": [
       2024,
       2025,
@@ -7237,8 +7264,8 @@
     {
      "player": "Jordan Mason",
      "pos": "RB",
-     "points": 161.2,
-     "games": 14,
+     "points": 165.0,
+     "games": 15,
      "seasons": [
       2024,
       2025,
@@ -7341,8 +7368,8 @@
     {
      "player": "Jalen Coker",
      "pos": "WR",
-     "points": 92.7,
-     "games": 10,
+     "points": 97.5,
+     "games": 11,
      "seasons": [
       2026
      ]
@@ -7359,8 +7386,8 @@
     {
      "player": "Denzel Boston",
      "pos": "WR",
-     "points": 51.5,
-     "games": 8,
+     "points": 54.1,
+     "games": 9,
      "seasons": [
       2026
      ]
@@ -7455,8 +7482,8 @@
     {
      "player": "Travis Kelce",
      "pos": "TE",
-     "points": 743.6,
-     "games": 58,
+     "points": 754.8,
+     "games": 59,
      "seasons": [
       2023,
       2024,
@@ -7467,8 +7494,8 @@
     {
      "player": "Harold Fannin Jr.",
      "pos": "TE",
-     "points": 178.2,
-     "games": 16,
+     "points": 196.6,
+     "games": 17,
      "seasons": [
       2025,
       2026
@@ -7527,8 +7554,8 @@
     {
      "player": "Matt Gay",
      "pos": "K",
-     "points": 71.0,
-     "games": 7,
+     "points": 85.0,
+     "games": 8,
      "seasons": [
       2026
      ]
@@ -7583,8 +7610,8 @@
     {
      "player": "Minnesota Vikings",
      "pos": "DEF",
-     "points": 450.0,
-     "games": 45,
+     "points": 451.0,
+     "games": 46,
      "seasons": [
       2023,
       2024,
@@ -7644,8 +7671,8 @@
     {
      "player": "Jonathan Taylor",
      "pos": "RB",
-     "points": 910.4,
-     "games": 50,
+     "points": 920.0,
+     "games": 51,
      "seasons": [
       2023,
       2024,
@@ -7656,8 +7683,8 @@
     {
      "player": "Chuba Hubbard",
      "pos": "RB",
-     "points": 695.9,
-     "games": 48,
+     "points": 721.9,
+     "games": 49,
      "seasons": [
       2023,
       2024,
@@ -7668,8 +7695,8 @@
     {
      "player": "Mike Evans",
      "pos": "WR",
-     "points": 602.7,
-     "games": 38,
+     "points": 618.3,
+     "games": 39,
      "seasons": [
       2023,
       2024,
@@ -7692,8 +7719,8 @@
     {
      "player": "Jordan Love",
      "pos": "QB",
-     "points": 421.48,
-     "games": 25,
+     "points": 448.78,
+     "games": 26,
      "seasons": [
       2023,
       2024,
@@ -7704,8 +7731,8 @@
     {
      "player": "Tetairoa McMillan",
      "pos": "WR",
-     "points": 387.1,
-     "games": 29,
+     "points": 421.2,
+     "games": 30,
      "seasons": [
       2025,
       2026
@@ -7738,8 +7765,8 @@
     {
      "player": "Rome Odunze",
      "pos": "WR",
-     "points": 295.4,
-     "games": 31,
+     "points": 310.6,
+     "games": 32,
      "seasons": [
       2024,
       2025,
@@ -7749,8 +7776,8 @@
     {
      "player": "Kansas City Chiefs",
      "pos": "DEF",
-     "points": 286.0,
-     "games": 36,
+     "points": 292.0,
+     "games": 37,
      "seasons": [
       2023,
       2024,
@@ -7807,8 +7834,8 @@
     {
      "player": "Dalton Schultz",
      "pos": "TE",
-     "points": 217.9,
-     "games": 23,
+     "points": 226.5,
+     "games": 24,
      "seasons": [
       2023,
       2024,
@@ -7819,8 +7846,8 @@
     {
      "player": "Jason Myers",
      "pos": "K",
-     "points": 207.0,
-     "games": 20,
+     "points": 222.0,
+     "games": 21,
      "seasons": [
       2025,
       2026
@@ -7888,6 +7915,15 @@
      ]
     },
     {
+     "player": "Jonah Coleman",
+     "pos": "RB",
+     "points": 84.6,
+     "games": 4,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "Cincinnati Bengals",
      "pos": "DEF",
      "points": 70.0,
@@ -7895,15 +7931,6 @@
      "seasons": [
       2023,
       2024
-     ]
-    },
-    {
-     "player": "Jonah Coleman",
-     "pos": "RB",
-     "points": 66.4,
-     "games": 3,
-     "seasons": [
-      2026
      ]
     },
     {
@@ -7920,8 +7947,8 @@
     {
      "player": "Jordan Love",
      "pos": "QB",
-     "points": 421.48,
-     "games": 25,
+     "points": 448.78,
+     "games": 26,
      "seasons": [
       2023,
       2024,
@@ -7967,8 +7994,8 @@
     {
      "player": "Jonathan Taylor",
      "pos": "RB",
-     "points": 910.4,
-     "games": 50,
+     "points": 920.0,
+     "games": 51,
      "seasons": [
       2023,
       2024,
@@ -7979,8 +8006,8 @@
     {
      "player": "Chuba Hubbard",
      "pos": "RB",
-     "points": 695.9,
-     "games": 48,
+     "points": 721.9,
+     "games": 49,
      "seasons": [
       2023,
       2024,
@@ -8001,8 +8028,8 @@
     {
      "player": "Jonah Coleman",
      "pos": "RB",
-     "points": 66.4,
-     "games": 3,
+     "points": 84.6,
+     "games": 4,
      "seasons": [
       2026
      ]
@@ -8094,8 +8121,8 @@
     {
      "player": "Mike Evans",
      "pos": "WR",
-     "points": 602.7,
-     "games": 38,
+     "points": 618.3,
+     "games": 39,
      "seasons": [
       2023,
       2024,
@@ -8118,8 +8145,8 @@
     {
      "player": "Tetairoa McMillan",
      "pos": "WR",
-     "points": 387.1,
-     "games": 29,
+     "points": 421.2,
+     "games": 30,
      "seasons": [
       2025,
       2026
@@ -8128,8 +8155,8 @@
     {
      "player": "Rome Odunze",
      "pos": "WR",
-     "points": 295.4,
-     "games": 31,
+     "points": 310.6,
+     "games": 32,
      "seasons": [
       2024,
       2025,
@@ -8251,8 +8278,8 @@
     {
      "player": "Dalton Schultz",
      "pos": "TE",
-     "points": 217.9,
-     "games": 23,
+     "points": 226.5,
+     "games": 24,
      "seasons": [
       2023,
       2024,
@@ -8286,8 +8313,8 @@
     {
      "player": "Jason Myers",
      "pos": "K",
-     "points": 207.0,
-     "games": 20,
+     "points": 222.0,
+     "games": 21,
      "seasons": [
       2025,
       2026
@@ -8316,8 +8343,8 @@
     {
      "player": "Kansas City Chiefs",
      "pos": "DEF",
-     "points": 286.0,
-     "games": 36,
+     "points": 292.0,
+     "games": 37,
      "seasons": [
       2023,
       2024,
@@ -8365,8 +8392,8 @@
     {
      "player": "DeVonta Smith",
      "pos": "WR",
-     "points": 665.1,
-     "games": 47,
+     "points": 685.0,
+     "games": 48,
      "seasons": [
       2023,
       2024,
@@ -8377,8 +8404,8 @@
     {
      "player": "Brock Purdy",
      "pos": "QB",
-     "points": 610.4,
-     "games": 31,
+     "points": 632.98,
+     "games": 32,
      "seasons": [
       2023,
       2024,
@@ -8424,8 +8451,8 @@
     {
      "player": "Chris Olave",
      "pos": "WR",
-     "points": 421.3,
-     "games": 29,
+     "points": 440.7,
+     "games": 30,
      "seasons": [
       2024,
       2025,
@@ -8448,7 +8475,7 @@
      "player": "Cameron Dicker",
      "pos": "K",
      "points": 390.0,
-     "games": 44,
+     "games": 45,
      "seasons": [
       2023,
       2024,
@@ -8459,8 +8486,8 @@
     {
      "player": "Christian Watson",
      "pos": "WR",
-     "points": 305.6,
-     "games": 22,
+     "points": 323.2,
+     "games": 23,
      "seasons": [
       2023,
       2024,
@@ -8471,8 +8498,8 @@
     {
      "player": "Chicago Bears",
      "pos": "DEF",
-     "points": 252.0,
-     "games": 31,
+     "points": 256.0,
+     "games": 32,
      "seasons": [
       2024,
       2025,
@@ -8524,8 +8551,8 @@
     {
      "player": "Josh Downs",
      "pos": "WR",
-     "points": 153.6,
-     "games": 16,
+     "points": 155.2,
+     "games": 17,
      "seasons": [
       2023,
       2024,
@@ -8536,8 +8563,8 @@
     {
      "player": "Jacory Croskey-Merritt",
      "pos": "RB",
-     "points": 129.2,
-     "games": 16,
+     "points": 130.6,
+     "games": 17,
      "seasons": [
       2025,
       2026
@@ -8613,12 +8640,13 @@
      ]
     },
     {
-     "player": "Xavier Legette",
-     "pos": "WR",
-     "points": 40.1,
-     "games": 5,
+     "player": "Mason Taylor",
+     "pos": "TE",
+     "points": 44.0,
+     "games": 7,
      "seasons": [
-      2024
+      2025,
+      2026
      ]
     }
    ],
@@ -8626,8 +8654,8 @@
     {
      "player": "Brock Purdy",
      "pos": "QB",
-     "points": 610.4,
-     "games": 31,
+     "points": 632.98,
+     "games": 32,
      "seasons": [
       2023,
       2024,
@@ -8766,8 +8794,8 @@
     {
      "player": "Jacory Croskey-Merritt",
      "pos": "RB",
-     "points": 129.2,
-     "games": 16,
+     "points": 130.6,
+     "games": 17,
      "seasons": [
       2025,
       2026
@@ -8805,6 +8833,15 @@
      ]
     },
     {
+     "player": "Raheim Sanders",
+     "pos": "RB",
+     "points": 34.9,
+     "games": 2,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "Zamir White",
      "pos": "RB",
      "points": 34.4,
@@ -8812,15 +8849,6 @@
      "seasons": [
       2023,
       2024
-     ]
-    },
-    {
-     "player": "Raheim Sanders",
-     "pos": "RB",
-     "points": 22.7,
-     "games": 1,
-     "seasons": [
-      2026
      ]
     },
     {
@@ -8876,8 +8904,8 @@
     {
      "player": "DeVonta Smith",
      "pos": "WR",
-     "points": 665.1,
-     "games": 47,
+     "points": 685.0,
+     "games": 48,
      "seasons": [
       2023,
       2024,
@@ -8900,8 +8928,8 @@
     {
      "player": "Chris Olave",
      "pos": "WR",
-     "points": 421.3,
-     "games": 29,
+     "points": 440.7,
+     "games": 30,
      "seasons": [
       2024,
       2025,
@@ -8911,8 +8939,8 @@
     {
      "player": "Christian Watson",
      "pos": "WR",
-     "points": 305.6,
-     "games": 22,
+     "points": 323.2,
+     "games": 23,
      "seasons": [
       2023,
       2024,
@@ -8923,8 +8951,8 @@
     {
      "player": "Josh Downs",
      "pos": "WR",
-     "points": 153.6,
-     "games": 16,
+     "points": 155.2,
+     "games": 17,
      "seasons": [
       2023,
       2024,
@@ -9004,8 +9032,8 @@
     {
      "player": "Mason Taylor",
      "pos": "TE",
-     "points": 30.3,
-     "games": 6,
+     "points": 44.0,
+     "games": 7,
      "seasons": [
       2025,
       2026
@@ -9045,7 +9073,7 @@
      "player": "Cameron Dicker",
      "pos": "K",
      "points": 390.0,
-     "games": 44,
+     "games": 45,
      "seasons": [
       2023,
       2024,
@@ -9095,8 +9123,8 @@
     {
      "player": "Chicago Bears",
      "pos": "DEF",
-     "points": 252.0,
-     "games": 31,
+     "points": 256.0,
+     "games": 32,
      "seasons": [
       2024,
       2025,
@@ -9138,6 +9166,18 @@
   "8": {
    "overall": [
     {
+     "player": "Dak Prescott",
+     "pos": "QB",
+     "points": 528.4,
+     "games": 26,
+     "seasons": [
+      2023,
+      2024,
+      2025,
+      2026
+     ]
+    },
+    {
      "player": "Keenan Allen",
      "pos": "WR",
      "points": 516.36,
@@ -9152,19 +9192,7 @@
      "player": "Jakobi Meyers",
      "pos": "WR",
      "points": 506.58,
-     "games": 41,
-     "seasons": [
-      2023,
-      2024,
-      2025,
-      2026
-     ]
-    },
-    {
-     "player": "Dak Prescott",
-     "pos": "QB",
-     "points": 500.36,
-     "games": 25,
+     "games": 42,
      "seasons": [
       2023,
       2024,
@@ -9198,8 +9226,8 @@
     {
      "player": "Pittsburgh Steelers",
      "pos": "DEF",
-     "points": 423.0,
-     "games": 46,
+     "points": 432.0,
+     "games": 47,
      "seasons": [
       2023,
       2024,
@@ -9250,6 +9278,16 @@
      ]
     },
     {
+     "player": "Tony Pollard",
+     "pos": "RB",
+     "points": 273.2,
+     "games": 19,
+     "seasons": [
+      2025,
+      2026
+     ]
+    },
+    {
      "player": "David Njoku",
      "pos": "TE",
      "points": 272.0,
@@ -9258,16 +9296,6 @@
       2023,
       2024,
       2025
-     ]
-    },
-    {
-     "player": "Tony Pollard",
-     "pos": "RB",
-     "points": 255.4,
-     "games": 18,
-     "seasons": [
-      2025,
-      2026
      ]
     },
     {
@@ -9284,8 +9312,8 @@
     {
      "player": "Zach Charbonnet",
      "pos": "RB",
-     "points": 239.2,
-     "games": 23,
+     "points": 246.9,
+     "games": 24,
      "seasons": [
       2023,
       2024,
@@ -9317,11 +9345,20 @@
     {
      "player": "Pat Freiermuth",
      "pos": "TE",
-     "points": 201.2,
-     "games": 24,
+     "points": 210.6,
+     "games": 25,
      "seasons": [
       2023,
       2024,
+      2026
+     ]
+    },
+    {
+     "player": "Luther Burden III",
+     "pos": "WR",
+     "points": 190.9,
+     "games": 14,
+     "seasons": [
       2026
      ]
     },
@@ -9334,15 +9371,6 @@
       2023,
       2024,
       2025
-     ]
-    },
-    {
-     "player": "Luther Burden III",
-     "pos": "WR",
-     "points": 169.7,
-     "games": 13,
-     "seasons": [
-      2026
      ]
     },
     {
@@ -9377,8 +9405,17 @@
     {
      "player": "Cam Little",
      "pos": "K",
-     "points": 81.0,
-     "games": 7,
+     "points": 93.0,
+     "games": 8,
+     "seasons": [
+      2026
+     ]
+    },
+    {
+     "player": "Germie Bernard",
+     "pos": "WR",
+     "points": 89.1,
+     "games": 10,
      "seasons": [
       2026
      ]
@@ -9391,23 +9428,14 @@
      "seasons": [
       2024
      ]
-    },
-    {
-     "player": "Germie Bernard",
-     "pos": "WR",
-     "points": 78.5,
-     "games": 9,
-     "seasons": [
-      2026
-     ]
     }
    ],
    "QB": [
     {
      "player": "Dak Prescott",
      "pos": "QB",
-     "points": 500.36,
-     "games": 25,
+     "points": 528.4,
+     "games": 26,
      "seasons": [
       2023,
       2024,
@@ -9481,8 +9509,8 @@
     {
      "player": "Tony Pollard",
      "pos": "RB",
-     "points": 255.4,
-     "games": 18,
+     "points": 273.2,
+     "games": 19,
      "seasons": [
       2025,
       2026
@@ -9491,8 +9519,8 @@
     {
      "player": "Zach Charbonnet",
      "pos": "RB",
-     "points": 239.2,
-     "games": 23,
+     "points": 246.9,
+     "games": 24,
      "seasons": [
       2023,
       2024,
@@ -9591,7 +9619,7 @@
      "player": "Jakobi Meyers",
      "pos": "WR",
      "points": 506.58,
-     "games": 41,
+     "games": 42,
      "seasons": [
       2023,
       2024,
@@ -9646,8 +9674,8 @@
     {
      "player": "Luther Burden III",
      "pos": "WR",
-     "points": 169.7,
-     "games": 13,
+     "points": 190.9,
+     "games": 14,
      "seasons": [
       2026
      ]
@@ -9655,8 +9683,8 @@
     {
      "player": "Germie Bernard",
      "pos": "WR",
-     "points": 78.5,
-     "games": 9,
+     "points": 89.1,
+     "games": 10,
      "seasons": [
       2026
      ]
@@ -9687,6 +9715,15 @@
      "games": 2,
      "seasons": [
       2023
+     ]
+    },
+    {
+     "player": "Xavier Restrepo",
+     "pos": "WR",
+     "points": 14.6,
+     "games": 1,
+     "seasons": [
+      2026
      ]
     },
     {
@@ -9760,8 +9797,8 @@
     {
      "player": "Pat Freiermuth",
      "pos": "TE",
-     "points": 201.2,
-     "games": 24,
+     "points": 210.6,
+     "games": 25,
      "seasons": [
       2023,
       2024,
@@ -9821,8 +9858,8 @@
     {
      "player": "Cam Little",
      "pos": "K",
-     "points": 81.0,
-     "games": 7,
+     "points": 93.0,
+     "games": 8,
      "seasons": [
       2026
      ]
@@ -9859,8 +9896,8 @@
     {
      "player": "Pittsburgh Steelers",
      "pos": "DEF",
-     "points": 423.0,
-     "games": 46,
+     "points": 432.0,
+     "games": 47,
      "seasons": [
       2023,
       2024,
@@ -9961,7 +9998,7 @@
      "player": "Drake London",
      "pos": "WR",
      "points": 671.3,
-     "games": 46,
+     "games": 47,
      "seasons": [
       2023,
       2024,
@@ -10027,7 +10064,7 @@
      "player": "Quinshon Judkins",
      "pos": "RB",
      "points": 261.0,
-     "games": 22,
+     "games": 23,
      "seasons": [
       2025,
       2026
@@ -10044,6 +10081,16 @@
      ]
     },
     {
+     "player": "Will Reichard",
+     "pos": "K",
+     "points": 254.0,
+     "games": 27,
+     "seasons": [
+      2025,
+      2026
+     ]
+    },
+    {
      "player": "RJ Harvey",
      "pos": "RB",
      "points": 247.7,
@@ -10054,20 +10101,10 @@
      ]
     },
     {
-     "player": "Will Reichard",
-     "pos": "K",
-     "points": 247.0,
-     "games": 26,
-     "seasons": [
-      2025,
-      2026
-     ]
-    },
-    {
      "player": "Tank Dell",
      "pos": "WR",
-     "points": 233.8,
-     "games": 23,
+     "points": 245.6,
+     "games": 24,
      "seasons": [
       2023,
       2024,
@@ -10130,7 +10167,7 @@
      "player": "Tyler Shough",
      "pos": "QB",
      "points": 107.2,
-     "games": 8,
+     "games": 9,
      "seasons": [
       2025,
       2026
@@ -10149,6 +10186,15 @@
      ]
     },
     {
+     "player": "Ryan Flournoy",
+     "pos": "WR",
+     "points": 90.4,
+     "games": 12,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "New Orleans Saints",
      "pos": "DEF",
      "points": 85.0,
@@ -10160,19 +10206,19 @@
      ]
     },
     {
-     "player": "Ryan Flournoy",
+     "player": "Carnell Tate",
      "pos": "WR",
-     "points": 82.2,
-     "games": 11,
+     "points": 77.3,
+     "games": 7,
      "seasons": [
       2026
      ]
     },
     {
-     "player": "Carnell Tate",
-     "pos": "WR",
-     "points": 77.3,
-     "games": 7,
+     "player": "Rhamondre Stevenson",
+     "pos": "RB",
+     "points": 74.0,
+     "games": 3,
      "seasons": [
       2026
      ]
@@ -10191,16 +10237,7 @@
      "player": "Mike Gesicki",
      "pos": "TE",
      "points": 57.9,
-     "games": 7,
-     "seasons": [
-      2026
-     ]
-    },
-    {
-     "player": "Rhamondre Stevenson",
-     "pos": "RB",
-     "points": 57.6,
-     "games": 2,
+     "games": 8,
      "seasons": [
       2026
      ]
@@ -10223,7 +10260,7 @@
      "player": "Tyler Shough",
      "pos": "QB",
      "points": 107.2,
-     "games": 8,
+     "games": 9,
      "seasons": [
       2025,
       2026
@@ -10294,7 +10331,7 @@
      "player": "Quinshon Judkins",
      "pos": "RB",
      "points": 261.0,
-     "games": 22,
+     "games": 23,
      "seasons": [
       2025,
       2026
@@ -10323,8 +10360,8 @@
     {
      "player": "Rhamondre Stevenson",
      "pos": "RB",
-     "points": 57.6,
-     "games": 2,
+     "points": 74.0,
+     "games": 3,
      "seasons": [
       2026
      ]
@@ -10399,7 +10436,7 @@
      "player": "Drake London",
      "pos": "WR",
      "points": 671.3,
-     "games": 46,
+     "games": 47,
      "seasons": [
       2023,
       2024,
@@ -10420,8 +10457,8 @@
     {
      "player": "Tank Dell",
      "pos": "WR",
-     "points": 233.8,
-     "games": 23,
+     "points": 245.6,
+     "games": 24,
      "seasons": [
       2023,
       2024,
@@ -10461,8 +10498,8 @@
     {
      "player": "Ryan Flournoy",
      "pos": "WR",
-     "points": 82.2,
-     "games": 11,
+     "points": 90.4,
+     "games": 12,
      "seasons": [
       2026
      ]
@@ -10536,7 +10573,7 @@
      "player": "Tre' Harris",
      "pos": "WR",
      "points": 19.4,
-     "games": 3,
+     "games": 4,
      "seasons": [
       2026
      ]
@@ -10589,7 +10626,7 @@
      "player": "Mike Gesicki",
      "pos": "TE",
      "points": 57.9,
-     "games": 7,
+     "games": 8,
      "seasons": [
       2026
      ]
@@ -10636,8 +10673,8 @@
     {
      "player": "Will Reichard",
      "pos": "K",
-     "points": 247.0,
-     "games": 26,
+     "points": 254.0,
+     "games": 27,
      "seasons": [
       2025,
       2026
@@ -10717,8 +10754,8 @@
     {
      "player": "Cincinnati Bengals",
      "pos": "DEF",
-     "points": 41.0,
-     "games": 7,
+     "points": 38.0,
+     "games": 8,
      "seasons": [
       2026
      ]
@@ -10806,8 +10843,8 @@
     {
      "player": "Zay Flowers",
      "pos": "WR",
-     "points": 731.7,
-     "games": 55,
+     "points": 742.1,
+     "games": 56,
      "seasons": [
       2023,
       2024,
@@ -10818,8 +10855,8 @@
     {
      "player": "Derrick Henry",
      "pos": "RB",
-     "points": 637.18,
-     "games": 39,
+     "points": 650.58,
+     "games": 40,
      "seasons": [
       2024,
       2025,
@@ -10829,8 +10866,8 @@
     {
      "player": "Brock Bowers",
      "pos": "TE",
-     "points": 551.2,
-     "games": 34,
+     "points": 571.2,
+     "games": 35,
      "seasons": [
       2024,
       2025,
@@ -10840,8 +10877,8 @@
     {
      "player": "Malik Nabers",
      "pos": "WR",
-     "points": 470.5,
-     "games": 29,
+     "points": 491.9,
+     "games": 30,
      "seasons": [
       2024,
       2025,
@@ -10862,8 +10899,8 @@
     {
      "player": "James Cook III",
      "pos": "RB",
-     "points": 401.5,
-     "games": 23,
+     "points": 413.0,
+     "games": 24,
      "seasons": [
       2025,
       2026
@@ -10872,8 +10909,8 @@
     {
      "player": "Denver Broncos",
      "pos": "DEF",
-     "points": 338.0,
-     "games": 38,
+     "points": 344.0,
+     "games": 39,
      "seasons": [
       2023,
       2024,
@@ -10905,8 +10942,8 @@
     {
      "player": "Emeka Egbuka",
      "pos": "WR",
-     "points": 250.5,
-     "games": 21,
+     "points": 254.6,
+     "games": 22,
      "seasons": [
       2025,
       2026
@@ -10933,6 +10970,16 @@
      ]
     },
     {
+     "player": "Chase McLaughlin",
+     "pos": "K",
+     "points": 166.0,
+     "games": 19,
+     "seasons": [
+      2025,
+      2026
+     ]
+    },
+    {
      "player": "Javonte Williams",
      "pos": "RB",
      "points": 161.2,
@@ -10943,10 +10990,10 @@
      ]
     },
     {
-     "player": "Chase McLaughlin",
-     "pos": "K",
-     "points": 156.0,
-     "games": 18,
+     "player": "Bryce Young",
+     "pos": "QB",
+     "points": 155.76,
+     "games": 10,
      "seasons": [
       2025,
       2026
@@ -10960,16 +11007,6 @@
      "seasons": [
       2024,
       2025
-     ]
-    },
-    {
-     "player": "Bryce Young",
-     "pos": "QB",
-     "points": 125.26,
-     "games": 9,
-     "seasons": [
-      2025,
-      2026
      ]
     },
     {
@@ -11001,6 +11038,16 @@
      ]
     },
     {
+     "player": "Blake Corum",
+     "pos": "RB",
+     "points": 98.8,
+     "games": 8,
+     "seasons": [
+      2025,
+      2026
+     ]
+    },
+    {
      "player": "Joe Mixon",
      "pos": "RB",
      "points": 89.0,
@@ -11025,16 +11072,6 @@
      "games": 7,
      "seasons": [
       2023
-     ]
-    },
-    {
-     "player": "Blake Corum",
-     "pos": "RB",
-     "points": 75.4,
-     "games": 7,
-     "seasons": [
-      2025,
-      2026
      ]
     },
     {
@@ -11063,8 +11100,8 @@
     {
      "player": "Bryce Young",
      "pos": "QB",
-     "points": 125.26,
-     "games": 9,
+     "points": 155.76,
+     "games": 10,
      "seasons": [
       2025,
       2026
@@ -11111,8 +11148,8 @@
     {
      "player": "Derrick Henry",
      "pos": "RB",
-     "points": 637.18,
-     "games": 39,
+     "points": 650.58,
+     "games": 40,
      "seasons": [
       2024,
       2025,
@@ -11122,8 +11159,8 @@
     {
      "player": "James Cook III",
      "pos": "RB",
-     "points": 401.5,
-     "games": 23,
+     "points": 413.0,
+     "games": 24,
      "seasons": [
       2025,
       2026
@@ -11178,22 +11215,22 @@
      ]
     },
     {
+     "player": "Blake Corum",
+     "pos": "RB",
+     "points": 98.8,
+     "games": 8,
+     "seasons": [
+      2025,
+      2026
+     ]
+    },
+    {
      "player": "Joe Mixon",
      "pos": "RB",
      "points": 89.0,
      "games": 7,
      "seasons": [
       2023
-     ]
-    },
-    {
-     "player": "Blake Corum",
-     "pos": "RB",
-     "points": 75.4,
-     "games": 7,
-     "seasons": [
-      2025,
-      2026
      ]
     },
     {
@@ -11256,8 +11293,8 @@
     {
      "player": "Zay Flowers",
      "pos": "WR",
-     "points": 731.7,
-     "games": 55,
+     "points": 742.1,
+     "games": 56,
      "seasons": [
       2023,
       2024,
@@ -11268,8 +11305,8 @@
     {
      "player": "Malik Nabers",
      "pos": "WR",
-     "points": 470.5,
-     "games": 29,
+     "points": 491.9,
+     "games": 30,
      "seasons": [
       2024,
       2025,
@@ -11300,8 +11337,8 @@
     {
      "player": "Emeka Egbuka",
      "pos": "WR",
-     "points": 250.5,
-     "games": 21,
+     "points": 254.6,
+     "games": 22,
      "seasons": [
       2025,
       2026
@@ -11387,8 +11424,8 @@
     {
      "player": "Brock Bowers",
      "pos": "TE",
-     "points": 551.2,
-     "games": 34,
+     "points": 571.2,
+     "games": 35,
      "seasons": [
       2024,
       2025,
@@ -11479,8 +11516,8 @@
     {
      "player": "Chase McLaughlin",
      "pos": "K",
-     "points": 156.0,
-     "games": 18,
+     "points": 166.0,
+     "games": 19,
      "seasons": [
       2025,
       2026
@@ -11527,8 +11564,8 @@
     {
      "player": "Denver Broncos",
      "pos": "DEF",
-     "points": 338.0,
-     "games": 38,
+     "points": 344.0,
+     "games": 39,
      "seasons": [
       2023,
       2024,
@@ -11590,8 +11627,8 @@
     {
      "player": "Kyren Williams",
      "pos": "RB",
-     "points": 830.2,
-     "games": 50,
+     "points": 844.1,
+     "games": 51,
      "seasons": [
       2023,
       2024,
@@ -11614,8 +11651,8 @@
     {
      "player": "Joe Burrow",
      "pos": "QB",
-     "points": 627.58,
-     "games": 29,
+     "points": 643.76,
+     "games": 30,
      "seasons": [
       2024,
       2025,
@@ -11647,8 +11684,8 @@
     {
      "player": "Jaylen Warren",
      "pos": "RB",
-     "points": 405.1,
-     "games": 33,
+     "points": 410.0,
+     "games": 34,
      "seasons": [
       2023,
       2025,
@@ -11720,6 +11757,16 @@
      ]
     },
     {
+     "player": "T.J. Hockenson",
+     "pos": "TE",
+     "points": 167.1,
+     "games": 16,
+     "seasons": [
+      2025,
+      2026
+     ]
+    },
+    {
      "player": "Tyrone Tracy Jr.",
      "pos": "RB",
      "points": 166.7,
@@ -11751,16 +11798,6 @@
      ]
     },
     {
-     "player": "T.J. Hockenson",
-     "pos": "TE",
-     "points": 151.9,
-     "games": 15,
-     "seasons": [
-      2025,
-      2026
-     ]
-    },
-    {
      "player": "Jerome Ford",
      "pos": "RB",
      "points": 139.6,
@@ -11774,7 +11811,7 @@
      "player": "Devaughn Vele",
      "pos": "WR",
      "points": 116.2,
-     "games": 10,
+     "games": 11,
      "seasons": [
       2025,
       2026
@@ -11783,8 +11820,8 @@
     {
      "player": "Eddy Pineiro",
      "pos": "K",
-     "points": 109.0,
-     "games": 17,
+     "points": 114.0,
+     "games": 18,
      "seasons": [
       2025,
       2026
@@ -11797,6 +11834,24 @@
      "games": 12,
      "seasons": [
       2025,
+      2026
+     ]
+    },
+    {
+     "player": "George Pickens",
+     "pos": "WR",
+     "points": 98.3,
+     "games": 5,
+     "seasons": [
+      2026
+     ]
+    },
+    {
+     "player": "Khalil Shakir",
+     "pos": "WR",
+     "points": 95.4,
+     "games": 6,
+     "seasons": [
       2026
      ]
     },
@@ -11820,15 +11875,6 @@
      ]
     },
     {
-     "player": "George Pickens",
-     "pos": "WR",
-     "points": 84.3,
-     "games": 4,
-     "seasons": [
-      2026
-     ]
-    },
-    {
      "player": "Rashod Bateman",
      "pos": "WR",
      "points": 80.4,
@@ -11838,24 +11884,14 @@
       2025,
       2026
      ]
-    },
-    {
-     "player": "Malik Washington",
-     "pos": "WR",
-     "points": 73.4,
-     "games": 9,
-     "seasons": [
-      2025,
-      2026
-     ]
     }
    ],
    "QB": [
     {
      "player": "Joe Burrow",
      "pos": "QB",
-     "points": 627.58,
-     "games": 29,
+     "points": 643.76,
+     "games": 30,
      "seasons": [
       2024,
       2025,
@@ -11906,8 +11942,8 @@
     {
      "player": "Kyren Williams",
      "pos": "RB",
-     "points": 830.2,
-     "games": 50,
+     "points": 844.1,
+     "games": 51,
      "seasons": [
       2023,
       2024,
@@ -11941,8 +11977,8 @@
     {
      "player": "Jaylen Warren",
      "pos": "RB",
-     "points": 405.1,
-     "games": 33,
+     "points": 410.0,
+     "games": 34,
      "seasons": [
       2023,
       2025,
@@ -11981,8 +12017,8 @@
     {
      "player": "Aaron Jones Sr.",
      "pos": "RB",
-     "points": 25.3,
-     "games": 2,
+     "points": 34.6,
+     "games": 3,
      "seasons": [
       2026
      ]
@@ -12054,7 +12090,7 @@
      "player": "Devaughn Vele",
      "pos": "WR",
      "points": 116.2,
-     "games": 10,
+     "games": 11,
      "seasons": [
       2025,
       2026
@@ -12063,8 +12099,17 @@
     {
      "player": "George Pickens",
      "pos": "WR",
-     "points": 84.3,
-     "games": 4,
+     "points": 98.3,
+     "games": 5,
+     "seasons": [
+      2026
+     ]
+    },
+    {
+     "player": "Khalil Shakir",
+     "pos": "WR",
+     "points": 95.4,
+     "games": 6,
      "seasons": [
       2026
      ]
@@ -12087,15 +12132,6 @@
      "games": 9,
      "seasons": [
       2025,
-      2026
-     ]
-    },
-    {
-     "player": "Khalil Shakir",
-     "pos": "WR",
-     "points": 70.4,
-     "games": 5,
-     "seasons": [
       2026
      ]
     },
@@ -12188,8 +12224,8 @@
     {
      "player": "T.J. Hockenson",
      "pos": "TE",
-     "points": 151.9,
-     "games": 15,
+     "points": 167.1,
+     "games": 16,
      "seasons": [
       2025,
       2026
@@ -12266,8 +12302,8 @@
     {
      "player": "Eddy Pineiro",
      "pos": "K",
-     "points": 109.0,
-     "games": 17,
+     "points": 114.0,
+     "games": 18,
      "seasons": [
       2025,
       2026
@@ -12371,8 +12407,8 @@
     {
      "player": "Jacksonville Jaguars",
      "pos": "DEF",
-     "points": 57.0,
-     "games": 10,
+     "points": 70.0,
+     "games": 11,
      "seasons": [
       2026
      ]
@@ -12411,8 +12447,8 @@
     {
      "player": "Ja'Marr Chase",
      "pos": "WR",
-     "points": 916.0,
-     "games": 44,
+     "points": 943.1,
+     "games": 45,
      "seasons": [
       2024,
       2025,
@@ -12433,8 +12469,8 @@
     {
      "player": "Jayden Daniels",
      "pos": "QB",
-     "points": 495.98,
-     "games": 28,
+     "points": 509.76,
+     "games": 29,
      "seasons": [
       2024,
       2025,
@@ -12444,8 +12480,8 @@
     {
      "player": "Ashton Jeanty",
      "pos": "RB",
-     "points": 436.6,
-     "games": 29,
+     "points": 459.1,
+     "games": 30,
      "seasons": [
       2025,
       2026
@@ -12495,8 +12531,8 @@
     {
      "player": "Matthew Golden",
      "pos": "WR",
-     "points": 249.7,
-     "games": 19,
+     "points": 258.1,
+     "games": 20,
      "seasons": [
       2025,
       2026
@@ -12587,8 +12623,17 @@
     {
      "player": "Omarion Hampton",
      "pos": "RB",
-     "points": 110.1,
-     "games": 10,
+     "points": 118.7,
+     "games": 11,
+     "seasons": [
+      2026
+     ]
+    },
+    {
+     "player": "Trey McBride",
+     "pos": "TE",
+     "points": 101.3,
+     "games": 7,
      "seasons": [
       2026
      ]
@@ -12603,12 +12648,30 @@
      ]
     },
     {
+     "player": "Carnell Tate",
+     "pos": "WR",
+     "points": 94.9,
+     "games": 5,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "Sam Darnold",
      "pos": "QB",
      "points": 94.54,
      "games": 8,
      "seasons": [
       2025,
+      2026
+     ]
+    },
+    {
+     "player": "Josh Jacobs",
+     "pos": "RB",
+     "points": 90.1,
+     "games": 6,
+     "seasons": [
       2026
      ]
     },
@@ -12622,39 +12685,11 @@
      ]
     },
     {
-     "player": "Carnell Tate",
-     "pos": "WR",
-     "points": 89.8,
-     "games": 4,
-     "seasons": [
-      2026
-     ]
-    },
-    {
-     "player": "Trey McBride",
-     "pos": "TE",
-     "points": 88.2,
-     "games": 6,
-     "seasons": [
-      2026
-     ]
-    },
-    {
      "player": "Rhamondre Stevenson",
      "pos": "RB",
      "points": 84.9,
      "games": 6,
      "seasons": [
-      2026
-     ]
-    },
-    {
-     "player": "Seattle Seahawks",
-     "pos": "DEF",
-     "points": 84.0,
-     "games": 10,
-     "seasons": [
-      2025,
       2026
      ]
     }
@@ -12663,8 +12698,8 @@
     {
      "player": "Jayden Daniels",
      "pos": "QB",
-     "points": 495.98,
-     "games": 28,
+     "points": 509.76,
+     "games": 29,
      "seasons": [
       2024,
       2025,
@@ -12761,8 +12796,8 @@
     {
      "player": "Ashton Jeanty",
      "pos": "RB",
-     "points": 436.6,
-     "games": 29,
+     "points": 459.1,
+     "games": 30,
      "seasons": [
       2025,
       2026
@@ -12780,8 +12815,8 @@
     {
      "player": "Omarion Hampton",
      "pos": "RB",
-     "points": 110.1,
-     "games": 10,
+     "points": 118.7,
+     "games": 11,
      "seasons": [
       2026
      ]
@@ -12796,19 +12831,19 @@
      ]
     },
     {
-     "player": "Rhamondre Stevenson",
+     "player": "Josh Jacobs",
      "pos": "RB",
-     "points": 84.9,
+     "points": 90.1,
      "games": 6,
      "seasons": [
       2026
      ]
     },
     {
-     "player": "Josh Jacobs",
+     "player": "Rhamondre Stevenson",
      "pos": "RB",
-     "points": 72.6,
-     "games": 5,
+     "points": 84.9,
+     "games": 6,
      "seasons": [
       2026
      ]
@@ -12953,8 +12988,8 @@
     {
      "player": "Ja'Marr Chase",
      "pos": "WR",
-     "points": 916.0,
-     "games": 44,
+     "points": 943.1,
+     "games": 45,
      "seasons": [
       2024,
       2025,
@@ -12996,8 +13031,8 @@
     {
      "player": "Matthew Golden",
      "pos": "WR",
-     "points": 249.7,
-     "games": 19,
+     "points": 258.1,
+     "games": 20,
      "seasons": [
       2025,
       2026
@@ -13035,21 +13070,21 @@
      ]
     },
     {
+     "player": "Carnell Tate",
+     "pos": "WR",
+     "points": 94.9,
+     "games": 5,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "Michael Thomas",
      "pos": "WR",
      "points": 89.8,
      "games": 13,
      "seasons": [
       2023
-     ]
-    },
-    {
-     "player": "Carnell Tate",
-     "pos": "WR",
-     "points": 89.8,
-     "games": 4,
-     "seasons": [
-      2026
      ]
     },
     {
@@ -13140,8 +13175,8 @@
     {
      "player": "Trey McBride",
      "pos": "TE",
-     "points": 88.2,
-     "games": 6,
+     "points": 101.3,
+     "games": 7,
      "seasons": [
       2026
      ]
@@ -13317,6 +13352,15 @@
      ]
     },
     {
+     "player": "Jason Sanders",
+     "pos": "K",
+     "points": 9.0,
+     "games": 1,
+     "seasons": [
+      2026
+     ]
+    },
+    {
      "player": "Daniel Carlson",
      "pos": "K",
      "points": 3.0,
@@ -13369,8 +13413,8 @@
     {
      "player": "Tampa Bay Buccaneers",
      "pos": "DEF",
-     "points": 42.0,
-     "games": 5,
+     "points": 47.0,
+     "games": 6,
      "seasons": [
       2026
      ]
@@ -13410,8 +13454,8 @@
    {
     "player": "Josh Allen",
     "pos": "QB",
-    "points": 1319.06,
-    "games": 59,
+    "points": 1351.6,
+    "games": 60,
     "seasons": [
      2023,
      2024,
@@ -13425,8 +13469,8 @@
    {
     "player": "Ja'Marr Chase",
     "pos": "WR",
-    "points": 1172.82,
-    "games": 60,
+    "points": 1199.92,
+    "games": 61,
     "seasons": [
      2023,
      2024,
@@ -13439,25 +13483,10 @@
     ]
    },
    {
-    "player": "Amon-Ra St. Brown",
-    "pos": "WR",
-    "points": 1136.58,
-    "games": 58,
-    "seasons": [
-     2023,
-     2024,
-     2025,
-     2026
-    ],
-    "owners": [
-     "2"
-    ]
-   },
-   {
     "player": "Jahmyr Gibbs",
     "pos": "RB",
-    "points": 1131.5,
-    "games": 53,
+    "points": 1161.7,
+    "games": 54,
     "seasons": [
      2023,
      2024,
@@ -13469,10 +13498,25 @@
     ]
    },
    {
+    "player": "Amon-Ra St. Brown",
+    "pos": "WR",
+    "points": 1142.98,
+    "games": 59,
+    "seasons": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "owners": [
+     "2"
+    ]
+   },
+   {
     "player": "Christian McCaffrey",
     "pos": "RB",
-    "points": 1112.4,
-    "games": 49,
+    "points": 1140.6,
+    "games": 50,
     "seasons": [
      2023,
      2024,
@@ -13502,8 +13546,8 @@
    {
     "player": "Bijan Robinson",
     "pos": "RB",
-    "points": 1047.2,
-    "games": 57,
+    "points": 1058.7,
+    "games": 58,
     "seasons": [
      2023,
      2024,
@@ -13512,6 +13556,21 @@
     ],
     "owners": [
      "3"
+    ]
+   },
+   {
+    "player": "Patrick Mahomes",
+    "pos": "QB",
+    "points": 1049.22,
+    "games": 57,
+    "seasons": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "owners": [
+     "4"
     ]
    },
    {
@@ -13527,21 +13586,6 @@
     ],
     "owners": [
      "9"
-    ]
-   },
-   {
-    "player": "Patrick Mahomes",
-    "pos": "QB",
-    "points": 1042.76,
-    "games": 56,
-    "seasons": [
-     2023,
-     2024,
-     2025,
-     2026
-    ],
-    "owners": [
-     "4"
     ]
    },
    {
@@ -13577,8 +13621,8 @@
    {
     "player": "Derrick Henry",
     "pos": "RB",
-    "points": 920.14,
-    "games": 58,
+    "points": 933.54,
+    "games": 59,
     "seasons": [
      2023,
      2024,
@@ -13593,8 +13637,8 @@
    {
     "player": "Jonathan Taylor",
     "pos": "RB",
-    "points": 910.4,
-    "games": 50,
+    "points": 920.0,
+    "games": 51,
     "seasons": [
      2023,
      2024,
@@ -13608,8 +13652,8 @@
    {
     "player": "James Cook III",
     "pos": "RB",
-    "points": 905.2,
-    "games": 54,
+    "points": 916.7,
+    "games": 55,
     "seasons": [
      2023,
      2024,
@@ -13622,10 +13666,25 @@
     ]
    },
    {
+    "player": "Kyren Williams",
+    "pos": "RB",
+    "points": 844.1,
+    "games": 51,
+    "seasons": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "owners": [
+     "11"
+    ]
+   },
+   {
     "player": "Saquon Barkley",
     "pos": "RB",
-    "points": 833.7,
-    "games": 52,
+    "points": 841.3,
+    "games": 53,
     "seasons": [
      2023,
      2024,
@@ -13638,25 +13697,10 @@
     ]
    },
    {
-    "player": "Kyren Williams",
-    "pos": "RB",
-    "points": 830.2,
-    "games": 50,
-    "seasons": [
-     2023,
-     2024,
-     2025,
-     2026
-    ],
-    "owners": [
-     "11"
-    ]
-   },
-   {
     "player": "Trey McBride",
     "pos": "TE",
-    "points": 812.5,
-    "games": 48,
+    "points": 825.6,
+    "games": 49,
     "seasons": [
      2023,
      2024,
@@ -13669,26 +13713,10 @@
     ]
    },
    {
-    "player": "Joe Burrow",
-    "pos": "QB",
-    "points": 800.02,
-    "games": 44,
-    "seasons": [
-     2023,
-     2024,
-     2025,
-     2026
-    ],
-    "owners": [
-     "11",
-     "12"
-    ]
-   },
-   {
     "player": "Justin Jefferson",
     "pos": "WR",
-    "points": 796.88,
-    "games": 50,
+    "points": 816.28,
+    "games": 51,
     "seasons": [
      2023,
      2024,
@@ -13702,10 +13730,26 @@
     ]
    },
    {
+    "player": "Joe Burrow",
+    "pos": "QB",
+    "points": 816.2,
+    "games": 45,
+    "seasons": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "owners": [
+     "11",
+     "12"
+    ]
+   },
+   {
     "player": "George Pickens",
     "pos": "WR",
-    "points": 794.9,
-    "games": 56,
+    "points": 808.9,
+    "games": 57,
     "seasons": [
      2023,
      2024,
@@ -13720,8 +13764,8 @@
    {
     "player": "Jaxon Smith-Njigba",
     "pos": "WR",
-    "points": 785.26,
-    "games": 41,
+    "points": 802.76,
+    "games": 42,
     "seasons": [
      2023,
      2024,
@@ -13735,8 +13779,8 @@
    {
     "player": "D'Andre Swift",
     "pos": "RB",
-    "points": 776.2,
-    "games": 55,
+    "points": 792.7,
+    "games": 56,
     "seasons": [
      2023,
      2024,
@@ -13765,8 +13809,8 @@
    {
     "player": "Travis Kelce",
     "pos": "TE",
-    "points": 743.6,
-    "games": 58,
+    "points": 754.8,
+    "games": 59,
     "seasons": [
      2023,
      2024,
@@ -13778,10 +13822,10 @@
     ]
    },
    {
-    "player": "Zay Flowers",
-    "pos": "WR",
-    "points": 731.7,
-    "games": 55,
+    "player": "Josh Jacobs",
+    "pos": "RB",
+    "points": 745.1,
+    "games": 45,
     "seasons": [
      2023,
      2024,
@@ -13789,7 +13833,9 @@
      2026
     ],
     "owners": [
-     "10"
+     "10",
+     "12",
+     "7"
     ]
    }
   ],
@@ -13797,8 +13843,8 @@
    {
     "player": "Josh Allen",
     "pos": "QB",
-    "points": 1319.06,
-    "games": 59,
+    "points": 1351.6,
+    "games": 60,
     "seasons": [
      2023,
      2024,
@@ -13807,6 +13853,21 @@
     ],
     "owners": [
      "2"
+    ]
+   },
+   {
+    "player": "Patrick Mahomes",
+    "pos": "QB",
+    "points": 1049.22,
+    "games": 57,
+    "seasons": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "owners": [
+     "4"
     ]
    },
    {
@@ -13822,21 +13883,6 @@
     ],
     "owners": [
      "9"
-    ]
-   },
-   {
-    "player": "Patrick Mahomes",
-    "pos": "QB",
-    "points": 1042.76,
-    "games": 56,
-    "seasons": [
-     2023,
-     2024,
-     2025,
-     2026
-    ],
-    "owners": [
-     "4"
     ]
    },
    {
@@ -13857,8 +13903,8 @@
    {
     "player": "Joe Burrow",
     "pos": "QB",
-    "points": 800.02,
-    "games": 44,
+    "points": 816.2,
+    "games": 45,
     "seasons": [
      2023,
      2024,
@@ -13868,6 +13914,22 @@
     "owners": [
      "11",
      "12"
+    ]
+   },
+   {
+    "player": "Brock Purdy",
+    "pos": "QB",
+    "points": 693.16,
+    "games": 35,
+    "seasons": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "owners": [
+     "6",
+     "7"
     ]
    },
    {
@@ -13883,22 +13945,6 @@
     ],
     "owners": [
      "3"
-    ]
-   },
-   {
-    "player": "Brock Purdy",
-    "pos": "QB",
-    "points": 670.58,
-    "games": 34,
-    "seasons": [
-     2023,
-     2024,
-     2025,
-     2026
-    ],
-    "owners": [
-     "6",
-     "7"
     ]
    },
    {
@@ -13934,8 +13980,8 @@
    {
     "player": "Dak Prescott",
     "pos": "QB",
-    "points": 500.36,
-    "games": 25,
+    "points": 528.4,
+    "games": 26,
     "seasons": [
      2023,
      2024,
@@ -13951,8 +13997,8 @@
    {
     "player": "Jahmyr Gibbs",
     "pos": "RB",
-    "points": 1131.5,
-    "games": 53,
+    "points": 1161.7,
+    "games": 54,
     "seasons": [
      2023,
      2024,
@@ -13966,8 +14012,8 @@
    {
     "player": "Christian McCaffrey",
     "pos": "RB",
-    "points": 1112.4,
-    "games": 49,
+    "points": 1140.6,
+    "games": 50,
     "seasons": [
      2023,
      2024,
@@ -13982,8 +14028,8 @@
    {
     "player": "Bijan Robinson",
     "pos": "RB",
-    "points": 1047.2,
-    "games": 57,
+    "points": 1058.7,
+    "games": 58,
     "seasons": [
      2023,
      2024,
@@ -13997,8 +14043,8 @@
    {
     "player": "Derrick Henry",
     "pos": "RB",
-    "points": 920.14,
-    "games": 58,
+    "points": 933.54,
+    "games": 59,
     "seasons": [
      2023,
      2024,
@@ -14013,8 +14059,8 @@
    {
     "player": "Jonathan Taylor",
     "pos": "RB",
-    "points": 910.4,
-    "games": 50,
+    "points": 920.0,
+    "games": 51,
     "seasons": [
      2023,
      2024,
@@ -14028,8 +14074,8 @@
    {
     "player": "James Cook III",
     "pos": "RB",
-    "points": 905.2,
-    "games": 54,
+    "points": 916.7,
+    "games": 55,
     "seasons": [
      2023,
      2024,
@@ -14042,10 +14088,25 @@
     ]
    },
    {
+    "player": "Kyren Williams",
+    "pos": "RB",
+    "points": 844.1,
+    "games": 51,
+    "seasons": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "owners": [
+     "11"
+    ]
+   },
+   {
     "player": "Saquon Barkley",
     "pos": "RB",
-    "points": 833.7,
-    "games": 52,
+    "points": 841.3,
+    "games": 53,
     "seasons": [
      2023,
      2024,
@@ -14058,25 +14119,10 @@
     ]
    },
    {
-    "player": "Kyren Williams",
-    "pos": "RB",
-    "points": 830.2,
-    "games": 50,
-    "seasons": [
-     2023,
-     2024,
-     2025,
-     2026
-    ],
-    "owners": [
-     "11"
-    ]
-   },
-   {
     "player": "D'Andre Swift",
     "pos": "RB",
-    "points": 776.2,
-    "games": 55,
+    "points": 792.7,
+    "games": 56,
     "seasons": [
      2023,
      2024,
@@ -14090,8 +14136,8 @@
    {
     "player": "Josh Jacobs",
     "pos": "RB",
-    "points": 727.6,
-    "games": 44,
+    "points": 745.1,
+    "games": 45,
     "seasons": [
      2023,
      2024,
@@ -14109,8 +14155,8 @@
    {
     "player": "Ja'Marr Chase",
     "pos": "WR",
-    "points": 1172.82,
-    "games": 60,
+    "points": 1199.92,
+    "games": 61,
     "seasons": [
      2023,
      2024,
@@ -14125,8 +14171,8 @@
    {
     "player": "Amon-Ra St. Brown",
     "pos": "WR",
-    "points": 1136.58,
-    "games": 58,
+    "points": 1142.98,
+    "games": 59,
     "seasons": [
      2023,
      2024,
@@ -14170,8 +14216,8 @@
    {
     "player": "Justin Jefferson",
     "pos": "WR",
-    "points": 796.88,
-    "games": 50,
+    "points": 816.28,
+    "games": 51,
     "seasons": [
      2023,
      2024,
@@ -14187,8 +14233,8 @@
    {
     "player": "George Pickens",
     "pos": "WR",
-    "points": 794.9,
-    "games": 56,
+    "points": 808.9,
+    "games": 57,
     "seasons": [
      2023,
      2024,
@@ -14203,8 +14249,8 @@
    {
     "player": "Jaxon Smith-Njigba",
     "pos": "WR",
-    "points": 785.26,
-    "games": 41,
+    "points": 802.76,
+    "games": 42,
     "seasons": [
      2023,
      2024,
@@ -14233,8 +14279,8 @@
    {
     "player": "Zay Flowers",
     "pos": "WR",
-    "points": 731.7,
-    "games": 55,
+    "points": 742.1,
+    "games": 56,
     "seasons": [
      2023,
      2024,
@@ -14266,8 +14312,8 @@
    {
     "player": "Trey McBride",
     "pos": "TE",
-    "points": 812.5,
-    "games": 48,
+    "points": 825.6,
+    "games": 49,
     "seasons": [
      2023,
      2024,
@@ -14282,8 +14328,8 @@
    {
     "player": "Travis Kelce",
     "pos": "TE",
-    "points": 743.6,
-    "games": 58,
+    "points": 754.8,
+    "games": 59,
     "seasons": [
      2023,
      2024,
@@ -14297,8 +14343,8 @@
    {
     "player": "George Kittle",
     "pos": "TE",
-    "points": 713.0,
-    "games": 49,
+    "points": 726.8,
+    "games": 50,
     "seasons": [
      2023,
      2024,
@@ -14307,6 +14353,20 @@
     ],
     "owners": [
      "4"
+    ]
+   },
+   {
+    "player": "Brock Bowers",
+    "pos": "TE",
+    "points": 571.2,
+    "games": 35,
+    "seasons": [
+     2024,
+     2025,
+     2026
+    ],
+    "owners": [
+     "10"
     ]
    },
    {
@@ -14322,20 +14382,6 @@
     ],
     "owners": [
      "1"
-    ]
-   },
-   {
-    "player": "Brock Bowers",
-    "pos": "TE",
-    "points": 551.2,
-    "games": 34,
-    "seasons": [
-     2024,
-     2025,
-     2026
-    ],
-    "owners": [
-     "10"
     ]
    },
    {
@@ -14386,8 +14432,8 @@
    {
     "player": "T.J. Hockenson",
     "pos": "TE",
-    "points": 363.9,
-    "games": 30,
+    "points": 379.1,
+    "games": 31,
     "seasons": [
      2023,
      2024,
@@ -14419,8 +14465,8 @@
    {
     "player": "Brandon Aubrey",
     "pos": "K",
-    "points": 568.6,
-    "games": 57,
+    "points": 573.6,
+    "games": 58,
     "seasons": [
      2023,
      2024,
@@ -14453,7 +14499,7 @@
     "player": "Cameron Dicker",
     "pos": "K",
     "points": 390.0,
-    "games": 44,
+    "games": 45,
     "seasons": [
      2023,
      2024,
@@ -14484,8 +14530,8 @@
    {
     "player": "Evan McPherson",
     "pos": "K",
-    "points": 346.0,
-    "games": 46,
+    "points": 356.0,
+    "games": 47,
     "seasons": [
      2023,
      2024,
@@ -14500,8 +14546,8 @@
    {
     "player": "Jason Myers",
     "pos": "K",
-    "points": 341.0,
-    "games": 36,
+    "points": 356.0,
+    "games": 37,
     "seasons": [
      2023,
      2024,
@@ -14517,8 +14563,8 @@
    {
     "player": "Chase McLaughlin",
     "pos": "K",
-    "points": 325.0,
-    "games": 36,
+    "points": 335.0,
+    "games": 37,
     "seasons": [
      2024,
      2025,
@@ -14547,8 +14593,8 @@
    {
     "player": "Ka'imi Fairbairn",
     "pos": "K",
-    "points": 266.0,
-    "games": 28,
+    "points": 272.0,
+    "games": 29,
     "seasons": [
      2024,
      2025,
@@ -14577,8 +14623,8 @@
    {
     "player": "Minnesota Vikings",
     "pos": "DEF",
-    "points": 469.0,
-    "games": 46,
+    "points": 470.0,
+    "games": 47,
     "seasons": [
      2023,
      2024,
@@ -14593,8 +14639,8 @@
    {
     "player": "Pittsburgh Steelers",
     "pos": "DEF",
-    "points": 423.0,
-    "games": 46,
+    "points": 432.0,
+    "games": 47,
     "seasons": [
      2023,
      2024,
@@ -14608,8 +14654,8 @@
    {
     "player": "Denver Broncos",
     "pos": "DEF",
-    "points": 338.0,
-    "games": 38,
+    "points": 344.0,
+    "games": 39,
     "seasons": [
      2023,
      2024,
@@ -14623,8 +14669,8 @@
    {
     "player": "Los Angeles Rams",
     "pos": "DEF",
-    "points": 318.0,
-    "games": 41,
+    "points": 325.0,
+    "games": 42,
     "seasons": [
      2023,
      2024,
@@ -14658,8 +14704,8 @@
    {
     "player": "Houston Texans",
     "pos": "DEF",
-    "points": 292.0,
-    "games": 34,
+    "points": 297.0,
+    "games": 35,
     "seasons": [
      2023,
      2024,
@@ -14668,6 +14714,21 @@
     ],
     "owners": [
      "1"
+    ]
+   },
+   {
+    "player": "Kansas City Chiefs",
+    "pos": "DEF",
+    "points": 292.0,
+    "games": 37,
+    "seasons": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "owners": [
+     "6"
     ]
    },
    {
@@ -14683,21 +14744,6 @@
     ],
     "owners": [
      "4"
-    ]
-   },
-   {
-    "player": "Kansas City Chiefs",
-    "pos": "DEF",
-    "points": 286.0,
-    "games": 36,
-    "seasons": [
-     2023,
-     2024,
-     2025,
-     2026
-    ],
-    "owners": [
-     "6"
     ]
    },
    {
@@ -14719,8 +14765,8 @@
    {
     "player": "Chicago Bears",
     "pos": "DEF",
-    "points": 252.0,
-    "games": 31,
+    "points": 256.0,
+    "games": 32,
     "seasons": [
      2024,
      2025,
