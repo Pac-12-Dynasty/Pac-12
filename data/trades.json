@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:25+00:00",
+ "generated": "2026-12-23T16:56+00:00",
  "now_basis": "2026 so far",
  "owners": {
   "1": {
@@ -2024,10 +2024,10 @@
         "label": "2027 Round 1",
         "from": "Joe Buck Yourself",
         "player": null,
-        "value": 2077
+        "value": 2079
        }
       ],
-      "got_now": 3449,
+      "got_now": 3451,
       "gave_now": 9308,
       "grade": "F"
      },
@@ -2045,7 +2045,7 @@
        }
       ],
       "got_now": 9308,
-      "gave_now": 3449,
+      "gave_now": 3451,
       "grade": "A"
      }
     }
@@ -2423,7 +2423,7 @@
        }
       ],
       "got_now": 14791,
-      "gave_now": 12044,
+      "gave_now": 12043,
       "grade": "A"
      },
      "11": {
@@ -2462,17 +2462,17 @@
         "label": "2027 Round 3",
         "from": "Lamar Jackson Fan Club",
         "player": null,
-        "value": 533
+        "value": 527
        },
        {
         "kind": "pick",
         "label": "2028 Round 2",
         "from": "Lamar Jackson Fan Club",
         "player": null,
-        "value": 1293
+        "value": 1298
        }
       ],
-      "got_now": 12044,
+      "got_now": 12043,
       "gave_now": 14791,
       "grade": "F"
      }
