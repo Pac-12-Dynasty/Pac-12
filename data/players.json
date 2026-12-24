@@ -120,8 +120,8 @@
   "injury_part": "",
   "name": "Emari Demercado",
   "pos": "RB",
-  "pos_rank": "RB126",
-  "rank": 468,
+  "pos_rank": "RB120",
+  "rank": 450,
   "team": "HOU",
   "value": 2
  },
@@ -1619,7 +1619,7 @@
   "name": "Drew Allar",
   "pos": "QB",
   "pos_rank": "QB44",
-  "rank": 275,
+  "rank": 276,
   "team": "PIT",
   "value": 339
  },
@@ -1675,7 +1675,7 @@
   "name": "Reggie Virgil",
   "pos": "WR",
   "pos_rank": "WR107",
-  "rank": 264,
+  "rank": 265,
   "team": "ARI",
   "value": 366
  },
@@ -1898,8 +1898,8 @@
   "injury_part": "Knee",
   "name": "Demond Claiborne",
   "pos": "RB",
-  "pos_rank": "RB84",
-  "rank": 322,
+  "pos_rank": "RB83",
+  "rank": 321,
   "team": "MIN",
   "value": 181
  },
@@ -1983,7 +1983,7 @@
   "name": "Skyler Bell",
   "pos": "WR",
   "pos_rank": "WR114",
-  "rank": 276,
+  "rank": 275,
   "team": "BUF",
   "value": 339
  },
@@ -2011,7 +2011,7 @@
   "name": "Garrett Nussmeier",
   "pos": "QB",
   "pos_rank": "QB68",
-  "rank": 404,
+  "rank": 403,
   "team": "KC",
   "value": 37
  },
@@ -2080,8 +2080,8 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB116",
-  "rank": 431,
+  "pos_rank": "RB124",
+  "rank": 458,
   "team": "LV",
   "value": 2
  },
@@ -2137,7 +2137,7 @@
   "name": "Eli Heidenreich",
   "pos": "RB",
   "pos_rank": "RB94",
-  "rank": 352,
+  "rank": 351,
   "team": "PIT",
   "value": 101
  },
@@ -2501,7 +2501,7 @@
   "name": "James Conner",
   "pos": "RB",
   "pos_rank": "RB82",
-  "rank": 315,
+  "rank": 314,
   "team": "ARI",
   "value": 190
  },
@@ -3873,7 +3873,7 @@
   "name": "Darnell Washington",
   "pos": "TE",
   "pos_rank": "TE36",
-  "rank": 231,
+  "rank": 230,
   "team": "PIT",
   "value": 636
  },
