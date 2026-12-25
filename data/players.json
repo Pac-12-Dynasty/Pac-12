@@ -120,8 +120,8 @@
   "injury_part": "",
   "name": "Emari Demercado",
   "pos": "RB",
-  "pos_rank": "RB111",
-  "rank": 433,
+  "pos_rank": "RB114",
+  "rank": 436,
   "team": "HOU",
   "value": 4
  },
@@ -373,7 +373,7 @@
   "name": "Theo Johnson",
   "pos": "TE",
   "pos_rank": "TE58",
-  "rank": 359,
+  "rank": 360,
   "team": "NYG",
   "value": 83
  },
@@ -470,8 +470,8 @@
   "injury_part": "Knee",
   "name": "Xavier Legette",
   "pos": "WR",
-  "pos_rank": "WR140",
-  "rank": 342,
+  "pos_rank": "WR141",
+  "rank": 343,
   "team": "CAR",
   "value": 108
  },
@@ -709,7 +709,7 @@
   "name": "Jordan James",
   "pos": "RB",
   "pos_rank": "RB89",
-  "rank": 336,
+  "rank": 335,
   "team": "SF",
   "value": 116
  },
@@ -877,7 +877,7 @@
   "name": "Kyle McCord",
   "pos": "QB",
   "pos_rank": "QB57",
-  "rank": 325,
+  "rank": 324,
   "team": "MIA",
   "value": 151
  },
@@ -970,8 +970,8 @@
   "birth_date": "2003-08-14",
   "dp_value": 702,
   "fc_value": 528,
-  "injury": "",
-  "injury_part": "",
+  "injury": "Out",
+  "injury_part": "Coach's Decision",
   "name": "Kaleb Johnson",
   "pos": "RB",
   "pos_rank": "RB68",
@@ -1143,7 +1143,7 @@
   "name": "Cam Ward",
   "pos": "QB",
   "pos_rank": "QB14",
-  "rank": 86,
+  "rank": 85,
   "team": "TEN",
   "value": 2134
  },
@@ -1493,7 +1493,7 @@
   "name": "Omar Cooper Jr.",
   "pos": "WR",
   "pos_rank": "WR34",
-  "rank": 85,
+  "rank": 86,
   "team": "NYJ",
   "value": 2134
  },
@@ -1549,7 +1549,7 @@
   "name": "Jack Endries",
   "pos": "TE",
   "pos_rank": "TE51",
-  "rank": 303,
+  "rank": 302,
   "team": "CIN",
   "value": 215
  },
@@ -1843,7 +1843,7 @@
   "name": "Deion Burks",
   "pos": "WR",
   "pos_rank": "WR143",
-  "rank": 347,
+  "rank": 349,
   "team": "IND",
   "value": 100
  },
@@ -1912,8 +1912,8 @@
   "injury_part": "",
   "name": "J'Mari Taylor",
   "pos": "RB",
-  "pos_rank": "RB122",
-  "rank": 468,
+  "pos_rank": "RB117",
+  "rank": 456,
   "team": "JAX",
   "value": 3
  },
@@ -2011,7 +2011,7 @@
   "name": "Garrett Nussmeier",
   "pos": "QB",
   "pos_rank": "QB69",
-  "rank": 402,
+  "rank": 401,
   "team": "KC",
   "value": 34
  },
@@ -2080,8 +2080,8 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB115",
-  "rank": 444,
+  "pos_rank": "RB112",
+  "rank": 433,
   "team": "LV",
   "value": 4
  },
@@ -2388,8 +2388,8 @@
   "injury_part": "",
   "name": "Demarcus Robinson",
   "pos": "WR",
-  "pos_rank": "WR174",
-  "rank": 454,
+  "pos_rank": "WR179",
+  "rank": 498,
   "team": "SF",
   "value": 3
  },
@@ -2935,7 +2935,7 @@
   "name": "Devin Singletary",
   "pos": "RB",
   "pos_rank": "RB88",
-  "rank": 332,
+  "rank": 333,
   "team": "NYG",
   "value": 123
  },
@@ -2976,8 +2976,8 @@
   "injury_part": "",
   "name": "Jerry Jeudy",
   "pos": "WR",
-  "pos_rank": "WR94",
-  "rank": 230,
+  "pos_rank": "WR95",
+  "rank": 231,
   "team": "CLE",
   "value": 642
  },
@@ -4012,8 +4012,8 @@
   "injury_part": "",
   "name": "Kayshon Boutte",
   "pos": "WR",
-  "pos_rank": "WR95",
-  "rank": 231,
+  "pos_rank": "WR94",
+  "rank": 230,
   "team": "HOU",
   "value": 642
  },
