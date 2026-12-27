@@ -121,7 +121,7 @@
   "name": "Emari Demercado",
   "pos": "RB",
   "pos_rank": "RB112",
-  "rank": 437,
+  "rank": 434,
   "team": "HOU",
   "value": 5
  },
@@ -135,7 +135,7 @@
   "name": "Emanuel Wilson",
   "pos": "RB",
   "pos_rank": "RB55",
-  "rank": 194,
+  "rank": 193,
   "team": "SEA",
   "value": 911
  },
@@ -331,7 +331,7 @@
   "name": "Jonathon Brooks",
   "pos": "RB",
   "pos_rank": "RB40",
-  "rank": 127,
+  "rank": 128,
   "team": "CAR",
   "value": 1438
  },
@@ -373,7 +373,7 @@
   "name": "Theo Johnson",
   "pos": "TE",
   "pos_rank": "TE55",
-  "rank": 354,
+  "rank": 352,
   "team": "NYG",
   "value": 89
  },
@@ -821,7 +821,7 @@
   "name": "Terrance Ferguson",
   "pos": "TE",
   "pos_rank": "TE17",
-  "rank": 128,
+  "rank": 127,
   "team": "LAR",
   "value": 1438
  },
@@ -1269,7 +1269,7 @@
   "name": "Jaylin Noel",
   "pos": "WR",
   "pos_rank": "WR78",
-  "rank": 193,
+  "rank": 194,
   "team": "HOU",
   "value": 911
  },
@@ -1311,7 +1311,7 @@
   "name": "KeAndre Lambert-Smith",
   "pos": "WR",
   "pos_rank": "WR158",
-  "rank": 393,
+  "rank": 392,
   "team": "LAC",
   "value": 47
  },
@@ -1549,7 +1549,7 @@
   "name": "Jack Endries",
   "pos": "TE",
   "pos_rank": "TE49",
-  "rank": 304,
+  "rank": 305,
   "team": "CIN",
   "value": 217
  },
@@ -1772,8 +1772,8 @@
   "injury_part": "",
   "name": "Ted Hurst III",
   "pos": "WR",
-  "pos_rank": "WR57",
-  "rank": 138,
+  "pos_rank": "WR56",
+  "rank": 137,
   "team": "TB",
   "value": 1381
  },
@@ -1842,7 +1842,7 @@
   "injury_part": "",
   "name": "Deion Burks",
   "pos": "WR",
-  "pos_rank": "WR144",
+  "pos_rank": "WR143",
   "rank": 353,
   "team": "IND",
   "value": 89
@@ -1885,7 +1885,7 @@
   "name": "Denzel Boston",
   "pos": "WR",
   "pos_rank": "WR29",
-  "rank": 70,
+  "rank": 71,
   "team": "CLE",
   "value": 2415
  },
@@ -1912,8 +1912,8 @@
   "injury_part": "",
   "name": "J'Mari Taylor",
   "pos": "RB",
-  "pos_rank": "RB117",
-  "rank": 453,
+  "pos_rank": "RB120",
+  "rank": 461,
   "team": "JAX",
   "value": 4
  },
@@ -1969,7 +1969,7 @@
   "name": "Josh Cameron",
   "pos": "WR",
   "pos_rank": "WR75",
-  "rank": 184,
+  "rank": 183,
   "team": "JAX",
   "value": 999
  },
@@ -2052,8 +2052,8 @@
   "injury_part": "",
   "name": "Cyrus Allen",
   "pos": "WR",
-  "pos_rank": "WR82",
-  "rank": 205,
+  "pos_rank": "WR81",
+  "rank": 204,
   "team": "KC",
   "value": 818
  },
@@ -2080,8 +2080,8 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB113",
-  "rank": 438,
+  "pos_rank": "RB114",
+  "rank": 442,
   "team": "LV",
   "value": 5
  },
@@ -2179,7 +2179,7 @@
   "name": "Geno Smith",
   "pos": "QB",
   "pos_rank": "QB34",
-  "rank": 220,
+  "rank": 221,
   "team": "NYJ",
   "value": 697
  },
@@ -2374,8 +2374,8 @@
   "injury_part": "",
   "name": "Demarcus Robinson",
   "pos": "WR",
-  "pos_rank": "WR175",
-  "rank": 473,
+  "pos_rank": "WR173",
+  "rank": 466,
   "team": "SF",
   "value": 4
  },
@@ -2683,7 +2683,7 @@
   "name": "Dalton Schultz",
   "pos": "TE",
   "pos_rank": "TE33",
-  "rank": 221,
+  "rank": 220,
   "team": "HOU",
   "value": 697
  },
@@ -2724,8 +2724,8 @@
   "injury_part": "",
   "name": "Courtland Sutton",
   "pos": "WR",
-  "pos_rank": "WR81",
-  "rank": 204,
+  "pos_rank": "WR82",
+  "rank": 205,
   "team": "DEN",
   "value": 818
  },
@@ -2836,8 +2836,8 @@
   "injury_part": "Shoulder",
   "name": "Deebo Samuel Sr.",
   "pos": "WR",
-  "pos_rank": "WR56",
-  "rank": 137,
+  "pos_rank": "WR57",
+  "rank": 138,
   "team": "SF",
   "value": 1381
  },
@@ -3747,7 +3747,7 @@
   "name": "Jaylen Warren",
   "pos": "RB",
   "pos_rank": "RB23",
-  "rank": 71,
+  "rank": 70,
   "team": "PIT",
   "value": 2415
  },
