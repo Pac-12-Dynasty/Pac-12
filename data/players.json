@@ -8,8 +8,8 @@
   "injury_part": "",
   "name": "Tre Tucker",
   "pos": "WR",
-  "pos_rank": "WR63",
-  "rank": 150,
+  "pos_rank": "WR64",
+  "rank": 151,
   "team": "LV",
   "value": 1263
  },
@@ -120,8 +120,8 @@
   "injury_part": "",
   "name": "Emari Demercado",
   "pos": "RB",
-  "pos_rank": "RB166",
-  "rank": 540,
+  "pos_rank": "RB151",
+  "rank": 515,
   "team": "HOU",
   "value": 1
  },
@@ -471,7 +471,7 @@
   "name": "Xavier Legette",
   "pos": "WR",
   "pos_rank": "WR141",
-  "rank": 354,
+  "rank": 355,
   "team": "CAR",
   "value": 90
  },
@@ -568,8 +568,8 @@
   "injury_part": "Knee - PCL",
   "name": "Ricky Pearsall",
   "pos": "WR",
-  "pos_rank": "WR66",
-  "rank": 154,
+  "pos_rank": "WR65",
+  "rank": 153,
   "team": "SF",
   "value": 1247
  },
@@ -792,8 +792,8 @@
   "injury_part": "Knee - ACL",
   "name": "Jayden Higgins",
   "pos": "WR",
-  "pos_rank": "WR53",
-  "rank": 131,
+  "pos_rank": "WR52",
+  "rank": 130,
   "team": "HOU",
   "value": 1436
  },
@@ -876,8 +876,8 @@
   "injury_part": "",
   "name": "Kyle McCord",
   "pos": "QB",
-  "pos_rank": "QB57",
-  "rank": 327,
+  "pos_rank": "QB56",
+  "rank": 326,
   "team": "MIA",
   "value": 164
  },
@@ -1003,7 +1003,7 @@
   "name": "Omarion Hampton",
   "pos": "RB",
   "pos_rank": "RB12",
-  "rank": 38,
+  "rank": 39,
   "team": "LAC",
   "value": 3591
  },
@@ -1087,7 +1087,7 @@
   "name": "Colston Loveland",
   "pos": "TE",
   "pos_rank": "TE3",
-  "rank": 39,
+  "rank": 38,
   "team": "CHI",
   "value": 3591
  },
@@ -1423,7 +1423,7 @@
   "name": "CJ Daniels",
   "pos": "WR",
   "pos_rank": "WR130",
-  "rank": 322,
+  "rank": 323,
   "team": "LAR",
   "value": 173
  },
@@ -1632,8 +1632,8 @@
   "injury_part": "",
   "name": "Ja'Kobi Lane",
   "pos": "WR",
-  "pos_rank": "WR65",
-  "rank": 153,
+  "pos_rank": "WR66",
+  "rank": 154,
   "team": "BAL",
   "value": 1247
  },
@@ -1717,7 +1717,7 @@
   "name": "Adam Randall",
   "pos": "RB",
   "pos_rank": "RB65",
-  "rank": 223,
+  "rank": 222,
   "team": "BAL",
   "value": 673
  },
@@ -1912,8 +1912,8 @@
   "injury_part": "",
   "name": "J'Mari Taylor",
   "pos": "RB",
-  "pos_rank": "RB129",
-  "rank": 468,
+  "pos_rank": "RB136",
+  "rank": 474,
   "team": "JAX",
   "value": 1
  },
@@ -1996,8 +1996,8 @@
   "injury_part": "",
   "name": "Jam Miller",
   "pos": "RB",
-  "pos_rank": "RB163",
-  "rank": 533,
+  "pos_rank": "RB166",
+  "rank": 551,
   "team": "ATL",
   "value": 1
  },
@@ -2080,8 +2080,8 @@
   "injury_part": "",
   "name": "Roman Hemby",
   "pos": "RB",
-  "pos_rank": "RB120",
-  "rank": 452,
+  "pos_rank": "RB172",
+  "rank": 562,
   "team": "LV",
   "value": 1
  },
@@ -2179,7 +2179,7 @@
   "name": "Geno Smith",
   "pos": "QB",
   "pos_rank": "QB34",
-  "rank": 222,
+  "rank": 223,
   "team": "NYJ",
   "value": 673
  },
@@ -2361,7 +2361,7 @@
   "name": "Tyler Higbee",
   "pos": "TE",
   "pos_rank": "TE52",
-  "rank": 325,
+  "rank": 324,
   "team": "LAR",
   "value": 170
  },
@@ -2501,7 +2501,7 @@
   "name": "James Conner",
   "pos": "RB",
   "pos_rank": "RB86",
-  "rank": 314,
+  "rank": 315,
   "team": "ARI",
   "value": 193
  },
@@ -2878,8 +2878,8 @@
   "injury_part": "",
   "name": "Jakobi Meyers",
   "pos": "WR",
-  "pos_rank": "WR52",
-  "rank": 130,
+  "pos_rank": "WR53",
+  "rank": 131,
   "team": "JAX",
   "value": 1436
  },
@@ -3466,8 +3466,8 @@
   "injury_part": "Ankle",
   "name": "Wan'Dale Robinson",
   "pos": "WR",
-  "pos_rank": "WR64",
-  "rank": 151,
+  "pos_rank": "WR63",
+  "rank": 150,
   "team": "TEN",
   "value": 1263
  },
