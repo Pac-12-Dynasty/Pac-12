@@ -50,8 +50,8 @@
   "injury_part": "Neck",
   "name": "Jayden Reed",
   "pos": "WR",
-  "pos_rank": "WR69",
-  "rank": 163,
+  "pos_rank": "WR68",
+  "rank": 162,
   "team": "GB",
   "value": 1153
  },
@@ -191,7 +191,7 @@
   "name": "Michael Penix Jr.",
   "pos": "QB",
   "pos_rank": "QB31",
-  "rank": 201,
+  "rank": 200,
   "team": "ATL",
   "value": 858
  },
@@ -471,7 +471,7 @@
   "name": "Xavier Legette",
   "pos": "WR",
   "pos_rank": "WR142",
-  "rank": 344,
+  "rank": 345,
   "team": "CAR",
   "value": 106
  },
@@ -555,7 +555,7 @@
   "name": "Keon Coleman",
   "pos": "WR",
   "pos_rank": "WR79",
-  "rank": 198,
+  "rank": 197,
   "team": "BUF",
   "value": 887
  },
@@ -638,8 +638,8 @@
   "injury_part": "",
   "name": "Ryan Flournoy",
   "pos": "WR",
-  "pos_rank": "WR68",
-  "rank": 162,
+  "pos_rank": "WR69",
+  "rank": 163,
   "team": "DAL",
   "value": 1153
  },
@@ -904,8 +904,8 @@
   "injury_part": "",
   "name": "Tory Horton",
   "pos": "WR",
-  "pos_rank": "WR112",
-  "rank": 275,
+  "pos_rank": "WR113",
+  "rank": 277,
   "team": "SEA",
   "value": 327
  },
@@ -1045,7 +1045,7 @@
   "name": "Jalen Milroe",
   "pos": "QB",
   "pos_rank": "QB46",
-  "rank": 291,
+  "rank": 290,
   "team": "SEA",
   "value": 245
  },
@@ -1269,7 +1269,7 @@
   "name": "Jaylin Noel",
   "pos": "WR",
   "pos_rank": "WR78",
-  "rank": 193,
+  "rank": 194,
   "team": "HOU",
   "value": 907
  },
@@ -1516,7 +1516,7 @@
   "birth_date": "2005-01-19",
   "dp_value": 4767,
   "fc_value": 5005,
-  "injury": "Questionable",
+  "injury": "Out",
   "injury_part": "Ankle",
   "name": "Carnell Tate",
   "pos": "WR",
@@ -1549,7 +1549,7 @@
   "name": "Jack Endries",
   "pos": "TE",
   "pos_rank": "TE49",
-  "rank": 300,
+  "rank": 299,
   "team": "CIN",
   "value": 213
  },
@@ -1815,7 +1815,7 @@
   "name": "Matt Hibner",
   "pos": "TE",
   "pos_rank": "TE44",
-  "rank": 276,
+  "rank": 275,
   "team": "BAL",
   "value": 327
  },
@@ -1912,8 +1912,8 @@
   "injury_part": "",
   "name": "J'Mari Taylor",
   "pos": "RB",
-  "pos_rank": "RB134",
-  "rank": 490,
+  "pos_rank": "RB155",
+  "rank": 534,
   "team": "JAX",
   "value": 2
  },
@@ -1954,8 +1954,8 @@
   "injury_part": "Hamstring",
   "name": "Brenen Thompson",
   "pos": "WR",
-  "pos_rank": "WR154",
-  "rank": 386,
+  "pos_rank": "WR153",
+  "rank": 385,
   "team": "LAC",
   "value": 45
  },
@@ -1996,8 +1996,8 @@
   "injury_part": "",
   "name": "Jam Miller",
   "pos": "RB",
-  "pos_rank": "RB113",
-  "rank": 438,
+  "pos_rank": "RB114",
+  "rank": 441,
   "team": "ATL",
   "value": 3
  },
@@ -2081,7 +2081,7 @@
   "name": "Roman Hemby",
   "pos": "RB",
   "pos_rank": "RB112",
-  "rank": 435,
+  "rank": 436,
   "team": "LV",
   "value": 3
  },
@@ -2472,8 +2472,8 @@
   "injury_part": "",
   "name": "Cooper Kupp",
   "pos": "WR",
-  "pos_rank": "WR113",
-  "rank": 277,
+  "pos_rank": "WR112",
+  "rank": 276,
   "team": "SEA",
   "value": 327
  },
@@ -2515,7 +2515,7 @@
   "name": "Samaje Perine",
   "pos": "RB",
   "pos_rank": "RB58",
-  "rank": 197,
+  "rank": 198,
   "team": "CIN",
   "value": 887
  },
@@ -2907,7 +2907,7 @@
   "name": "Justice Hill",
   "pos": "RB",
   "pos_rank": "RB59",
-  "rank": 200,
+  "rank": 201,
   "team": "BAL",
   "value": 858
  },
@@ -2921,7 +2921,7 @@
   "name": "Ty Johnson",
   "pos": "RB",
   "pos_rank": "RB84",
-  "rank": 311,
+  "rank": 312,
   "team": "BUF",
   "value": 192
  },
@@ -3383,7 +3383,7 @@
   "name": "Tommy Tremble",
   "pos": "TE",
   "pos_rank": "TE30",
-  "rank": 194,
+  "rank": 193,
   "team": "CAR",
   "value": 907
  },
